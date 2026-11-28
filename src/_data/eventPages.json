@@ -1122,5 +1122,147 @@
       "name": "Blackpool Boys & Girls Clubs"
     },
     "lead": "Friday 27 November 2026 at Brunswick Community Garden, Blackpool. Club open 4:30pm to 7:30pm, lights on at 6pm. Free, all welcome."
+  },
+  {
+    "slug": "cask-layton-new-years-eve-party",
+    "title": "New Year's Eve Party at CASK Micropub Layton",
+    "kicker": "Social",
+    "theme": "yellow",
+    "summary": "CASK Micropub Layton presents a New Year's Eve Party on Thursday 31 December 2026 from 7pm until late, 9 Layton Road, Blackpool. \u00a35 per person includes fun and games, light refreshments, a glass of bubbly at midnight and Chris playing tunes. Places are limited.",
+    "ogImage": "/images/og/events/cask-layton-new-years-eve-party.jpg",
+    "posters": [
+      {
+        "src": "/images/cask-layton-new-years-eve-party-31-december.webp",
+        "alt": "Poster for the CASK Micropub Layton New Year's Eve Party. Ring in the New Year. Thursday 31st December, starts at 7pm until late. Only \u00a35 per person, entry includes all entertainment and a glass of bubbly. Chris playing tunes, fun and games, light refreshments, glass of bubbly at midnight. Limited places available, see bar staff to get your name down."
+      }
+    ],
+    "sessions": [
+      {
+        "dateLabel": "Thursday 31 December 2026",
+        "time": "7pm until late",
+        "start": "2026-12-31T19:00:00+00:00"
+      }
+    ],
+    "venue": {
+      "name": "CASK Micropub Layton",
+      "street": "9 Layton Road",
+      "locality": "Blackpool",
+      "postcode": "FY3 8EA"
+    },
+    "cost": "\u00a35 per person",
+    "offers": {
+      "price": "5"
+    },
+    "facts": [
+      {
+        "label": "Price",
+        "value": "\u00a35 per person, including all entertainment and a glass of bubbly"
+      },
+      {
+        "label": "What's on",
+        "value": "Chris playing tunes, fun and games, light refreshments and a glass of bubbly at midnight"
+      },
+      {
+        "label": "Places",
+        "value": "Limited. See bar staff to get your name down"
+      },
+      {
+        "label": "Presented by",
+        "value": "CASK Micropub Layton"
+      }
+    ],
+    "intro": "CASK Micropub Layton invites you to ring in the New Year with a party at the pub, with music, games, light refreshments and a glass of bubbly at midnight.",
+    "sections": [
+      {
+        "heading": "What's included",
+        "html": "<p>For \u00a35 per person you get all the entertainment, including Chris playing tunes and fun and games, plus light refreshments and a glass of bubbly at midnight.</p>"
+      },
+      {
+        "heading": "Get your name down",
+        "html": "<p>Places are limited, so see the bar staff at CASK Micropub Layton, 9 Layton Road, to get your name on the list.</p>"
+      }
+    ],
+    "links": [
+      {
+        "type": "facebook",
+        "label": "Event on Facebook",
+        "url": "https://www.facebook.com/events/1796837971401873",
+        "primary": true
+      },
+      {
+        "type": "facebook",
+        "label": "CASK Micropub on Facebook",
+        "url": "https://www.facebook.com/caskmicropubblackpool"
+      }
+    ],
+    "organiser": {
+      "name": "CASK Micropub Layton",
+      "url": "https://www.facebook.com/caskmicropubblackpool"
+    },
+    "lead": "Thursday 31 December 2026 from 7pm until late at CASK Micropub Layton, 9 Layton Road, Blackpool. \u00a35 per person. Limited places."
+  },
+  {
+    "slug": "happy-lions-christmas-fundraiser",
+    "title": "Christmas Fundraiser for Happy Lions Baby Group",
+    "kicker": "Family & Kids",
+    "theme": "pink",
+    "summary": "A Christmas fundraiser for Happy Lions baby group Layton at The Victory Pub, Caunce Street, on Saturday 5 December 2026 from 12 noon. DJ, raffle, tombola, bouncy castle, glitter face and tattoos, hotdogs, sweets and cakes. Affordable family fun.",
+    "ogImage": "/images/og/events/happy-lions-christmas-fundraiser.jpg",
+    "posters": [
+      {
+        "src": "/images/happy-lions-christmas-fundraiser-the-victory-pub-5-december.webp",
+        "alt": "Poster for the Christmas Fundraiser for Happy Lions baby group Layton. Saturday 5th December from 12 noon at The Victory Pub, Caunce Street. DJ, raffle with great prizes, football cards, glitter face and tattoos, tombola, bouncy castle, hotdogs, sweets and cakes, various other games. Affordable family fun."
+      }
+    ],
+    "sessions": [
+      {
+        "dateLabel": "Saturday 5 December 2026",
+        "time": "From 12 noon",
+        "start": "2026-12-05T12:00:00+00:00"
+      }
+    ],
+    "venue": {
+      "name": "The Victory Pub",
+      "street": "Caunce Street",
+      "locality": "Blackpool"
+    },
+    "cost": "Affordable family fun",
+    "facts": [
+      {
+        "label": "What's on",
+        "value": "DJ, raffle with great prizes, tombola, bouncy castle, glitter face and tattoos, football cards, hotdogs, sweets and cakes, and other games"
+      },
+      {
+        "label": "Raising money for",
+        "value": "Happy Lions baby group Layton"
+      },
+      {
+        "label": "Presented by",
+        "value": "Happy Lions baby group Layton"
+      }
+    ],
+    "intro": "Happy Lions baby group Layton are holding a Christmas fundraiser at The Victory Pub, with family fun, games and treats. The organiser says the church hall has started charging for the space, and the day aims to raise money to keep the group going.",
+    "sections": [
+      {
+        "heading": "What's happening",
+        "html": "<p>A DJ, a raffle with great prizes, a tombola, a bouncy castle, glitter face and tattoos, football cards, hotdogs, sweets and cakes, and various other games. Affordable family fun for everyone.</p>"
+      },
+      {
+        "heading": "Come along",
+        "html": "<p>Saturday 5 December from 12 noon at The Victory Pub, Caunce Street, Blackpool. The organisers are asking for local support to help keep the group going.</p>"
+      }
+    ],
+    "links": [
+      {
+        "type": "facebook",
+        "label": "Event on Facebook",
+        "url": "https://www.facebook.com/events/1154577723763995",
+        "primary": true
+      }
+    ],
+    "organiser": {
+      "name": "Happy Lions baby group Layton"
+    },
+    "lead": "Saturday 5 December 2026 from 12 noon at The Victory Pub, Caunce Street, Blackpool. Affordable family fun."
   }
 ]

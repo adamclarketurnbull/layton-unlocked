@@ -1,5 +1,55 @@
 [
   {
+    "slug": "helping-hearts-fylde-van-appeal",
+    "title": "Helping Hearts Fylde launches £9,500 appeal to get its charity van back on the road",
+    "kicker": "Can you help?",
+    "badge": "orange",
+    "theme": "pink",
+    "date": "2026-11-28",
+    "image": "/images/story-helping-hearts-van-appeal.webp",
+    "imageFit": "contain",
+    "imageAlt": "Poster from Helping Hearts Fylde: Help us get our van back on the road. Help us to keep helping others. £9,500 needed. Donate via JustGiving. The King's Award for Voluntary Service logo.",
+    "ogImage": "/images/og/stories/helping-hearts-van-appeal.jpg",
+    "summary": "Helping Hearts Fylde's charity van has suffered a catastrophic engine failure. The charity has launched a JustGiving campaign with a £9,500 target to get it repaired.",
+    "intro": "Helping Hearts Fylde has asked for the community's help after its charity van suffered a catastrophic engine failure, leaving the team without one of the most important tools behind its weekly service.",
+    "paragraphs": [
+      "<a href=\"https://www.justgiving.com/campaign/40e81d05-1012-440c-88fc-6d1a86286176\" target=\"_blank\" rel=\"noopener\">Helping Hearts Fylde</a> has launched a dedicated JustGiving campaign with a fundraising target of £9,500 to get its van repaired and back on the road.",
+      "The charity describes the van as the quiet workhorse behind every Helping Hearts service. It lets the team collect donations from across Blackpool, Fylde and Wyre, collect surplus food from supermarkets and food partners, transport the weekly bulk food orders, move hundreds of kilograms of food, clothing and essential supplies, and make sure everything reaches the Community Hub before the doors open.",
+      "Without the van, the charity says its ability to collect the food and donations local people rely upon each week is severely affected. With demand for its services still incredibly high, it says the unexpected cost places enormous pressure on a small charity.",
+      "Every £5, £10 or contribution of any size moves the appeal closer to its target. UK taxpayers may also be able to add Gift Aid, giving the charity an extra 25% at no extra cost to the donor. If you cannot donate, sharing the campaign with friends, family, your workplace or a local business could still make a big difference."
+    ],
+    "links": [
+      {
+        "label": "Donate on JustGiving",
+        "url": "https://www.justgiving.com/campaign/40e81d05-1012-440c-88fc-6d1a86286176",
+        "primary": true
+      },
+      {
+        "label": "Read the Helping Hearts Fylde post on Facebook",
+        "url": "https://www.facebook.com/share/p/1CWsoRa8pv/"
+      }
+    ],
+    "facts": [
+      {
+        "label": "Target",
+        "value": "£9,500"
+      },
+      {
+        "label": "How to help",
+        "value": "Donate on JustGiving, or share the campaign"
+      },
+      {
+        "label": "Gift Aid",
+        "value": "UK taxpayers may be able to add 25% at no extra cost"
+      },
+      {
+        "label": "Why the van matters",
+        "value": "Food and donation collections for the weekly service and Community Hub"
+      }
+    ],
+    "source": "a post from Helping Hearts Fylde"
+  },
+  {
     "slug": "layton-lights-switch-on-round-up",
     "title": "Layton Lights Switch-On: over 1,000 visitors and more than 800 toys given away",
     "kicker": "Switch-on round-up",

@@ -220,5 +220,48 @@
     "description": "Friends of Layton Rec invite everyone to a magical Christmas celebration with Father Christmas, a bouncy castle, stalls, the Christmas light switch on and lots more fun. Friday 4 December, 5pm onwards at Layton Rec Play Park.",
     "pinned": false,
     "page": "/events/layton-rec-christmas-party/"
+  },
+  {
+    "slug": "cask-layton-new-years-eve-party-31-december",
+    "title": "New Year's Eve Party at CASK Micropub Layton",
+    "date": "2026-12-31",
+    "time": "7pm until late",
+    "location": "CASK Micropub Layton, 9 Layton Road, Blackpool",
+    "category": "Social",
+    "cost": "paid",
+    "costLabel": "£5 per person",
+    "image": "/images/cask-layton-new-years-eve-party-31-december.webp",
+    "link": "https://www.facebook.com/events/1796837971401873",
+    "description": "CASK Micropub Layton presents a New Year's Eve Party. £5 per person includes fun and games, light refreshments, a glass of bubbly at midnight and Chris playing tunes. Thursday 31 December, from 7pm until late, at 9 Layton Road, Blackpool. Places are limited, so see bar staff to get your name down.",
+    "pinned": false,
+    "page": "/events/cask-layton-new-years-eve-party/"
+  },
+  {
+    "slug": "happy-lions-christmas-fundraiser-the-victory-pub-5-december",
+    "title": "Christmas Fundraiser for Happy Lions Baby Group at The Victory Pub",
+    "date": "2026-12-05",
+    "time": "From 12 noon",
+    "location": "The Victory Pub, Caunce Street, Blackpool",
+    "category": "Family & Kids",
+    "cost": "paid",
+    "costLabel": "Affordable family fun",
+    "image": "/images/happy-lions-christmas-fundraiser-the-victory-pub-5-december.webp",
+    "link": "https://www.facebook.com/events/1154577723763995",
+    "description": "A Christmas fundraiser for Happy Lions baby group Layton at The Victory Pub, Caunce Street, on Saturday 5 December from 12 noon. DJ, raffle with great prizes, tombola, bouncy castle, glitter face and tattoos, football cards, hotdogs, sweets and cakes and various other games. Affordable family fun.",
+    "pinned": false,
+    "page": "/events/happy-lions-christmas-fundraiser/"
+  },
+  {
+    "slug": "nye-26-with-elton-and-friends-layton-institute-31-december",
+    "title": "NYE 26 with Elton & Friends at Layton Institute",
+    "date": "2026-12-31",
+    "time": "7pm-1am",
+    "location": "Layton Institute, Westcliffe Drive, Blackpool",
+    "category": "Social",
+    "cost": "paid",
+    "costLabel": "Adults £15, children £10",
+    "link": "https://laytoninstitute.com/product/nye-26-with-elton-friends-the-layton-institute/",
+    "description": "A family New Year's Eve party at Layton Institute with Elton & Friends, an Elton John tribute act, plus two guest artists, bingo, a raffle, games, family activities and a midnight countdown. Thursday 31 December, 7pm to 1am. Adults £15, children £10. Tickets are limited and non-refundable.",
+    "pinned": false
   }
 ]
