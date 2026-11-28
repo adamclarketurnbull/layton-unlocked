@@ -1,5 +1,51 @@
 [
   {
+    "slug": "big-food-project-reaches-25000-target",
+    "title": "The Big Food Project reaches its £25,000 Crowdfunder target",
+    "kicker": "Good news",
+    "badge": "teal",
+    "theme": "green",
+    "date": "2026-11-28",
+    "image": "/images/story-big-food-project-target.webp",
+    "imageFit": "cover",
+    "imageAlt": "Graphic reading: The Big Food Project, £25,000 target reached, equals 50,000 meals for the Fylde Coast, Fylde's BIG Festive Feed 2026.",
+    "ogImage": "/images/og/stories/big-food-project-target.jpg",
+    "summary": "The Big Food Project has hit its £25,000 Crowdfunder target for Fylde's BIG Festive Feed, thanks to over 100 supporters, the Aviva Communities Fund and British Airways' Better World Christmas campaign.",
+    "intro": "The Big Food Project has announced it has reached its £25,000 Crowdfunder target, which will keep its food rescue work going across the Fylde Coast this December.",
+    "paragraphs": [
+      "<a href=\"https://www.facebook.com/share/1FfC5u8ugx/\" target=\"_blank\" rel=\"noopener\">The Big Food Project</a> says it has reached its £25,000 Crowdfunder target for Fylde's BIG Festive Feed 2026, thanks to the generosity of over 100 supporters, the Aviva Communities Fund and British Airways' Better World Christmas campaign. The campaign graphic says £25,000 equals 50,000 meals.",
+      "The charity says the money will let it run its vans across the Fylde Coast, collecting and delivering food five days a week, and store, sort and pack fruit, veg and tins to send out to its partners.",
+      "Partners named in the announcement are Helping Hearts (Fylde, Wyre and Blackpool), Blackpool Salvation Army's Bridge Project, Claremont First Step Community Centre, Streetlife, Blackpool & the Fylde Street Angels and Rosscon Training.",
+      "The Big Food Project is also looking for more partners. If you know a group or someone who needs food this Christmas, you can email liz@thebigfoodproject.co.uk. In the charity's words: together, we can make sure no one on the Fylde Coast goes hungry."
+    ],
+    "links": [
+      {
+        "label": "Read the Big Food Project post on Facebook",
+        "url": "https://www.facebook.com/share/1FfC5u8ugx/",
+        "primary": true
+      }
+    ],
+    "facts": [
+      {
+        "label": "Target reached",
+        "value": "£25,000 (equal to 50,000 meals, says the campaign)"
+      },
+      {
+        "label": "Backed by",
+        "value": "Over 100 supporters, Aviva Communities Fund and British Airways Better World Christmas"
+      },
+      {
+        "label": "Vans",
+        "value": "Collecting and delivering food five days a week across the Fylde Coast"
+      },
+      {
+        "label": "Want to be a partner?",
+        "value": "Email liz@thebigfoodproject.co.uk"
+      }
+    ],
+    "source": "a post from The Big Food Project"
+  },
+  {
     "slug": "helping-hearts-fylde-van-appeal",
     "title": "Helping Hearts Fylde launches £9,500 appeal to get its charity van back on the road",
     "kicker": "Can you help?",
