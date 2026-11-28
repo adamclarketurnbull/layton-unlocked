@@ -1,5 +1,61 @@
 [
   {
+    "slug": "layton-lights-switch-on-round-up",
+    "title": "Layton Lights Switch-On: over 1,000 visitors and more than 800 toys given away",
+    "kicker": "Switch-on round-up",
+    "badge": "teal",
+    "theme": "teal",
+    "date": "2026-11-28",
+    "image": "/images/story-layton-lights-road-closures.webp",
+    "imageFit": "contain",
+    "imageAlt": "Poster for the Layton Christmas Lights Switch-On on Friday 27th November 2026, on Westcliffe Drive, Layton.",
+    "ogImage": "/images/og/stories/layton-lights-switch-on-round-up.jpg",
+    "summary": "More than 1,000 people came to Layton's Friday evening Christmas lights switch-on, with over 800 toys given away, about 180 hot chocolates sold and four busy venues. The organisers report no safety incidents.",
+    "intro": "Layton came out in force on Friday 27 November for the Christmas Lights Switch-On, with more than 1,000 visitors on a busy community evening.",
+    "paragraphs": [
+      "The organisers report over 1,000 visitors to the Friday evening event, with over 800 toys given away to children and about 180 cups of hot chocolate sold. Four venues were busy and well managed through the night: Layton Library, <a href=\"https://www.facebook.com/laytonmethodist\" target=\"_blank\" rel=\"noopener\">Layton Methodist Church</a>, <a href=\"https://www.facebook.com/LCHlayton\" target=\"_blank\" rel=\"noopener\">Layton Community House</a> and St Mark's. The church and its cafe were packed. There were no security or safety incidents, no injuries and no accident book entries.",
+      "<strong>Working with local businesses.</strong> A road was closed on a trunk road and a stage was set up outside a pub, yet the organisers say they received no complaints from any traders. Cask had been worried the stage would cost them trade, but ended up very busy.",
+      "<strong>Three dogs ready to be adopted.</strong> The Co-op was closed, so New Lead On Life brought three dogs along and filled the space outside it, creating a lively link between the stage, Ninez and Cheaper Market.",
+      "<strong>Partners on the night.</strong> Pride in Place had a tent beside Enveco's van, and the police were there too.",
+      "<strong>Santa.</strong> Santa's queue at Layton Library was so popular that about 40 children missed out.",
+      "A big thank you to everyone who came, traded, volunteered, performed and helped make it happen. See you at the next one."
+    ],
+    "links": [
+      {
+        "label": "See the switch-on event page",
+        "url": "/events/layton-lights-switch-on/",
+        "primary": true
+      },
+      {
+        "label": "Layton Together on Facebook",
+        "url": "https://www.facebook.com/laytontogether"
+      }
+    ],
+    "facts": [
+      {
+        "label": "Visitors",
+        "value": "Over 1,000"
+      },
+      {
+        "label": "Toys given away",
+        "value": "Over 800"
+      },
+      {
+        "label": "Hot chocolates sold",
+        "value": "About 180"
+      },
+      {
+        "label": "Venues",
+        "value": "Layton Library, Layton Methodist Church, Layton Community House and St Mark's"
+      },
+      {
+        "label": "Safety",
+        "value": "No security or safety incidents, no injuries and no accident book entries"
+      }
+    ],
+    "source": "Layton Together"
+  },
+  {
     "slug": "layton-lights-road-closures",
     "title": "Layton Lights Switch-On: late openings, live music and road closures",
     "kicker": "Switch-on night",
