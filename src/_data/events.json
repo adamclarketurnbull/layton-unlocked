@@ -26,33 +26,6 @@
     "pinned": false
   },
   {
-    "slug": "layton-lights-switch-on",
-    "title": "Layton Christmas Lights Switch-On",
-    "date": "2026-11-27",
-    "time": "From 5:15pm (lights on at 6:15pm)",
-    "location": "Layton Square, Westcliffe Drive, Blackpool FY3",
-    "category": "Community",
-    "cost": "free",
-    "image": "/images/layton-christmas-lights-switch-on-27-november.webp",
-    "link": "https://www.facebook.com/laytonmethodist",
-    "description": "The Layton Christmas Lights Switch-On, organised by Layton Together and supported by Forward Project and local councillors. Friday 27 November, event from 5:15pm, lights switched on at 6:15pm, on Westcliffe Drive, Layton. Special guests, live music, stalls, a treasure hunt, a book give-away and a brass band. Temporary road closures are in place from 5pm to 7pm.",
-    "pinned": false,
-    "page": "/events/layton-lights-switch-on/"
-  },
-  {
-    "slug": "christmas-market-christ-king-church-21-november",
-    "title": "Christmas Market at Christ King Church",
-    "date": "2026-11-21",
-    "time": "11:00am-3:00pm",
-    "location": "Christ King Church, 241 Bispham Road, Blackpool FY2 0LB",
-    "category": "Community",
-    "cost": "free",
-    "image": "/images/christmas-market-christ-king-church.webp",
-    "description": "Lots of handmade gifts, unique finds and treats, with something for everyone. A great way to get a head start on your Christmas shopping while supporting local small businesses. Stalls so far include Boo Blooms, Resin by Olivia, Bling by Amy, Inner Sparkle, The Dessert Lab and more, with Mr Whippy Blackpool outside serving ice creams and waffles. Saturday 21 November 2026, 11am-3pm. Free entry.",
-    "pinned": false,
-    "page": "/events/christmas-market-christ-king-church/"
-  },
-  {
     "slug": "elf-jr-the-musical-20-december",
     "title": "Elf Jr. The Musical",
     "date": "2026-12-20",
@@ -92,19 +65,6 @@
     "page": "/events/layton-police-and-community-together/"
   },
   {
-    "slug": "lancashire-women-games-night-24-november",
-    "title": "Games Night at Lancashire Women Blackpool Hub",
-    "date": "2026-11-24",
-    "time": "6pm-7:30pm",
-    "location": "Lancashire Women Blackpool Hub, Church Street, Blackpool",
-    "category": "Social",
-    "image": "/images/lancashire-women-tuesday-nights.webp",
-    "link": "https://www.facebook.com/LancashireWomen",
-    "description": "Games Night at the Lancashire Women Blackpool Hub, part of their new weekly Tuesday evening sessions. Just drop in, no need to sign up. Tuesday 24 November 2026, 6pm-7:30pm at 255 Church Street, Blackpool FY1 3PB, just outside Layton.",
-    "pinned": false,
-    "page": "/events/lancashire-women-tuesday-nights/"
-  },
-  {
     "slug": "lancashire-women-karaoke-night-8-december",
     "title": "Karaoke Night at Lancashire Women Blackpool Hub",
     "date": "2026-12-08",
@@ -129,18 +89,6 @@
     "description": "Wellbeing Night at the Lancashire Women Blackpool Hub, part of their new weekly Tuesday evening sessions. Just drop in, no need to sign up. Tuesday 22 December 2026, 6pm-7:30pm at 255 Church Street, Blackpool FY1 3PB, just outside Layton.",
     "pinned": false,
     "page": "/events/lancashire-women-tuesday-nights/"
-  },
-  {
-    "slug": "music-and-memory-social-layton-library-28-november",
-    "title": "Music & Memory Social at Layton Library",
-    "date": "2026-11-28",
-    "time": "10:30am-12:30pm",
-    "location": "Layton Library",
-    "category": "Community",
-    "image": "/images/music-and-memory-social-layton-library-and-the-grange.webp",
-    "description": "A new dementia-inclusive social for older residents, families and carers. Nostalgic songs, cherished memories, gentle singalongs and a lovely brew and a chat. Every Saturday at Layton Library from 28 November 2026, 10:30am-12:30pm. No singing skills needed.",
-    "pinned": false,
-    "page": "/events/music-and-memory-social/"
   },
   {
     "slug": "music-and-memory-social-the-grange-8-january",
@@ -272,30 +220,5 @@
     "description": "Friends of Layton Rec invite everyone to a magical Christmas celebration with Father Christmas, a bouncy castle, stalls, the Christmas light switch on and lots more fun. Friday 4 December, 5pm onwards at Layton Rec Play Park.",
     "pinned": false,
     "page": "/events/layton-rec-christmas-party/"
-  },
-  {
-    "slug": "retro-games-night-blackpool-recovery-hub-22-november",
-    "title": "Retro Games Night at Blackpool Recovery Hub",
-    "date": "2026-11-22",
-    "time": "6pm-9pm",
-    "location": "Blackpool Recovery Hub, 258 Church Street, Blackpool",
-    "category": "Social",
-    "image": "/images/retro-games-night-blackpool-recovery-hub-22-november.webp",
-    "description": "Blackpool Recovery Hub invite everyone to a night of retro gaming fun. Dust off those old favourites, bring your competitive side and enjoy a bit of nostalgia, good vibes and great company. Sunday 22 November, 6pm-9pm at Blackpool Recovery Hub, 258 Church Street. Everyone welcome.",
-    "pinned": false,
-    "page": "/events/retro-games-night/"
-  },
-  {
-    "slug": "brunswick-community-garden-christmas-lights-switch-on-27-november",
-    "title": "Christmas Lights Switch On at Brunswick Community Garden",
-    "date": "2026-11-27",
-    "time": "4:30pm-7:30pm (lights on at 6pm)",
-    "location": "Brunswick Community Garden, Blackpool",
-    "category": "Family & Kids",
-    "cost": "free",
-    "image": "/images/brunswick-community-garden-christmas-lights-switch-on-27-november.webp",
-    "description": "A free family Christmas event at Brunswick Community Garden. Blackpool Boys & Girls Club, opposite the garden, is open from 4:30pm to 7:30pm for family arts and crafts, including bauble making, hot chocolates and biscuit decorating, with carols and the Christmas lights switched on at 6pm. Friday 27 November. Normal club sessions are not running. All welcome.",
-    "pinned": false,
-    "page": "/events/brunswick-christmas-lights-switch-on/"
   }
 ]
