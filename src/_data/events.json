@@ -276,5 +276,19 @@
     "description": "Layton Methodist Church is hosting this year's Christmas Memorial Service on behalf of Layton Funeral Directors, T. H. Fenton Funeral Directors, Cleveleys, and J. & A. Porter Funeral Directors, Lytham. An evening of remembrance with Christmas carols, a chance to light a candle and place the names of loved ones on the memory tree. Wednesday 2 December, 6.30pm. Everyone is warmly welcome.",
     "pinned": false,
     "page": "/events/christmas-memorial-service/"
+  },
+  {
+    "slug": "family-cook-and-eat-pasta-bake-layton-methodist-3-december",
+    "title": "Free Family Cook and Eat: Homemade Pasta Bake",
+    "date": "2026-12-03",
+    "time": "4pm",
+    "location": "Forward Centre, Layton Methodist, Westcliffe Drive, Blackpool FY3 7DZ",
+    "category": "Family & Kids",
+    "cost": "free",
+    "image": "/images/family-cook-and-eat-pasta-bake-layton-methodist-3-december.webp",
+    "link": "https://www.tinyurl.com/laytonmethodist",
+    "description": "Layton Methodist's free Family Cook and Eat sessions are back by popular demand. Families make a homemade pasta bake together at the Forward Centre, learn some practical cooking skills and sit down to enjoy the meal before heading home. Thursday 3 December, 4pm. Free for the whole family, all ingredients provided. No cooking experience needed. Children must be accompanied by a responsible adult throughout. Advance booking essential.",
+    "pinned": false,
+    "page": "/events/family-cook-and-eat-pasta-bake/"
   }
 ]

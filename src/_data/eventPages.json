@@ -1330,5 +1330,81 @@
       "url": "https://www.facebook.com/laytonmethodist"
     },
     "lead": "Wednesday 2 December 2026, 6.30pm at Layton Methodist Church, Westcliffe Drive. Everyone is welcome."
+  },
+  {
+    "slug": "family-cook-and-eat-pasta-bake",
+    "title": "Free Family Cook and Eat: Homemade Pasta Bake",
+    "kicker": "Family & Kids",
+    "theme": "orange",
+    "summary": "A free Family Cook and Eat session at the Forward Centre, Layton Methodist, Westcliffe Drive, on Thursday 3 December 2026 at 4pm. Make a homemade pasta bake together and eat it before heading home. All ingredients provided. Booking essential.",
+    "ogImage": "/images/og/events/family-cook-and-eat-pasta-bake.jpg",
+    "posters": [
+      {
+        "src": "/images/family-cook-and-eat-pasta-bake-layton-methodist-3-december.webp",
+        "alt": "Poster for the Forward Project Free Cook and Eat Family Session. Helping you move Forward with life skills. Homemade pasta bake, all ingredients included. Thursday 3 December, 4pm, Layton Methodist Forward Centre, Westcliffe Drive FY3 7DZ. Book now via Eventbrite at tinyurl.com/laytonmethodist. Layton Methodist Registered Charity 1194986."
+      }
+    ],
+    "sessions": [
+      {
+        "dateLabel": "Thursday 3 December 2026",
+        "time": "4pm",
+        "start": "2026-12-03T16:00:00+00:00"
+      }
+    ],
+    "venue": {
+      "name": "Forward Centre, Layton Methodist",
+      "street": "Westcliffe Drive",
+      "locality": "Blackpool",
+      "postcode": "FY3 7DZ"
+    },
+    "cost": "Free",
+    "offers": {
+      "price": "0"
+    },
+    "facts": [
+      {
+        "label": "Cost",
+        "value": "Free for the whole family, all ingredients provided"
+      },
+      {
+        "label": "Booking",
+        "value": "Advance booking essential via Eventbrite"
+      },
+      {
+        "label": "Good to know",
+        "value": "No cooking experience needed. Children must be accompanied by a responsible adult throughout"
+      },
+      {
+        "label": "Presented by",
+        "value": "Layton Methodist (Forward Project)"
+      }
+    ],
+    "intro": "Layton Methodist's free Family Cook and Eat sessions are back by popular demand. This time the family menu is a delicious homemade pasta bake.",
+    "sections": [
+      {
+        "heading": "What's happening",
+        "html": "<p>Spend time together as a family, learn some practical cooking skills and sit down to enjoy your meal together before heading home. That is tea sorted for the evening.</p>"
+      },
+      {
+        "heading": "Come along",
+        "html": "<p>Thursday 3 December at 4pm, Forward Centre, Layton Methodist, Westcliffe Drive, Blackpool FY3 7DZ. Free for the whole family with all ingredients provided. Everyone is welcome, no cooking experience needed, and children must be accompanied by a responsible adult throughout.</p>"
+      },
+      {
+        "heading": "Booking",
+        "html": "<p>Advance booking is essential. Book your free places via Eventbrite using the link below.</p>"
+      }
+    ],
+    "links": [
+      {
+        "type": "tickets",
+        "label": "Book your free places",
+        "url": "https://www.tinyurl.com/laytonmethodist",
+        "primary": true
+      }
+    ],
+    "organiser": {
+      "name": "Layton Methodist"
+    },
+    "lead": "Thursday 3 December 2026, 4pm at the Forward Centre, Layton Methodist. Free, booking essential."
   }
 ]
