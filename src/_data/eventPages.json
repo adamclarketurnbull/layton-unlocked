@@ -1264,5 +1264,71 @@
       "name": "Happy Lions baby group Layton"
     },
     "lead": "Saturday 5 December 2026 from 12 noon at The Victory Pub, Caunce Street, Blackpool. Affordable family fun."
+  },
+  {
+    "slug": "christmas-memorial-service",
+    "title": "Christmas Memorial Service at Layton Methodist Church",
+    "kicker": "Community",
+    "theme": "purple",
+    "summary": "A Christmas Memorial Service at Layton Methodist Church, Westcliffe Drive, on Wednesday 2 December 2026 at 6.30pm. Christmas carols, a candle to light and a memory tree for the names of loved ones. Everyone is welcome.",
+    "ogImage": "/images/og/events/christmas-memorial-service.jpg",
+    "posters": [
+      {
+        "src": "/images/christmas-memorial-service-layton-methodist-2-december.webp",
+        "alt": "Poster for the Christmas Memorial Service, Wednesday 2nd December, 6.30pm. Join us in remembering loved ones. Light a candle, sing carols and place their name on our memory tree. Layton Methodist Church, 1 Westcliffe Drive, Blackpool FY3 7DZ. Hosted on behalf of Layton Funeral Directors, T. H. Fenton Funeral Directors and J. & A. Porter Funeral Directors."
+      }
+    ],
+    "sessions": [
+      {
+        "dateLabel": "Wednesday 2 December 2026",
+        "time": "6.30pm",
+        "start": "2026-12-02T18:30:00+00:00",
+        "end": "2026-12-02T20:00:00+00:00"
+      }
+    ],
+    "venue": {
+      "name": "Layton Methodist Church",
+      "street": "1 Westcliffe Drive",
+      "locality": "Blackpool",
+      "postcode": "FY3 7DZ"
+    },
+    "facts": [
+      {
+        "label": "What happens",
+        "value": "Christmas carols, lighting a candle and placing names on the memory tree"
+      },
+      {
+        "label": "Hosted for",
+        "value": "Layton Funeral Directors, T. H. Fenton Funeral Directors (Cleveleys) and J. & A. Porter Funeral Directors (Lytham)"
+      },
+      {
+        "label": "Who can come",
+        "value": "Everyone is warmly welcome"
+      }
+    ],
+    "intro": "Christmas can be a particularly difficult time when we are missing someone we love. Layton Methodist Church is hosting a special evening of remembrance on behalf of three local funeral directors.",
+    "sections": [
+      {
+        "heading": "What's happening",
+        "html": "<p>An evening of remembrance with Christmas carols, an opportunity to light a candle and the chance to place the names of loved ones on the memory tree.</p>"
+      },
+      {
+        "heading": "Come along",
+        "html": "<p>Wednesday 2 December at 6.30pm, Layton Methodist Church, 1 Westcliffe Drive, Blackpool FY3 7DZ. Everyone is warmly welcome.</p>"
+      }
+    ],
+    "links": [
+      {
+        "type": "facebook",
+        "label": "Layton Methodist on Facebook",
+        "url": "https://www.facebook.com/laytonmethodist",
+        "primary": true
+      }
+    ],
+    "organiser": {
+      "name": "Layton Methodist Church",
+      "url": "https://www.facebook.com/laytonmethodist"
+    },
+    "lead": "Wednesday 2 December 2026, 6.30pm at Layton Methodist Church, Westcliffe Drive. Everyone is welcome."
   }
 ]
