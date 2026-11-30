@@ -1059,6 +1059,11 @@ a.wo-card:hover, .help-tile:hover, .story-card:hover { transform: translate(-2px
 .stories__grid .story-card__summary { font-size: .92rem; line-height: 1.5; }
 .stories__grid .story-card { padding-bottom: 1.1rem; }
 
+/* Pull quotes in stories */
+.pullquote{display:block;margin:1.4rem 0;padding:1rem 1.2rem;border-left:6px solid var(--teal,#7CC28F);background:rgba(255,255,255,.75);border-radius:0 12px 12px 0;font-size:1.15em;font-weight:700;line-height:1.4}
+.pullquote__by{display:block;margin-top:.5rem;font-size:.8em;font-weight:600;opacity:.75}
+.pullquote__by::before{content:"- "}
+
 /* Christmas extras */
 .hero::before{background:linear-gradient(180deg,rgba(11,42,32,.55),rgba(11,42,32,.28) 45%,rgba(60,15,15,.6))!important}
 .ev-hero{padding-top:96px!important}

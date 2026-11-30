@@ -1,5 +1,61 @@
 [
   {
+    "slug": "new-nappy-nook-for-grange-and-layton",
+    "title": "A New Nappy Nook For Grange & Layton",
+    "kicker": "Can you help?",
+    "badge": "orange",
+    "theme": "pink",
+    "date": "2026-11-30",
+    "image": "/images/story-nappy-nook.webp",
+    "imageFit": "cover",
+    "imageAlt": "Graphic reading: A new Nappy Nook for Grange and Layton. Free nappies, baby essentials and toiletries. Open 7 days a week.",
+    "ogImage": "/images/og/stories/nappy-nook.jpg",
+    "summary": "Jo Whitehead is selling Christmas decorations to raise money for a shed for The Nappy Nook, a free pick-up point for nappies, baby essentials and toiletries that will be open seven days a week.",
+    "intro": "Jo Whitehead is setting up The Nappy Nook, where local families will be able to pick up free nappies, baby essentials and toiletries seven days a week, and she is selling Christmas decorations to pay for the shed it needs.",
+    "paragraphs": [
+      "Jo plans to run The Nappy Nook from the side of her house, open seven days a week, so local families can pick up free nappies, baby essentials and toiletries when they need them.",
+      "<span class=\"pullquote\">“I want local families to be able to pick up nappies, baby essentials and toiletries when they need them, without having to ask or worry about the cost.”<span class=\"pullquote__by\">Jo Whitehead</span></span>",
+      "To pay for the shed, Jo is selling Christmas decorations at £2 each or 3 for £5. You can paint and decorate them at home or leave them plain, which makes them a lovely little Christmas activity for children.",
+      "To order, pay through Jo's <a href=\"https://gofund.me/f78b1c0f3\" target=\"_blank\" rel=\"noopener\">GoFundMe</a>, then message her with how many you would like and whether you need delivery. Jo can deliver locally.",
+      "<span class=\"pullquote\">“It will be open seven days a week at the side of my house, so there’s always somewhere families can pop by.”<span class=\"pullquote__by\">Jo Whitehead</span></span>",
+      "Jo is raising the money as an individual. The Nappy Nook is not a charity or CIC. Even a share of her <a href=\"https://www.facebook.com/share/r/1A2nx4paVw/\" target=\"_blank\" rel=\"noopener\">post</a> would mean a lot."
+    ],
+    "links": [
+      {
+        "label": "Order and donate on GoFundMe",
+        "url": "https://gofund.me/f78b1c0f3",
+        "primary": true
+      },
+      {
+        "label": "See Jo's post on Facebook",
+        "url": "https://www.facebook.com/share/r/1A2nx4paVw/"
+      }
+    ],
+    "facts": [
+      {
+        "label": "Price",
+        "value": "£2 each or 3 for £5"
+      },
+      {
+        "label": "How to order",
+        "value": "Pay via GoFundMe, then message Jo with your quantity and whether you need delivery"
+      },
+      {
+        "label": "Delivery",
+        "value": "Jo can deliver locally"
+      },
+      {
+        "label": "The Nappy Nook",
+        "value": "Free nappies, baby essentials and toiletries, open 7 days a week"
+      },
+      {
+        "label": "Run by",
+        "value": "Jo Whitehead, as an individual (not a charity or CIC)"
+      }
+    ],
+    "source": "a post from Jo Whitehead"
+  },
+  {
     "slug": "pedal-power-big-bike-giveaway",
     "title": "Free refurbished bikes for Blackpool: Pedal Power Big Bike Giveaway on 12 December",
     "kicker": "Free bikes",
