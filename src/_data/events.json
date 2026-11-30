@@ -279,5 +279,79 @@
     "description": "Streetlife's week at The Base is packed with activities, delicious food and festive fun, from sleigh painting and board games to baking and making bird feeders. Mon: Cook & Eat 10.30am-12pm (Submelts), drop-in 12.30-3.30pm (sleigh painting). Tue: drop-in 12.30-3.30pm (hotdogs, board games). Wed: Cook & Eat 10.30am-12pm (curry and rice), Sports Centre and making bird feeders. Thu: drop-in 12.30-3.30pm (chilli con carne, baking). The Base is closed on Friday while Streetlife are at the Christmas markets in St John's.",
     "pinned": false,
     "page": "/events/streetlife-weekly-plan/"
+  },
+  {
+    "slug": "christingle-and-toy-service-st-marks-church-13-december",
+    "title": "Christingle & Toy Service at St Mark's Church",
+    "date": "2026-12-13",
+    "time": "11am",
+    "location": "St Mark's Church, Layton, Blackpool",
+    "category": "Community",
+    "image": "/images/st-marks-christmas-services.webp",
+    "description": "A Christingle and Toy Service at St Mark's Church, Layton. Sunday 13 December 2026, 11am. Part of St Mark's Church Layton's Christmas services, inviting you to discover the story behind the greatest gift of all.",
+    "pinned": false,
+    "page": "/events/st-marks-christmas-services/"
+  },
+  {
+    "slug": "candlelight-carol-service-st-marks-church-20-december",
+    "title": "Candlelight Carol Service at St Mark's Church",
+    "date": "2026-12-20",
+    "time": "7pm",
+    "location": "St Mark's Church, Layton, Blackpool",
+    "category": "Community",
+    "image": "/images/st-marks-christmas-services.webp",
+    "description": "A Candlelight Carol Service at St Mark's Church, Layton. Sunday 20 December 2026, 7pm. Part of St Mark's Church Layton's Christmas services, inviting you to discover the story behind the greatest gift of all.",
+    "pinned": false,
+    "page": "/events/st-marks-christmas-services/"
+  },
+  {
+    "slug": "nativity-service-st-marks-church-24-december",
+    "title": "Nativity Service at St Mark's Church",
+    "date": "2026-12-24",
+    "time": "3pm",
+    "location": "St Mark's Church, Layton, Blackpool",
+    "category": "Community",
+    "image": "/images/st-marks-christmas-services.webp",
+    "description": "A Nativity Service at St Mark's Church, Layton. Thursday 24 December 2026, 3pm. Part of St Mark's Church Layton's Christmas services, inviting you to discover the story behind the greatest gift of all.",
+    "pinned": false,
+    "page": "/events/st-marks-christmas-services/"
+  },
+  {
+    "slug": "midnight-communion-st-marks-church-24-december",
+    "title": "Midnight Communion at St Mark's Church",
+    "date": "2026-12-24",
+    "time": "11:15pm",
+    "location": "St Mark's Church, Layton, Blackpool",
+    "category": "Community",
+    "image": "/images/st-marks-christmas-services.webp",
+    "description": "Midnight Communion at St Mark's Church, Layton. Thursday 24 December 2026, 11:15pm. Part of St Mark's Church Layton's Christmas services, inviting you to discover the story behind the greatest gift of all.",
+    "pinned": false,
+    "page": "/events/st-marks-christmas-services/"
+  },
+  {
+    "slug": "family-communion-st-marks-church-25-december",
+    "title": "Christmas Day Family Communion at St Mark's Church",
+    "date": "2026-12-25",
+    "time": "10:30am",
+    "location": "St Mark's Church, Layton, Blackpool",
+    "category": "Community",
+    "image": "/images/st-marks-christmas-services.webp",
+    "description": "Family Communion on Christmas morning at St Mark's Church, Layton. Friday 25 December 2026, 10:30am. Part of St Mark's Church Layton's Christmas services, inviting you to discover the story behind the greatest gift of all.",
+    "pinned": false,
+    "page": "/events/st-marks-christmas-services/"
+  },
+  {
+    "slug": "pedal-power-big-bike-giveaway-blackpool-sports-centre-12-december",
+    "title": "Pedal Power Big Bike Giveaway at Blackpool Sports Centre",
+    "date": "2026-12-12",
+    "time": "10am",
+    "location": "The Arena, Blackpool Sports Centre",
+    "category": "Community",
+    "cost": "free",
+    "image": "/images/pedal-power-big-bike-giveaway-12-december.webp",
+    "link": "https://www.activeblackpool.co.uk",
+    "description": "The Pedal Power Volunteer Team is giving away refurbished bikes to the Blackpool community this Christmas. Saturday 12 December, 10am, The Arena, Blackpool Sports Centre. The bikes have been restored by local volunteers through Pedal Power, Active Blackpool's community bike project. Free bikes, first come, first served.",
+    "pinned": false,
+    "page": "/events/pedal-power-big-bike-giveaway/"
   }
 ]

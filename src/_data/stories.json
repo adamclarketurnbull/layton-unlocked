@@ -1,5 +1,56 @@
 [
   {
+    "slug": "pedal-power-big-bike-giveaway",
+    "title": "Free refurbished bikes for Blackpool: Pedal Power Big Bike Giveaway on 12 December",
+    "kicker": "Free bikes",
+    "badge": "orange",
+    "theme": "yellow",
+    "date": "2026-11-30",
+    "image": "/images/pedal-power-big-bike-giveaway-12-december.webp",
+    "imageFit": "contain",
+    "imageAlt": "Poster for the Pedal Power Big Bike Giveaway. The Pedal Power Volunteer Team is giving away refurbished bikes to the Blackpool community this Christmas. Saturday 12th December, 10:00am, The Arena, Blackpool Sports Centre. The bikes have been lovingly restored by local volunteers through Pedal Power, Active Blackpool's community bike project. Free bikes, first come, first served. Active Blackpool.",
+    "ogImage": "/images/og/stories/pedal-power-big-bike-giveaway.jpg",
+    "summary": "The Pedal Power Volunteer Team and Active Blackpool are giving away refurbished bikes at The Arena, Blackpool Sports Centre, on Saturday 12 December at 10am. First come, first served.",
+    "intro": "This Christmas, the Pedal Power Volunteer Team is giving away refurbished bikes to the Blackpool community, free, at a Big Bike Giveaway on Saturday 12 December.",
+    "paragraphs": [
+      "<a href=\"https://www.activeblackpool.co.uk\" target=\"_blank\" rel=\"noopener\">Active Blackpool</a>'s community bike project, Pedal Power, has had volunteers lovingly restoring bikes, and the Pedal Power Volunteer Team is now giving them away to the Blackpool community. The Big Bike Giveaway is at The Arena, Blackpool Sports Centre, on Saturday 12 December at 10am. The bikes are free, first come, first served.",
+      "The scheme is about supporting active and sustainable travel and helping more people enjoy cycling, with every bike refurbished by local volunteers.",
+      "Adam, who runs Layton Unlocked, has already got a bike through the scheme and recommends it.",
+      "Active Blackpool also runs plenty more. You can ask about volunteering opportunities, the sportswear bank that runs every Friday, and the mental health walks and cycles. Craig Wilson is the front line worker at Active Blackpool to ask. You can find Active Blackpool on their website, or call in at the giveaway to say hello.",
+      "You can see the event details on our <a href=\"/events/pedal-power-big-bike-giveaway/\">Pedal Power Big Bike Giveaway event page</a>."
+    ],
+    "links": [
+      {
+        "label": "Visit Active Blackpool",
+        "url": "https://www.activeblackpool.co.uk",
+        "primary": true
+      },
+      {
+        "label": "Event details",
+        "url": "/events/pedal-power-big-bike-giveaway/"
+      }
+    ],
+    "facts": [
+      {
+        "label": "When",
+        "value": "Saturday 12 December 2026, 10am"
+      },
+      {
+        "label": "Where",
+        "value": "The Arena, Blackpool Sports Centre"
+      },
+      {
+        "label": "Cost",
+        "value": "Free bikes, first come, first served"
+      },
+      {
+        "label": "Also ask about",
+        "value": "Volunteering, the Friday sportswear bank, and mental health walks and cycles. Ask Craig Wilson at Active Blackpool"
+      }
+    ],
+    "source": "a poster from Active Blackpool"
+  },
+  {
     "slug": "big-food-project-reaches-25000-target",
     "title": "The Big Food Project reaches its £25,000 Crowdfunder target",
     "kicker": "Good news",
