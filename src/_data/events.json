@@ -118,32 +118,6 @@
     "page": "/events/20p-toy-sale/"
   },
   {
-    "slug": "free-christmas-party-the-victory-pub-29-november",
-    "title": "Free Christmas Party at The Victory Pub",
-    "date": "2026-11-29",
-    "time": "2pm-5pm",
-    "location": "The Victory Pub, Caunce Street, Blackpool",
-    "category": "Family & Kids",
-    "cost": "free",
-    "image": "/images/free-christmas-party-the-victory-pub-29-november.webp",
-    "description": "Blackpool Mums & Babies by Ameelia invite everyone to a free Christmas party to say a huge thank you to the community. Free disco, free buffet, free face painting and a free visit from Santa, plus games, dancing and festive fun. Sunday 29 November, 2pm-5pm at The Victory Pub, Caunce Street, Blackpool. Donations welcome, never expected, supporting the Christmas Present Drive and future community activities.",
-    "pinned": false,
-    "page": "/events/free-christmas-party/"
-  },
-  {
-    "slug": "streetlife-festive-family-fun-day-layton-institute-29-november",
-    "title": "Festive Family Fun Day at Layton Institute",
-    "date": "2026-11-29",
-    "time": "1pm-4pm",
-    "location": "Layton Institute, Westcliffe Drive, Blackpool",
-    "category": "Family & Kids",
-    "cost": "free",
-    "image": "/images/streetlife-festive-family-fun-day-layton-institute-29-november.webp",
-    "description": "Streetlife invite families to a free Festive Family Fun Day at Layton Institute. Santa's Grotto, Christmas crafts, festive games, Christmas gifts, raffle and tombola, cake stall, hot food and a lucky dip. Sunday 29 November, 1pm-4pm. Free entry, and every penny raised supports Streetlife and the young people they help across Blackpool.",
-    "pinned": false,
-    "page": "/events/festive-family-fun-day/"
-  },
-  {
     "slug": "christmas-fayre-and-lights-switch-on-the-grange-1-december",
     "title": "Christmas Fayre and Lights Switch On at The Grange",
     "date": "2026-12-01",
@@ -290,5 +264,20 @@
     "description": "Layton Methodist's free Family Cook and Eat sessions are back by popular demand. Families make a homemade pasta bake together at the Forward Centre, learn some practical cooking skills and sit down to enjoy the meal before heading home. Thursday 3 December, 4pm. Free for the whole family, all ingredients provided. No cooking experience needed. Children must be accompanied by a responsible adult throughout. Advance booking essential.",
     "pinned": false,
     "page": "/events/family-cook-and-eat-pasta-bake/"
+  },
+  {
+    "slug": "streetlife-weekly-plan-the-base-30-november",
+    "title": "Streetlife at The Base: this week's plan (w/c 30 November)",
+    "date": "2026-11-30",
+    "endDate": "2026-12-03",
+    "time": "Mon-Thu, see the weekly plan",
+    "location": "The Base, 48 Buchanan Street, Blackpool",
+    "category": "Community",
+    "cost": "free",
+    "image": "/images/streetlife-weekly-plan-the-base-30-november.webp",
+    "link": "https://www.facebook.com/share/1BDCYWpxDX/",
+    "description": "Streetlife's week at The Base is packed with activities, delicious food and festive fun, from sleigh painting and board games to baking and making bird feeders. Mon: Cook & Eat 10.30am-12pm (Submelts), drop-in 12.30-3.30pm (sleigh painting). Tue: drop-in 12.30-3.30pm (hotdogs, board games). Wed: Cook & Eat 10.30am-12pm (curry and rice), Sports Centre and making bird feeders. Thu: drop-in 12.30-3.30pm (chilli con carne, baking). The Base is closed on Friday while Streetlife are at the Christmas markets in St John's.",
+    "pinned": false,
+    "page": "/events/streetlife-weekly-plan/"
   }
 ]

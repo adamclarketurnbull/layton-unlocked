@@ -1406,5 +1406,135 @@
       "name": "Layton Methodist"
     },
     "lead": "Thursday 3 December 2026, 4pm at the Forward Centre, Layton Methodist. Free, booking essential."
+  },
+  {
+    "slug": "streetlife-weekly-plan",
+    "title": "Streetlife at The Base: this week's plan (w/c 30 November)",
+    "kicker": "Community",
+    "theme": "purple",
+    "summary": "Streetlife's weekly plan at The Base, 48 Buchanan Street, for the week commencing 30 November 2026: Cook & Eat sessions, drop-ins, sleigh painting, board games, baking and bird feeders. The Base is closed on Friday.",
+    "ogImage": "/images/og/events/streetlife-weekly-plan.jpg",
+    "posters": [
+      {
+        "src": "/images/streetlife-weekly-plan-the-base-30-november.webp",
+        "alt": "Streetlife Weekly Plan for The Base, 48 Buchanan Street, week commencing 30th November 2026. Monday: Cook and Eat 10.30 to 12pm, Submelts; Drop in 12.30 to 3.30pm, sleigh painting. Tuesday: Drop in 12.30 to 3.30pm, hotdogs; board games. Wednesday: Cook and Eat 10.30 to 12pm, curry and rice; Sports Centre and making bird feeders. Thursday: Drop in 12.30 to 3.30pm, chilli con carne; baking. Friday: no YAG, The Base closed for the Xmas markets at St John's Square."
+      }
+    ],
+    "seriesName": "Streetlife at The Base",
+    "sessions": [
+      {
+        "name": "Monday Cook & Eat",
+        "dateLabel": "Monday 30 November 2026",
+        "time": "10.30am to 12pm",
+        "start": "2026-11-30T10:30:00+00:00",
+        "blurb": "Cook & Eat: Submelts.",
+        "venue": "The Base",
+        "venueName": "The Base",
+        "street": "48 Buchanan Street",
+        "locality": "Blackpool"
+      },
+      {
+        "name": "Monday Drop-in",
+        "dateLabel": "Monday 30 November 2026",
+        "time": "12.30pm to 3.30pm",
+        "start": "2026-11-30T12:30:00+00:00",
+        "blurb": "Drop-in with sleigh painting.",
+        "venue": "The Base",
+        "venueName": "The Base",
+        "street": "48 Buchanan Street",
+        "locality": "Blackpool"
+      },
+      {
+        "name": "Tuesday Drop-in",
+        "dateLabel": "Tuesday 1 December 2026",
+        "time": "12.30pm to 3.30pm",
+        "start": "2026-12-01T12:30:00+00:00",
+        "blurb": "Drop-in with hotdogs and board games.",
+        "venue": "The Base",
+        "venueName": "The Base",
+        "street": "48 Buchanan Street",
+        "locality": "Blackpool"
+      },
+      {
+        "name": "Wednesday Cook & Eat",
+        "dateLabel": "Wednesday 2 December 2026",
+        "time": "10.30am to 12pm",
+        "start": "2026-12-02T10:30:00+00:00",
+        "blurb": "Cook & Eat: curry and rice.",
+        "venue": "The Base",
+        "venueName": "The Base",
+        "street": "48 Buchanan Street",
+        "locality": "Blackpool"
+      },
+      {
+        "name": "Wednesday: Sports Centre and bird feeders",
+        "dateLabel": "Wednesday 2 December 2026",
+        "time": "See the weekly plan",
+        "start": "2026-12-02T13:00:00+00:00",
+        "blurb": "Sports Centre, and making bird feeders.",
+        "venue": "The Base",
+        "venueName": "The Base",
+        "street": "48 Buchanan Street",
+        "locality": "Blackpool"
+      },
+      {
+        "name": "Thursday Drop-in",
+        "dateLabel": "Thursday 3 December 2026",
+        "time": "12.30pm to 3.30pm",
+        "start": "2026-12-03T12:30:00+00:00",
+        "blurb": "Drop-in with chilli con carne and baking.",
+        "venue": "The Base",
+        "venueName": "The Base",
+        "street": "48 Buchanan Street",
+        "locality": "Blackpool"
+      }
+    ],
+    "venue": {
+      "name": "The Base",
+      "street": "48 Buchanan Street",
+      "locality": "Blackpool"
+    },
+    "cost": "Free",
+    "offers": {
+      "price": "0"
+    },
+    "facts": [
+      {
+        "label": "Where",
+        "value": "The Base, 48 Buchanan Street, Blackpool"
+      },
+      {
+        "label": "Friday 4 December",
+        "value": "The Base is closed, as Streetlife will be at the Christmas markets in St John's"
+      },
+      {
+        "label": "Presented by",
+        "value": "Streetlife"
+      }
+    ],
+    "intro": "Streetlife are at The Base for another week packed with activities, delicious food and festive fun. From sleigh painting and board games to baking and making bird feeders, there is plenty to get involved in.",
+    "sections": [
+      {
+        "heading": "This week at The Base",
+        "html": "<ul><li><strong>Monday:</strong> Cook &amp; Eat 10.30am to 12pm (Submelts). Drop-in 12.30pm to 3.30pm (sleigh painting).</li><li><strong>Tuesday:</strong> Drop-in 12.30pm to 3.30pm (hotdogs and board games).</li><li><strong>Wednesday:</strong> Cook &amp; Eat 10.30am to 12pm (curry and rice). Sports Centre and making bird feeders.</li><li><strong>Thursday:</strong> Drop-in 12.30pm to 3.30pm (chilli con carne and baking).</li></ul>"
+      },
+      {
+        "heading": "Please note",
+        "html": "<p>The Base will be closed on Friday 4 December as Streetlife will be at the Christmas markets in St John's. There is no YAG session that day.</p>"
+      }
+    ],
+    "links": [
+      {
+        "type": "facebook",
+        "label": "Streetlife on Facebook",
+        "url": "https://www.facebook.com/share/1BDCYWpxDX/",
+        "primary": true
+      }
+    ],
+    "organiser": {
+      "name": "Streetlife",
+      "url": "https://www.facebook.com/share/1BDCYWpxDX/"
+    },
+    "lead": "Week commencing 30 November 2026 at The Base, 48 Buchanan Street. Closed Friday."
   }
 ]
