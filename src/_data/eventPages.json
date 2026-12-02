@@ -1700,5 +1700,116 @@
       "url": "https://www.activeblackpool.co.uk"
     },
     "lead": "Saturday 12 December 2026, 10am at The Arena, Blackpool Sports Centre. Free bikes, first come, first served."
+  },
+  {
+    "slug": "christmas-at-layton-methodist",
+    "title": "Christmas at Layton Methodist",
+    "kicker": "Community",
+    "theme": "orange",
+    "summary": "Christmas services from Layton Methodist: Carol Service on 22 December, Christingle Service and Midnight Communion on 24 December, and Christmas Day Worship at New Central Methodist on 25 December.",
+    "ogImage": "/images/og/events/christmas-at-layton-methodist.jpg",
+    "posters": [
+      {
+        "src": "/images/christmas-at-layton-methodist.webp",
+        "alt": "Christmas at Layton Methodist. 22nd December, Carol Service at 10:30am, led by Rev Will Hunter. 24th December, Christingle Service at 4pm, refreshments served from 3:30pm, led by Rev D. McAloon. 24th December, Midnight Communion at 11:30pm, refreshments served from 11pm, led by Rev D. McAloon. Christmas Day Worship at 10:30am, held at New Central Methodist, led by Rev D. McAloon. Layton Methodist Church, Westcliffe Drive, Layton, Blackpool FY3 7DZ."
+      }
+    ],
+    "seriesName": "Christmas at Layton Methodist",
+    "sessions": [
+      {
+        "name": "Carol Service",
+        "dateLabel": "Tuesday 22 December 2026",
+        "time": "10:30am",
+        "start": "2026-12-22T10:30:00+00:00",
+        "blurb": "A Carol Service at Layton Methodist Church, led by Rev Will Hunter.",
+        "venue": "Layton Methodist Church",
+        "venueName": "Layton Methodist Church",
+        "locality": "Blackpool",
+        "street": "Westcliffe Drive",
+        "postcode": "FY3 7DZ"
+      },
+      {
+        "name": "Christingle Service",
+        "dateLabel": "Thursday 24 December 2026",
+        "time": "4pm, refreshments from 3:30pm",
+        "start": "2026-12-24T16:00:00+00:00",
+        "blurb": "A Christingle Service at Layton Methodist Church, led by Rev D. McAloon, with refreshments served from 3:30pm.",
+        "venue": "Layton Methodist Church",
+        "venueName": "Layton Methodist Church",
+        "locality": "Blackpool",
+        "street": "Westcliffe Drive",
+        "postcode": "FY3 7DZ"
+      },
+      {
+        "name": "Midnight Communion",
+        "dateLabel": "Thursday 24 December 2026",
+        "time": "11:30pm, refreshments from 11pm",
+        "start": "2026-12-24T23:30:00+00:00",
+        "blurb": "Midnight Communion at Layton Methodist Church, led by Rev D. McAloon, with refreshments served from 11pm.",
+        "venue": "Layton Methodist Church",
+        "venueName": "Layton Methodist Church",
+        "locality": "Blackpool",
+        "street": "Westcliffe Drive",
+        "postcode": "FY3 7DZ"
+      },
+      {
+        "name": "Christmas Day Worship",
+        "dateLabel": "Friday 25 December 2026",
+        "time": "10:30am",
+        "start": "2026-12-25T10:30:00+00:00",
+        "blurb": "Christmas Day Worship at New Central Methodist, led by Rev D. McAloon, as part of Layton Methodist's Christmas programme.",
+        "venue": "New Central Methodist",
+        "venueName": "New Central Methodist",
+        "locality": "Blackpool"
+      }
+    ],
+    "venue": {
+      "name": "Layton Methodist Church",
+      "street": "Westcliffe Drive",
+      "locality": "Blackpool",
+      "postcode": "FY3 7DZ"
+    },
+    "facts": [
+      {
+        "label": "Dates",
+        "value": "22, 24 and 25 December 2026"
+      },
+      {
+        "label": "Refreshments",
+        "value": "Served from 3:30pm before the Christingle Service and from 11pm before Midnight Communion"
+      },
+      {
+        "label": "Christmas Day",
+        "value": "Worship is held at New Central Methodist"
+      },
+      {
+        "label": "Presented by",
+        "value": "Layton Methodist"
+      }
+    ],
+    "intro": "Layton Methodist has a Christmas programme of services, from a Carol Service on 22 December to Christingle, Midnight Communion and Christmas Day Worship.",
+    "sections": [
+      {
+        "heading": "The services",
+        "html": "<ul><li><strong>Tuesday 22 December, 10:30am:</strong> Carol Service, led by Rev Will Hunter.</li><li><strong>Thursday 24 December, 4pm:</strong> Christingle Service, led by Rev D. McAloon. Refreshments served from 3:30pm.</li><li><strong>Thursday 24 December, 11:30pm:</strong> Midnight Communion, led by Rev D. McAloon. Refreshments served from 11pm.</li><li><strong>Friday 25 December, 10:30am:</strong> Christmas Day Worship, led by Rev D. McAloon, held at New Central Methodist.</li></ul>"
+      },
+      {
+        "heading": "Where",
+        "html": "<p>The Carol Service, Christingle Service and Midnight Communion are at Layton Methodist Church, Westcliffe Drive, Layton, Blackpool FY3 7DZ.</p>"
+      }
+    ],
+    "links": [
+      {
+        "type": "website",
+        "label": "Layton Methodist services and faith events",
+        "url": "https://laytonmethodist.org.uk/services-and-faith-events",
+        "primary": true
+      }
+    ],
+    "organiser": {
+      "name": "Layton Methodist",
+      "url": "https://laytonmethodist.org.uk/services-and-faith-events"
+    },
+    "lead": "Four Christmas services from Layton Methodist, 22 to 25 December 2026."
   }
 ]
