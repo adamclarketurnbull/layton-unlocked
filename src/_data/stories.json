@@ -1,5 +1,58 @@
 [
   {
+    "slug": "streetlife-at-the-base-christmas-week-7-december",
+    "title": "Streetlife at The Base: a week of Xmas pool, pizzas and thank you cards",
+    "kicker": "This week",
+    "badge": "teal",
+    "theme": "purple",
+    "date": "2026-12-07",
+    "image": "/images/streetlife-weekly-plan-the-base-7-december.webp",
+    "imageFit": "contain",
+    "imageAlt": "Streetlife Weekly Plan for The Base, 48 Buchanan Street, week commencing 7th December 2026. Monday: Cook and Eat 10.30 to 12pm, chilli con carne; Drop in 12.30 to 3.30pm, decorate the base for Xmas. Tuesday: Drop in 12.30 to 3.30pm, beans on toast with cheese; Xmas pool tournament. Wednesday: Cook and Eat 10.30 to 12pm, home made pizzas; Sports Centre, and making Xmas decorations (snowflakes). Thursday: Drop in 12.30 to 3.30pm, burger and chips; Arts and Crafts, thank you cards. Friday: YAG 11 to 12, games.",
+    "ogImage": "/images/og/stories/streetlife-christmas-week.jpg",
+    "summary": "Streetlife's week commencing 7 December at The Base is packed with festive activities, from decorating The Base and a Xmas pool tournament to home made pizzas, snowflakes and thank you cards.",
+    "intro": "It is a festive week at The Base, with Cook & Eat sessions, drop-ins, a Xmas pool tournament and plenty of crafts to get stuck into.",
+    "paragraphs": [
+      "<a href=\"https://www.facebook.com/share/1BDCYWpxDX/\" target=\"_blank\" rel=\"noopener\">Streetlife</a> have published their weekly plan for The Base, 48 Buchanan Street, for the week commencing 7 December, and it is full of Christmas fun.",
+      "<strong>Monday:</strong> Cook & Eat from 10.30am to 12pm, with chilli con carne on the menu. The drop-in runs from 12.30pm to 3.30pm and is all about decorating The Base for Xmas.",
+      "<strong>Tuesday:</strong> the drop-in from 12.30pm to 3.30pm serves beans on toast with cheese, and there is a Xmas pool tournament.",
+      "<strong>Wednesday:</strong> Cook & Eat from 10.30am to 12pm, making home made pizzas. The afternoon is a Sports Centre session, plus making Xmas decorations (snowflakes).",
+      "<strong>Thursday:</strong> the drop-in from 12.30pm to 3.30pm has burger and chips, with arts and crafts: making thank you cards.",
+      "<strong>Friday:</strong> YAG from 11 to 12, followed by games.",
+      "You can see the full week on our <a href=\"/events/streetlife-weekly-plan/\">Streetlife weekly plan page</a>."
+    ],
+    "links": [
+      {
+        "label": "Streetlife on Facebook",
+        "url": "https://www.facebook.com/share/1BDCYWpxDX/",
+        "primary": true
+      },
+      {
+        "label": "This week's plan",
+        "url": "/events/streetlife-weekly-plan/"
+      }
+    ],
+    "facts": [
+      {
+        "label": "Where",
+        "value": "The Base, 48 Buchanan Street, Blackpool"
+      },
+      {
+        "label": "Cook & Eat",
+        "value": "Monday and Wednesday, 10.30am to 12pm"
+      },
+      {
+        "label": "Drop-ins",
+        "value": "Monday to Thursday, 12.30pm to 3.30pm"
+      },
+      {
+        "label": "Friday",
+        "value": "YAG 11 to 12, then games"
+      }
+    ],
+    "source": "the Streetlife weekly plan"
+  },
+  {
     "slug": "new-nappy-nook-for-grange-and-layton",
     "title": "A New Nappy Nook For Grange & Layton",
     "kicker": "Can you help?",
