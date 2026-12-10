@@ -1,31 +1,5 @@
 [
   {
-    "slug": "craft-and-table-top-sale-5-december",
-    "title": "Craft and Table-Top Sale – 5 December",
-    "date": "2026-12-05",
-    "time": "9:30am",
-    "location": "Layton Methodist, Westcliffe Drive, Blackpool FY3 7DZ",
-    "category": "Arts",
-    "cost": "free",
-    "image": "/images/image-16.png",
-    "link": "https://www.facebook.com/laytonmethodist",
-    "description": "A morning of browsing, chatting and supporting local crafters and sellers, with a cuppa from the café. Proceeds go towards our new Youth and Skills Hub. Saturday 5 December 2026, doors open 9:30am. Layton Methodist, Westcliffe Drive, Blackpool FY3 7DZ. Café open for refreshments. Free entry, everyone welcome. Layton Methodist on Facebook →",
-    "pinned": false
-  },
-  {
-    "slug": "a-buble-christmas-starring-cameron-taylor",
-    "title": "A Bublé Christmas – Starring Cameron Taylor",
-    "date": "2026-12-06",
-    "time": "Doors 6:30pm · Show starts 7:30pm",
-    "location": "Layton Institute",
-    "category": "Arts",
-    "cost": "paid",
-    "image": "/images/buble-christmas-poster.jpg",
-    "link": "https://www.ticketsource.com/abublechristmas/t-ldxzegy",
-    "description": "A festive tribute night at Layton Institute – swing, jazz, pop and all the Christmas favourites, performed live by Cameron Taylor with a 3-piece band. Sunday 6th December, doors 6:30pm – show starts 7:30pm. Tickets £15, available via TicketSource or on the door.",
-    "pinned": false
-  },
-  {
     "slug": "elf-jr-the-musical-20-december",
     "title": "Elf Jr. The Musical",
     "date": "2026-12-20",
@@ -50,19 +24,6 @@
     "description": "AVR present Elf Jr. The Musical, a festive family show full of songs, dance and Christmas magic. Monday 21 December, 7pm at Layton Institute. Standard £12, concession (over 60 and under 16) £10.",
     "pinned": false,
     "page": "/events/elf-jr-the-musical/"
-  },
-  {
-    "slug": "lancashire-women-karaoke-night-8-december",
-    "title": "Karaoke Night at Lancashire Women Blackpool Hub",
-    "date": "2026-12-08",
-    "time": "6pm-7:30pm",
-    "location": "Lancashire Women Blackpool Hub, Church Street, Blackpool",
-    "category": "Social",
-    "image": "/images/lancashire-women-tuesday-nights.webp",
-    "link": "https://www.facebook.com/LancashireWomen",
-    "description": "Karaoke Night at the Lancashire Women Blackpool Hub, part of their new weekly Tuesday evening sessions. Just drop in, no need to sign up. Tuesday 8 December 2026, 6pm-7:30pm at 255 Church Street, Blackpool FY1 3PB, just outside Layton.",
-    "pinned": false,
-    "page": "/events/lancashire-women-tuesday-nights/"
   },
   {
     "slug": "lancashire-women-wellbeing-night-22-december",
@@ -105,19 +66,6 @@
     "page": "/events/20p-toy-sale/"
   },
   {
-    "slug": "christmas-bingo-the-grange-4-december",
-    "title": "Christmas Bingo at The Grange",
-    "date": "2026-12-04",
-    "time": "5pm (eyes down 5:15pm)",
-    "location": "The Grange, 2a Bathurst Avenue, Blackpool",
-    "category": "Social",
-    "image": "/images/christmas-at-the-grange-christmas-calendar-2026.webp",
-    "link": "https://www.facebook.com/profile.php?id=100064311027215",
-    "description": "Christmas Bingo at The Grange with some great prizes up for grabs. Friday 4 December, 5pm, eyes down at 5:15pm. Tickets go fast, so be quick. The Grange, 2a Bathurst Avenue, Blackpool.",
-    "pinned": false,
-    "page": "/events/christmas-at-the-grange/"
-  },
-  {
     "slug": "walking-nativity-the-grange-15-december",
     "title": "Walking Nativity at The Grange",
     "date": "2026-12-15",
@@ -144,32 +92,6 @@
     "page": "/events/christmas-at-the-grange/"
   },
   {
-    "slug": "festive-express-2026-forest-gate-baptist-church-3-december",
-    "title": "Festive Express 2026",
-    "date": "2026-12-03",
-    "time": "2pm-5:30pm",
-    "location": "Forest Gate Baptist Church, Blackpool",
-    "category": "Family & Kids",
-    "cost": "free",
-    "image": "/images/festive-express-2026-forest-gate-baptist-church-3-december.webp",
-    "description": "BFriend & Wellbeing, part of Community First, invite local families to Festive Express, a free marketplace-style Christmas event where everything is given away to anyone who wants to browse. Toy station, teen station, Christmas Eve boxes, free gift stalls, gift wrapping while you wait, festive family food ideas, crafts and activities and a free pop-up cafe. Thursday 3 December, 2pm-5:30pm at Forest Gate Baptist Church, Blackpool. No referral or booking needed. Donations of toys, gifts, wrapping supplies, toiletries and long-life food are being collected at Community First, Abingdon Street, until Wednesday 2 December.",
-    "pinned": false,
-    "page": "/events/festive-express-2026/",
-    "link": "https://facebook.com/events/s/bfriend-wellbeing-annual-festi/1427250752362216/"
-  },
-  {
-    "slug": "layton-rec-christmas-party-4-december",
-    "title": "Christmas Party at Layton Rec Play Park",
-    "date": "2026-12-04",
-    "time": "5pm onwards",
-    "location": "Layton Rec Play Park, Blackpool",
-    "category": "Family & Kids",
-    "image": "/images/layton-rec-christmas-party-4-december.webp",
-    "description": "Friends of Layton Rec invite everyone to a magical Christmas celebration with Father Christmas, a bouncy castle, stalls, the Christmas light switch on and lots more fun. Friday 4 December, 5pm onwards at Layton Rec Play Park.",
-    "pinned": false,
-    "page": "/events/layton-rec-christmas-party/"
-  },
-  {
     "slug": "cask-layton-new-years-eve-party-31-december",
     "title": "New Year's Eve Party at CASK Micropub Layton",
     "date": "2026-12-31",
@@ -185,19 +107,19 @@
     "page": "/events/cask-layton-new-years-eve-party/"
   },
   {
-    "slug": "happy-lions-christmas-fundraiser-the-victory-pub-5-december",
-    "title": "Christmas Fundraiser for Happy Lions Baby Group at The Victory Pub",
-    "date": "2026-12-05",
-    "time": "From 12 noon",
-    "location": "The Victory Pub, Caunce Street, Blackpool",
+    "slug": "layton-institute-new-years-eve-party-31-december",
+    "title": "New Year's Eve Family Party at Layton Institute",
+    "date": "2026-12-31",
+    "time": "7:30pm until 1am",
+    "location": "Layton Institute, 30 Westcliffe Drive, Blackpool",
     "category": "Family & Kids",
     "cost": "paid",
-    "costLabel": "Affordable family fun",
-    "image": "/images/happy-lions-christmas-fundraiser-the-victory-pub-5-december.webp",
-    "link": "https://www.facebook.com/events/1154577723763995",
-    "description": "A Christmas fundraiser for Happy Lions baby group Layton at The Victory Pub, Caunce Street, on Saturday 5 December from 12 noon. DJ, raffle with great prizes, tombola, bouncy castle, glitter face and tattoos, football cards, hotdogs, sweets and cakes and various other games. Affordable family fun.",
+    "costLabel": "Main room adults £5, children £2.50. Second room adults £3.50, children £2",
+    "image": "/images/layton-institute-new-years-eve-party-31-december.webp",
+    "link": "https://www.facebook.com/LaytonInstitute",
+    "description": "A family New Year's Eve party across two rooms downstairs at Layton Institute. Live singers, Carter's Busking Journey, DJ and family disco, circus and acrobatic acts, Bonkers Bingo, mascots, hair and glitter tattoos, soft play, a buffet and a midnight countdown with fireworks. Thursday 31 December, 7:30pm until 1am. Main room: adults £5, children £2.50. Second room: adults £3.50, children £2. Under 2s free if they don't need a seat. Tickets go live on Friday 11 December.",
     "pinned": false,
-    "page": "/events/happy-lions-christmas-fundraiser/"
+    "page": "/events/layton-institute-new-years-eve-party/"
   },
   {
     "slug": "nye-26-with-elton-and-friends-layton-institute-31-december",
@@ -211,20 +133,6 @@
     "link": "https://laytoninstitute.com/product/nye-26-with-elton-friends-the-layton-institute/",
     "description": "A family New Year's Eve party at Layton Institute with Elton & Friends, an Elton John tribute act, plus two guest artists, bingo, a raffle, games, family activities and a midnight countdown. Thursday 31 December, 7pm to 1am. Adults £15, children £10. Tickets are limited and non-refundable.",
     "pinned": false
-  },
-  {
-    "slug": "family-cook-and-eat-pasta-bake-layton-methodist-3-december",
-    "title": "Free Family Cook and Eat: Homemade Pasta Bake",
-    "date": "2026-12-03",
-    "time": "4pm",
-    "location": "Forward Centre, Layton Methodist, Westcliffe Drive, Blackpool FY3 7DZ",
-    "category": "Family & Kids",
-    "cost": "free",
-    "image": "/images/family-cook-and-eat-pasta-bake-layton-methodist-3-december.webp",
-    "link": "https://www.tinyurl.com/laytonmethodist",
-    "description": "Layton Methodist's free Family Cook and Eat sessions are back by popular demand. Families make a homemade pasta bake together at the Forward Centre, learn some practical cooking skills and sit down to enjoy the meal before heading home. Thursday 3 December, 4pm. Free for the whole family, all ingredients provided. No cooking experience needed. Children must be accompanied by a responsible adult throughout. Advance booking essential.",
-    "pinned": false,
-    "page": "/events/family-cook-and-eat-pasta-bake/"
   },
   {
     "slug": "streetlife-weekly-plan-the-base-7-december",

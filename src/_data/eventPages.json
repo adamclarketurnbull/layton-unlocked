@@ -1818,5 +1818,90 @@
       "url": "https://laytonmethodist.org.uk/services-and-faith-events"
     },
     "lead": "Four Christmas services from Layton Methodist, 22 to 25 December 2026."
+  },
+  {
+    "slug": "layton-institute-new-years-eve-party",
+    "title": "New Year's Eve Family Party at Layton Institute",
+    "kicker": "Family & Kids",
+    "theme": "pink",
+    "summary": "A family New Year's Eve party across two rooms at Layton Institute, 30 Westcliffe Drive, Blackpool on Thursday 31 December 2026, 7:30pm until 1am. Live singers, circus acts, DJ and family disco, buffet and midnight fireworks. Main room adults \u00a35, children \u00a32.50. Second room adults \u00a33.50, children \u00a32.",
+    "ogImage": "/images/og/events/layton-institute-nye-party.jpg",
+    "posters": [
+      {
+        "src": "/images/layton-institute-new-years-eve-party-31-december.webp",
+        "alt": "Graphic titled New Year's Eve Ticket Prices Explained for Layton Institute. Main room: adults \u00a35, children \u00a32.50. Second room: adults \u00a33.50, children \u00a32. Children aged 2 and under are free if they do not need a seat. A family of 4 in the second room from just \u00a37, or \u00a315 in the main room. Tickets go live tomorrow."
+      }
+    ],
+    "sessions": [
+      {
+        "dateLabel": "Thursday 31 December 2026",
+        "time": "7:30pm until 1am",
+        "start": "2026-12-31T19:30:00+00:00"
+      }
+    ],
+    "venue": {
+      "name": "Layton Institute",
+      "street": "30 Westcliffe Drive",
+      "locality": "Blackpool",
+      "postcode": "FY3 7HG"
+    },
+    "cost": "Main room adults \u00a35, children \u00a32.50. Second room adults \u00a33.50, children \u00a32",
+    "offers": {
+      "price": "2"
+    },
+    "facts": [
+      {
+        "label": "Main party room",
+        "value": "Adults \u00a35, children \u00a32.50. Direct view of the DJ"
+      },
+      {
+        "label": "Second party room",
+        "value": "Adults \u00a33.50, children \u00a32. Music played through speakers, live entertainers alternate between rooms"
+      },
+      {
+        "label": "Under 2s",
+        "value": "Free if they do not need their own seat. If they need a seat, book a child ticket"
+      },
+      {
+        "label": "Seating",
+        "value": "Everyone with a seated ticket has a reserved seat in their chosen room"
+      },
+      {
+        "label": "Family of four",
+        "value": "From just \u00a37 in the second room, or \u00a315 in the main room"
+      },
+      {
+        "label": "Tickets",
+        "value": "Go live on Friday 11 December"
+      }
+    ],
+    "intro": "A community New Year's Eve party for families, across two rooms downstairs at Layton Institute, with prices kept as low as possible so everyone can come along and celebrate together.",
+    "sections": [
+      {
+        "heading": "Two rooms, two prices",
+        "html": "<p>The party is split across two rooms so families can pick the price that suits them. <strong>Main party room:</strong> adults \u00a35, children \u00a32.50. <strong>Second party room:</strong> adults \u00a33.50, children \u00a32.</p><p>The DJ is in the main room, but the music is played through speakers in both rooms and the live entertainers alternate between the two. Everyone gets the buffet, mascot appearances, entertainment, the midnight celebrations and the fireworks. The main difference is that the main room has a direct view of the DJ.</p>"
+      },
+      {
+        "heading": "What's on",
+        "html": "<ul><li>Live singers</li><li>Carter's Busking Journey</li><li>DJ and family disco</li><li>Circus and acrobatic acts</li><li>Bonkers Bingo</li><li>Bluey, Bingo and Blippi</li><li>Hair and glitter tattoos</li><li>Soft play and sensory activities</li><li>Buffet</li><li>Midnight countdown and fireworks</li></ul><p>Five and a half hours of family entertainment to welcome 2027 together.</p>"
+      },
+      {
+        "heading": "Tickets and seating",
+        "html": "<p>Tickets go live on Friday 11 December. Everyone buying a seated ticket gets a reserved seat in their chosen room. Children aged 2 and under are free if they do not need their own seat. If you would like them to have a seat, please buy a child ticket.</p><p>A family of four can enjoy the evening for as little as \u00a37 in the second room, or \u00a315 in the main room.</p>"
+      }
+    ],
+    "links": [
+      {
+        "type": "facebook",
+        "label": "Layton Institute on Facebook",
+        "url": "https://www.facebook.com/LaytonInstitute",
+        "primary": true
+      }
+    ],
+    "organiser": {
+      "name": "Layton Institute",
+      "url": "https://www.facebook.com/LaytonInstitute"
+    },
+    "lead": "Thursday 31 December 2026, 7:30pm until 1am at Layton Institute, 30 Westcliffe Drive, Blackpool. Main room adults \u00a35, children \u00a32.50. Second room adults \u00a33.50, children \u00a32."
   }
 ]
