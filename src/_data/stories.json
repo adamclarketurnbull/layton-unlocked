@@ -49,6 +49,40 @@
         "label": "Sponsor a brick",
         "value": "From £5, with a thank-you certificate"
       }
+    ],
+    "gallery": [
+      {
+        "src": "/images/pop-up-christmas/pop-up-toy-stall.webp",
+        "alt": "The Toy Stall Sale table with boxed toys, dolls and teddies, and a Toy Stall Sale sign saying all profits go to Layton Youth & Skills Hub."
+      },
+      {
+        "src": "/images/pop-up-christmas/pop-up-tombola.webp",
+        "alt": "The tombola table stacked with numbered prizes including chocolates, crisps, soft toys and gifts."
+      },
+      {
+        "src": "/images/pop-up-christmas/pop-up-raffle-hamper.webp",
+        "alt": "A hamper of toiletries and Christmas chocolates with a teddy in a stripy hat, beside stacked boxes of snacks."
+      },
+      {
+        "src": "/images/pop-up-christmas/pop-up-cards-candles.webp",
+        "alt": "A table of greeting cards, candles, games and toys, with a Toy Stall Sale sign at the front."
+      },
+      {
+        "src": "/images/pop-up-christmas/pop-up-crafts.webp",
+        "alt": "A craft table with handmade felt bears, mice and animals next to framed watercolour prints of animals."
+      },
+      {
+        "src": "/images/pop-up-christmas/pop-up-guess-sweets.webp",
+        "alt": "A Guess the Sweets in the Jar sign with free entry, next to a jar of sweets and an entry sheet."
+      },
+      {
+        "src": "/images/pop-up-christmas/pop-up-gingerbread.webp",
+        "alt": "Two Decorate a Gingerbread posters on a table beside a tub of gingerbread biscuits."
+      },
+      {
+        "src": "/images/pop-up-christmas/pop-up-lay-a-brick.webp",
+        "alt": "A Lay a Brick, Build a Future sign for the Layton Youth & Skills Hub showing bricks from 5 pounds, standing on a real brick."
+      }
     ]
   },
   {

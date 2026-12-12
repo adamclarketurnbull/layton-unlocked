@@ -49,6 +49,13 @@ eleventyComputed:
       {% for p in st.paragraphs %}<p>{{ p | safe }}</p>
       {% endfor %}
 
+      {% if st.gallery.length %}
+      <div class="story-gallery">
+        {% for g in st.gallery %}<a href="{{ g.src }}" target="_blank" rel="noopener"><img src="{{ g.src }}" alt="{{ g.alt }}" loading="lazy" width="1000" height="750"></a>
+        {% endfor %}
+      </div>
+      {% endif %}
+
       {% if st.facts.length %}
       <dl class="ev-facts">
         {% for f in st.facts %}
