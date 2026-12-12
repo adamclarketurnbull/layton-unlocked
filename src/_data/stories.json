@@ -1,5 +1,57 @@
 [
   {
+    "slug": "pop-up-christmas-event-layton-youth-skills-hub",
+    "title": "Pop-Up Christmas Event raises funds for the new Layton Youth & Skills Hub",
+    "kicker": "Fundraising",
+    "badge": "orange",
+    "theme": "orange",
+    "date": "2026-12-12",
+    "image": "/images/story-pop-up-christmas-hub.webp",
+    "imageFit": "contain",
+    "imageAlt": "Poster for the Pop-Up Christmas Event, raising funds for the new Layton Youth & Skills Hub. Saturday 12 December 2026, 10am to 12:30pm, free entry, at Layton Methodist Church, Westcliffe Drive, Blackpool FY3 7DZ. Oasis Community Cafe open with cake stall, chocolate and sweet tombola, toy and games sale, face painting, Christmas music and raffle. Free festive family fun with gingerbread decorating, guess the sweets in the jar and guess the teddy's name. Sponsor a brick from 5 pounds. No booking needed.",
+    "ogImage": "/images/og/stories/pop-up-christmas-hub.jpg",
+    "summary": "The Pop-Up Christmas Event at Layton Methodist Church is on today, Saturday 12 December, 10am to 12:30pm. Free entry, with a cafe, stalls, face painting and festive family fun, all raising funds for the new Layton Youth & Skills Hub.",
+    "intro": "Layton Methodist Church is full of Christmas this morning. The Pop-Up Christmas Event is on until 12:30pm, with free entry, and every stall and game is raising funds for the new Layton Youth & Skills Hub.",
+    "paragraphs": [
+      "The <strong>Pop-Up Christmas Event</strong> is at Layton Methodist Church, Westcliffe Drive, Blackpool FY3 7DZ, today, Saturday 12 December 2026, from 10am until 12:30pm. Entry is free, there is no booking and everyone is welcome.",
+      "<strong>The Oasis Community Cafe is open</strong>, and there is plenty to browse while you have a drink:<ul><li>Homemade cake stall</li><li>Chocolate and sweet tombola</li><li>Toy and games sale, with all profits going to the Layton Youth & Skills Hub</li><li>Face painting</li><li>Christmas music</li><li>Christmas raffle</li></ul>Photos from the hall also show tables of cards, candles and handmade crafts.",
+      "<strong>Free festive family fun</strong> is there for the children too. You can decorate a homemade gingerbread, guess the number of sweets in the jar and guess the teddy's name, all free.",
+      "<!--QUOTE_MARK-->",
+      "The event is raising funds for the new Layton Youth & Skills Hub, a welcoming space in Layton for young people to learn, build skills, gain experience and access support. You can <strong>sponsor a brick from just £5</strong> at the event, or online. Each brick comes with a thank-you certificate, and you can choose to have your name included in the Hall of Fame.",
+      "<!--QUOTE_HILLARY-->",
+      "Read more about the campaign in our story <a href=\"/stories/lay-a-brick/\">Lay a Brick for Layton</a>, or sponsor a brick online using the button above. The event is run by the Layton Youth & Skills Hub team and Forward Project, with Layton Methodist Charity No. 1194986."
+    ],
+    "links": [
+      {
+        "label": "Sponsor a brick",
+        "url": "https://givealittle.co/c/laytonyouth",
+        "primary": true
+      },
+      {
+        "label": "Lay a Brick for Layton",
+        "url": "/stories/lay-a-brick/"
+      }
+    ],
+    "facts": [
+      {
+        "label": "When",
+        "value": "Saturday 12 December 2026, 10am to 12:30pm"
+      },
+      {
+        "label": "Where",
+        "value": "Layton Methodist Church, Westcliffe Drive, Blackpool FY3 7DZ"
+      },
+      {
+        "label": "Cost",
+        "value": "Free entry. No booking needed"
+      },
+      {
+        "label": "Sponsor a brick",
+        "value": "From £5, with a thank-you certificate"
+      }
+    ]
+  },
+  {
     "slug": "blackpool-letting-agents",
     "title": "Letting agents in Blackpool: who to call and where to look",
     "kicker": "Housing help",
