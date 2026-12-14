@@ -119,7 +119,9 @@
     "costLabel": "Adults £15, children £10",
     "link": "https://laytoninstitute.com/product/nye-26-with-elton-friends-the-layton-institute/",
     "description": "A family New Year's Eve party at Layton Institute with Elton & Friends, an Elton John tribute act, plus two guest artists, bingo, a raffle, games, family activities and a midnight countdown. Thursday 31 December, 7pm to 1am. Adults £15, children £10. Tickets are limited and non-refundable.",
-    "pinned": false
+    "pinned": false,
+    "image": "/images/nye-26-with-elton-and-friends-layton-institute-31-december.webp",
+    "page": "/events/nye-26-with-elton-and-friends/"
   },
   {
     "slug": "streetlife-weekly-plan-the-base-14-december",
@@ -185,30 +187,98 @@
     "page": "/events/st-marks-christmas-services/"
   },
   {
-    "slug": "carol-service-layton-methodist-22-december",
-    "title": "Carol Service at Layton Methodist",
+    "slug": "christmas-by-the-sea-north-pier-22-december",
+    "title": "Christmas by the Sea: a family collaboration walk",
     "date": "2026-12-22",
+    "time": "3pm",
+    "location": "North Pier, Blackpool (finishing at Mel Bee's Soft Play)",
+    "category": "Family & Kids",
+    "cost": "free",
+    "image": "/images/christmas-by-the-sea-north-pier-22-december.webp",
+    "description": "A free family walk along the prom from North Pier to Central Pier, taking in Winter by the Sea, the illuminations and hot donuts along the way. Tuesday 22 December 2026, meet at North Pier at 3pm. Afterwards the walk heads back to Mel Bee's free play area for a warm up, hot food, drinks and a chat. Organised by Mighty Minds with six other local groups. Bring prams, hats, scarves and gloves.",
+    "page": "/events/christmas-by-the-sea/",
+    "pinned": false
+  },
+  {
+    "slug": "little-rays-of-kindness-christmas-party-layton-institute-20-december",
+    "title": "Little Rays of Kindness Christmas Party",
+    "date": "2026-12-20",
+    "time": "2pm-5pm",
+    "location": "Layton Institute, Westcliffe Drive, Blackpool",
+    "category": "Family & Kids",
+    "cost": "paid",
+    "costLabel": "£2.50 per person",
+    "image": "/images/little-rays-of-kindness-christmas-party-layton-institute-20-december.webp",
+    "link": "https://www.facebook.com/LaytonInstitute",
+    "description": "A Christmas Party for adults and children from Little Rays of Kindness at Layton Institute. Sunday 20 December 2026, 2pm to 5pm. Tickets £2.50 per person. Tombola, a visit from Santa at 4pm and an appearance from The Grinch, with photo opportunities. All proceeds go to Little Rays of Kindness.",
+    "page": "/events/little-rays-of-kindness-christmas-party/",
+    "pinned": false
+  },
+  {
+    "slug": "craftmas-blackpool-cricket-club-19-december",
+    "title": "Craftmas: Christmas craft event",
+    "date": "2026-12-19",
+    "time": "1pm-3pm",
+    "location": "Blackpool Cricket Club",
+    "category": "Family & Kids",
+    "image": "/images/craftmas-blackpool-cricket-club-19-december.webp",
+    "description": "Craftmas, a Christmas craft event from Little Rays of Kindness. Children can make their own Christmas wreath, followed by festive games including pass the parcel and musical Christmas statues. Saturday 19 December 2026, 1pm to 3pm, at Blackpool Cricket Club. A fun, festive afternoon of crafts, games and Christmas fun for children and families.",
+    "page": "/events/craftmas/",
+    "pinned": false
+  },
+  {
+    "slug": "electromantics-layton-institute-2-january",
+    "title": "Electromantics live at Layton Institute",
+    "date": "2027-01-02",
+    "time": "Doors 8pm",
+    "location": "Layton Institute, Westcliffe Drive, Blackpool",
+    "category": "Arts",
+    "cost": "paid",
+    "costLabel": "£5 advance, £8 on the door",
+    "image": "/images/electromantics-layton-institute-2-january.webp",
+    "link": "https://www.laytoninstitute.com",
+    "description": "Electromantics are back at Layton Institute, bringing the sound and energy of the 1980s for a night of live music, synths and electronic anthems. Saturday 2 January 2027, doors 8pm. £5 in advance, £8 on the door. Tickets via the link on Layton Institute's Facebook page.",
+    "page": "/events/electromantics-layton-institute/",
+    "pinned": false
+  },
+  {
+    "slug": "carol-service-layton-methodist-20-december",
+    "title": "Carol Service at Layton Methodist",
+    "date": "2026-12-20",
     "time": "10:30am",
     "location": "Layton Methodist Church, Westcliffe Drive, Layton, Blackpool FY3 7DZ",
     "category": "Community",
     "image": "/images/christmas-at-layton-methodist.webp",
     "link": "https://laytonmethodist.org.uk/services-and-faith-events",
-    "description": "A Carol Service at Layton Methodist Church, led by Rev Will Hunter. Tuesday 22 December 2026, 10:30am.",
-    "pinned": false,
-    "page": "/events/christmas-at-layton-methodist/"
+    "description": "A Carol Service at Layton Methodist Church, led by Rev Will Hunter. Sunday 20 December 2026, 10:30am.",
+    "page": "/events/christmas-at-layton-methodist/",
+    "pinned": false
+  },
+  {
+    "slug": "alternative-worship-with-communion-layton-methodist-20-december",
+    "title": "Christmas Alternative Worship with Communion at Layton Methodist",
+    "date": "2026-12-20",
+    "time": "6:30pm (refreshments from 6pm)",
+    "location": "Layton Methodist Church, Westcliffe Drive, Layton, Blackpool FY3 7DZ",
+    "category": "Community",
+    "image": "/images/christmas-at-layton-methodist.webp",
+    "link": "https://laytonmethodist.org.uk/services-and-faith-events",
+    "description": "Alternative Worship (Christmas) with Communion at Layton Methodist Church, led by Rev D. McAloon, with refreshments served from 6pm. Sunday 20 December 2026, 6:30pm.",
+    "page": "/events/christmas-at-layton-methodist/",
+    "pinned": false
   },
   {
     "slug": "christingle-service-layton-methodist-24-december",
     "title": "Christingle Service at Layton Methodist",
     "date": "2026-12-24",
-    "time": "4pm (refreshments from 3:30pm)",
+    "time": "4pm (refreshments from 3pm)",
     "location": "Layton Methodist Church, Westcliffe Drive, Layton, Blackpool FY3 7DZ",
     "category": "Community",
     "image": "/images/christmas-at-layton-methodist.webp",
     "link": "https://laytonmethodist.org.uk/services-and-faith-events",
-    "description": "A Christingle Service at Layton Methodist Church, led by Rev D. McAloon, with refreshments served from 3:30pm. Thursday 24 December 2026, 4pm, refreshments from 3:30pm.",
-    "pinned": false,
-    "page": "/events/christmas-at-layton-methodist/"
+    "description": "A Christingle Service at Layton Methodist Church, led by Rev D. McAloon, with refreshments served from 3pm. Thursday 24 December 2026, 4pm.",
+    "page": "/events/christmas-at-layton-methodist/",
+    "pinned": false
   },
   {
     "slug": "midnight-communion-layton-methodist-24-december",
@@ -219,9 +289,9 @@
     "category": "Community",
     "image": "/images/christmas-at-layton-methodist.webp",
     "link": "https://laytonmethodist.org.uk/services-and-faith-events",
-    "description": "Midnight Communion at Layton Methodist Church, led by Rev D. McAloon, with refreshments served from 11pm. Thursday 24 December 2026, 11:30pm, refreshments from 11pm.",
-    "pinned": false,
-    "page": "/events/christmas-at-layton-methodist/"
+    "description": "Midnight Communion at Layton Methodist Church, led by Rev D. McAloon, with refreshments served from 11pm. Thursday 24 December 2026, 11:30pm.",
+    "page": "/events/christmas-at-layton-methodist/",
+    "pinned": false
   },
   {
     "slug": "christmas-day-worship-new-central-methodist-25-december",
@@ -232,8 +302,8 @@
     "category": "Community",
     "image": "/images/christmas-at-layton-methodist.webp",
     "link": "https://laytonmethodist.org.uk/services-and-faith-events",
-    "description": "Christmas Day Worship at New Central Methodist, led by Rev D. McAloon, as part of Layton Methodist's Christmas programme. Friday 25 December 2026, 10:30am.",
-    "pinned": false,
-    "page": "/events/christmas-at-layton-methodist/"
+    "description": "Christmas Day Worship at New Central Methodist, led by Rev Barrie Lees, as part of Layton Methodist's Christmas programme. Friday 25 December 2026, 10:30am.",
+    "page": "/events/christmas-at-layton-methodist/",
+    "pinned": false
   }
 ]

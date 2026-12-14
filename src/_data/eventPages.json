@@ -1724,22 +1724,34 @@
     "title": "Christmas at Layton Methodist",
     "kicker": "Community",
     "theme": "orange",
-    "summary": "Christmas services from Layton Methodist: Carol Service on 22 December, Christingle Service and Midnight Communion on 24 December, and Christmas Day Worship at New Central Methodist on 25 December.",
+    "summary": "Christmas services from Layton Methodist: a Carol Service and Alternative Worship with Communion on 20 December, Christingle Service and Midnight Communion on 24 December, and Christmas Day Worship at New Central Methodist on 25 December.",
     "ogImage": "/images/og/events/christmas-at-layton-methodist.jpg",
     "posters": [
       {
         "src": "/images/christmas-at-layton-methodist.webp",
-        "alt": "Christmas at Layton Methodist. 22nd December, Carol Service at 10:30am, led by Rev Will Hunter. 24th December, Christingle Service at 4pm, refreshments served from 3:30pm, led by Rev D. McAloon. 24th December, Midnight Communion at 11:30pm, refreshments served from 11pm, led by Rev D. McAloon. Christmas Day Worship at 10:30am, held at New Central Methodist, led by Rev D. McAloon. Layton Methodist Church, Westcliffe Drive, Layton, Blackpool FY3 7DZ."
+        "alt": "Christmas at Layton Methodist. 20th December, Carol Service at 10:30am, led by Rev Will Hunter. 20th December, Alternative Worship (Christmas) with Communion at 6:30pm, refreshments served from 6pm, led by Rev D. McAloon. 24th December, Christingle Service at 4pm, refreshments served from 3pm, led by Rev D. McAloon. 24th December, Midnight Communion at 11:30pm, refreshments served from 11pm, led by Rev D. McAloon. 25th December, Christmas Day Worship at 10:30am, held at New Central Methodist, led by Rev Barrie Lees. Layton Methodist Church, Westcliffe Drive, Layton, Blackpool FY3 7DZ."
       }
     ],
     "seriesName": "Christmas at Layton Methodist",
     "sessions": [
       {
         "name": "Carol Service",
-        "dateLabel": "Tuesday 22 December 2026",
+        "dateLabel": "Sunday 20 December 2026",
         "time": "10:30am",
-        "start": "2026-12-22T10:30:00+00:00",
+        "start": "2026-12-20T10:30:00+00:00",
         "blurb": "A Carol Service at Layton Methodist Church, led by Rev Will Hunter.",
+        "venue": "Layton Methodist Church",
+        "venueName": "Layton Methodist Church",
+        "locality": "Blackpool",
+        "street": "Westcliffe Drive",
+        "postcode": "FY3 7DZ"
+      },
+      {
+        "name": "Alternative Worship with Communion",
+        "dateLabel": "Sunday 20 December 2026",
+        "time": "6:30pm, refreshments from 6pm",
+        "start": "2026-12-20T18:30:00+00:00",
+        "blurb": "Alternative Worship (Christmas) with Communion, led by Rev D. McAloon, with refreshments served from 6pm.",
         "venue": "Layton Methodist Church",
         "venueName": "Layton Methodist Church",
         "locality": "Blackpool",
@@ -1749,9 +1761,9 @@
       {
         "name": "Christingle Service",
         "dateLabel": "Thursday 24 December 2026",
-        "time": "4pm, refreshments from 3:30pm",
+        "time": "4pm, refreshments from 3pm",
         "start": "2026-12-24T16:00:00+00:00",
-        "blurb": "A Christingle Service at Layton Methodist Church, led by Rev D. McAloon, with refreshments served from 3:30pm.",
+        "blurb": "A Christingle Service, led by Rev D. McAloon, with refreshments served from 3pm.",
         "venue": "Layton Methodist Church",
         "venueName": "Layton Methodist Church",
         "locality": "Blackpool",
@@ -1763,7 +1775,7 @@
         "dateLabel": "Thursday 24 December 2026",
         "time": "11:30pm, refreshments from 11pm",
         "start": "2026-12-24T23:30:00+00:00",
-        "blurb": "Midnight Communion at Layton Methodist Church, led by Rev D. McAloon, with refreshments served from 11pm.",
+        "blurb": "Midnight Communion, led by Rev D. McAloon, with refreshments served from 11pm.",
         "venue": "Layton Methodist Church",
         "venueName": "Layton Methodist Church",
         "locality": "Blackpool",
@@ -1775,7 +1787,7 @@
         "dateLabel": "Friday 25 December 2026",
         "time": "10:30am",
         "start": "2026-12-25T10:30:00+00:00",
-        "blurb": "Christmas Day Worship at New Central Methodist, led by Rev D. McAloon, as part of Layton Methodist's Christmas programme.",
+        "blurb": "Christmas Day Worship at New Central Methodist, led by Rev Barrie Lees.",
         "venue": "New Central Methodist",
         "venueName": "New Central Methodist",
         "locality": "Blackpool"
@@ -1790,30 +1802,34 @@
     "facts": [
       {
         "label": "Dates",
-        "value": "22, 24 and 25 December 2026"
+        "value": "20, 24 and 25 December 2026"
       },
       {
         "label": "Refreshments",
-        "value": "Served from 3:30pm before the Christingle Service and from 11pm before Midnight Communion"
+        "value": "From 6pm before the evening worship on 20 December, 3pm before Christingle and 11pm before Midnight Communion"
       },
       {
         "label": "Christmas Day",
         "value": "Worship is held at New Central Methodist"
       },
       {
+        "label": "Everyone welcome",
+        "value": "Whether you attend church regularly, have not been for a while or have never been before"
+      },
+      {
         "label": "Presented by",
         "value": "Layton Methodist"
       }
     ],
-    "intro": "Layton Methodist has a Christmas programme of services, from a Carol Service on 22 December to Christingle, Midnight Communion and Christmas Day Worship.",
+    "intro": "Layton Methodist has a Christmas programme of services, from a Carol Service and Alternative Worship on 20 December to Christingle, Midnight Communion and Christmas Day Worship. Everyone is welcome, whether you attend regularly, have not been for a while or have never been before.",
     "sections": [
       {
         "heading": "The services",
-        "html": "<ul><li><strong>Tuesday 22 December, 10:30am:</strong> Carol Service, led by Rev Will Hunter.</li><li><strong>Thursday 24 December, 4pm:</strong> Christingle Service, led by Rev D. McAloon. Refreshments served from 3:30pm.</li><li><strong>Thursday 24 December, 11:30pm:</strong> Midnight Communion, led by Rev D. McAloon. Refreshments served from 11pm.</li><li><strong>Friday 25 December, 10:30am:</strong> Christmas Day Worship, led by Rev D. McAloon, held at New Central Methodist.</li></ul>"
+        "html": "<ul><li><strong>Sunday 20 December, 10:30am:</strong> Carol Service, led by Rev Will Hunter.</li><li><strong>Sunday 20 December, 6:30pm:</strong> Alternative Worship (Christmas) with Communion, led by Rev D. McAloon. Refreshments served from 6pm.</li><li><strong>Thursday 24 December, 4pm:</strong> Christingle Service, led by Rev D. McAloon. Refreshments served from 3pm.</li><li><strong>Thursday 24 December, 11:30pm:</strong> Midnight Communion, led by Rev D. McAloon. Refreshments served from 11pm.</li><li><strong>Friday 25 December, 10:30am:</strong> Christmas Day Worship, led by Rev Barrie Lees, held at New Central Methodist.</li></ul>"
       },
       {
         "heading": "Where",
-        "html": "<p>The Carol Service, Christingle Service and Midnight Communion are at Layton Methodist Church, Westcliffe Drive, Layton, Blackpool FY3 7DZ.</p>"
+        "html": "<p>The Carol Service, Alternative Worship, Christingle Service and Midnight Communion are at Layton Methodist Church, Westcliffe Drive, Layton, Blackpool FY3 7DZ.</p>"
       }
     ],
     "links": [
@@ -1828,7 +1844,7 @@
       "name": "Layton Methodist",
       "url": "https://laytonmethodist.org.uk/services-and-faith-events"
     },
-    "lead": "Four Christmas services from Layton Methodist, 22 to 25 December 2026."
+    "lead": "Five Christmas services from Layton Methodist, 20 to 25 December 2026."
   },
   {
     "slug": "layton-institute-new-years-eve-party",
@@ -1914,5 +1930,404 @@
       "url": "https://www.facebook.com/LaytonInstitute"
     },
     "lead": "Thursday 31 December 2026, 7:30pm until 1am at Layton Institute, 30 Westcliffe Drive, Blackpool. Main room adults \u00a35, children \u00a32.50. Second room adults \u00a33.50, children \u00a32."
+  },
+  {
+    "slug": "christmas-by-the-sea",
+    "title": "Christmas by the Sea: a family collaboration walk",
+    "kicker": "Family & Kids",
+    "theme": "teal",
+    "summary": "A free family Christmas walk from North Pier to Central Pier on Tuesday 22 December 2026, starting at 3pm. Winter by the Sea, the illuminations and hot donuts, finishing at Mel Bee's Soft Play. Organised by Mighty Minds and six local groups.",
+    "ogImage": "/images/og/events/christmas-by-the-sea.jpg",
+    "posters": [
+      {
+        "src": "/images/christmas-by-the-sea-north-pier-22-december.webp",
+        "alt": "Poster for Christmas by the Sea, a family collaboration walk. Tuesday 22nd December, 3pm, North Pier. Family walk along the prom, hot donuts, Winter by the Sea and illuminations. Free family fun for all. Bring your prams, hats, scarves and gloves. Finish at Mel Bee's Soft Play. Logos of Blackpool Mums and Babies, Wandering Women, Solo Parents United CIC, Mighty Minds, South Shore Pitstop Community Cafe, Mel Bee's Amusements and NICU Parents of Blackpool Victoria Hospital."
+      }
+    ],
+    "sessions": [
+      {
+        "name": "Christmas by the Sea",
+        "dateLabel": "Tuesday 22 December 2026",
+        "time": "3pm",
+        "start": "2026-12-22T15:00:00+00:00",
+        "blurb": "Meet at North Pier for a family walk to Central Pier.",
+        "venue": "North Pier",
+        "venueName": "North Pier",
+        "locality": "Blackpool"
+      }
+    ],
+    "venue": {
+      "name": "North Pier",
+      "locality": "Blackpool"
+    },
+    "cost": "Free",
+    "offers": {
+      "price": "0"
+    },
+    "facts": [
+      {
+        "label": "Meet",
+        "value": "North Pier at 3pm"
+      },
+      {
+        "label": "The walk",
+        "value": "Down the prom to Central Pier, taking in Winter by the Sea, the illuminations and hot donuts"
+      },
+      {
+        "label": "Finish",
+        "value": "Mel Bee's free play area for a warm up, hot food, drinks and a chat"
+      },
+      {
+        "label": "Cost",
+        "value": "Free. A pay it forward board helps with food and drinks for anyone struggling"
+      },
+      {
+        "label": "Bring",
+        "value": "Prams, hats, scarves and gloves"
+      },
+      {
+        "label": "Organised by",
+        "value": "Mighty Minds, with Blackpool Mums and Babies by Ameelia, Wandering Women, Solo Parents United CIC, South Shore Pitstop Community Cafe, Mel Bee's Amusements and Soft Play, and NICU Parents of Blackpool Victoria Hospital"
+      }
+    ],
+    "intro": "Mighty Minds have teamed up with local groups for a free family walk along the prom, finishing with a warm up at Mel Bee's. Everyone is invited, whether you come with friends or on your own with the kids.",
+    "sections": [
+      {
+        "heading": "The plan",
+        "html": "<ul><li><strong>3pm:</strong> meet at North Pier.</li><li>A family walk down to Central Pier, taking in Winter by the Sea, the illuminations and some doughnuts along the way.</li><li>Afterwards, back to Mel Bee's free play area for a warm up, hot food, drinks and a good chat.</li></ul>"
+      },
+      {
+        "heading": "Who is welcome",
+        "html": "<p>Mums, dads, grandparents, babies, toddlers, bigger kids and prams are all welcome. Come with friends or come on your own with the kids. There will be friendly faces ready to welcome you.</p>"
+      },
+      {
+        "heading": "Free for everyone",
+        "html": "<p>The walk is completely free, and there is a pay it forward board to help with food and drinks for anyone struggling, so please do not let money worries stop you coming along.</p>"
+      }
+    ],
+    "organiser": {
+      "name": "Mighty Minds"
+    },
+    "lead": "Tuesday 22 December 2026, 3pm at North Pier, Blackpool. A free family walk to Central Pier, finishing at Mel Bee's Soft Play."
+  },
+  {
+    "slug": "little-rays-of-kindness-christmas-party",
+    "title": "Little Rays of Kindness Christmas Party",
+    "kicker": "Family & Kids",
+    "theme": "orange",
+    "summary": "A Christmas Party at Layton Institute on Sunday 20 December 2026, 2pm to 5pm, with a tombola, Santa at 4pm and an appearance from The Grinch. Tickets \u00a32.50 per person. All proceeds go to Little Rays of Kindness.",
+    "ogImage": "/images/og/events/little-rays-christmas-party.jpg",
+    "posters": [
+      {
+        "src": "/images/little-rays-of-kindness-christmas-party-layton-institute-20-december.webp",
+        "alt": "Poster for the Little Rays of Kindness Christmas Party. 20th December, 2 to 5pm, Layton Institute. Tickets 2 pounds 50 per person, adults and children. Tombola. Santa will be making an appearance at 4pm. Appearance from The Grinch, photo opportunities available. All proceeds go to Little Rays of Kindness."
+      }
+    ],
+    "sessions": [
+      {
+        "name": "Christmas Party",
+        "dateLabel": "Sunday 20 December 2026",
+        "time": "2pm to 5pm",
+        "start": "2026-12-20T14:00:00+00:00",
+        "blurb": "A Christmas Party with a tombola, Santa at 4pm and a visit from The Grinch.",
+        "venue": "Layton Institute",
+        "venueName": "Layton Institute",
+        "locality": "Blackpool",
+        "street": "30 Westcliffe Drive",
+        "postcode": "FY3 7HG"
+      }
+    ],
+    "venue": {
+      "name": "Layton Institute",
+      "street": "30 Westcliffe Drive",
+      "locality": "Blackpool",
+      "postcode": "FY3 7HG"
+    },
+    "cost": "\u00a32.50 per person, adults and children",
+    "offers": {
+      "price": "2.50"
+    },
+    "facts": [
+      {
+        "label": "Tickets",
+        "value": "\u00a32.50 per person, adults and children"
+      },
+      {
+        "label": "Tombola",
+        "value": "Yes"
+      },
+      {
+        "label": "Santa",
+        "value": "Appearing at 4pm"
+      },
+      {
+        "label": "The Grinch",
+        "value": "Appearance with photo opportunities"
+      },
+      {
+        "label": "Proceeds",
+        "value": "All proceeds go to Little Rays of Kindness"
+      },
+      {
+        "label": "Presented by",
+        "value": "Little Rays of Kindness"
+      }
+    ],
+    "intro": "Little Rays of Kindness are holding a Christmas Party at Layton Institute, with festive fun, entertainment and games, a visit from Santa and an appearance from The Grinch.",
+    "sections": [
+      {
+        "heading": "What's on",
+        "html": "<ul><li>Tombola</li><li>Santa making an appearance at 4pm</li><li>An appearance from The Grinch, with photo opportunities</li><li>Festive fun, entertainment and games</li></ul>"
+      },
+      {
+        "heading": "Tickets",
+        "html": "<p>Tickets are \u00a32.50 per person for adults and children. All proceeds go to Little Rays of Kindness.</p>"
+      },
+      {
+        "heading": "A festive weekend",
+        "html": "<p>Little Rays of Kindness also have a children's Christmas craft event the day before: <a href=\"/events/craftmas/\">Craftmas, Saturday 19 December</a>.</p>"
+      }
+    ],
+    "links": [
+      {
+        "type": "facebook",
+        "label": "Layton Institute on Facebook",
+        "url": "https://www.facebook.com/LaytonInstitute",
+        "primary": true
+      }
+    ],
+    "organiser": {
+      "name": "Little Rays of Kindness"
+    },
+    "lead": "Sunday 20 December 2026, 2pm to 5pm at Layton Institute. Tickets \u00a32.50 per person. Tombola, Santa at 4pm and The Grinch."
+  },
+  {
+    "slug": "craftmas",
+    "title": "Craftmas: Christmas craft event",
+    "kicker": "Family & Kids",
+    "theme": "green",
+    "summary": "A Christmas craft event from Little Rays of Kindness at Blackpool Cricket Club on Saturday 19 December 2026, 1pm to 3pm. Make your own children's Christmas wreath, plus pass the parcel and musical Christmas statues.",
+    "ogImage": "/images/og/events/craftmas.jpg",
+    "posters": [
+      {
+        "src": "/images/craftmas-blackpool-cricket-club-19-december.webp",
+        "alt": "Poster for Craftmas, a Christmas craft event from Little Rays of Kindness. Make your own children's Christmas wreath. Plus festive games: pass the parcel and musical Christmas statues. Saturday 19th December, 1pm to 3pm, Blackpool Cricket Club. A fun, festive afternoon of crafts, games and Christmas fun for children and families."
+      }
+    ],
+    "sessions": [
+      {
+        "name": "Craftmas",
+        "dateLabel": "Saturday 19 December 2026",
+        "time": "1pm to 3pm",
+        "start": "2026-12-19T13:00:00+00:00",
+        "blurb": "Make a Christmas wreath, then pass the parcel and musical Christmas statues.",
+        "venue": "Blackpool Cricket Club",
+        "venueName": "Blackpool Cricket Club",
+        "locality": "Blackpool"
+      }
+    ],
+    "venue": {
+      "name": "Blackpool Cricket Club",
+      "locality": "Blackpool"
+    },
+    "facts": [
+      {
+        "label": "Make",
+        "value": "Your own children's Christmas wreath"
+      },
+      {
+        "label": "Games",
+        "value": "Pass the parcel and musical Christmas statues"
+      },
+      {
+        "label": "Presented by",
+        "value": "Little Rays of Kindness"
+      }
+    ],
+    "intro": "Little Rays of Kindness invite children and families to a festive afternoon of crafts, games and Christmas fun at Blackpool Cricket Club.",
+    "sections": [
+      {
+        "heading": "What's on",
+        "html": "<p>The children will make their very own Christmas wreath, followed by a festive game of pass the parcel and musical Christmas statues. A lovely little afternoon of creativity, fun and Christmas cheer.</p>"
+      },
+      {
+        "heading": "The same weekend",
+        "html": "<p>Little Rays of Kindness also hold a Christmas Party the next day: <a href=\"/events/little-rays-of-kindness-christmas-party/\">Sunday 20 December at Layton Institute</a>.</p>"
+      }
+    ],
+    "organiser": {
+      "name": "Little Rays of Kindness"
+    },
+    "lead": "Saturday 19 December 2026, 1pm to 3pm at Blackpool Cricket Club. Make a Christmas wreath, plus festive games."
+  },
+  {
+    "slug": "electromantics-layton-institute",
+    "title": "Electromantics live at Layton Institute",
+    "kicker": "Arts",
+    "theme": "purple",
+    "summary": "Electromantics bring the sound and energy of the 1980s to Layton Institute on Saturday 2 January 2027. Doors 8pm. \u00a35 in advance, \u00a38 on the door.",
+    "ogImage": "/images/og/events/electromantics-layton-institute.jpg",
+    "posters": [
+      {
+        "src": "/images/electromantics-layton-institute-2-january.webp",
+        "alt": "Poster for Electromantics, a new beginning for the 1980s, at Layton Institute. Saturday 2nd January 2027, doors open at 8pm. 5 pounds in advance, 8 pounds on the door. Layton Institute, Westcliffe Drive, FY3 7HG."
+      }
+    ],
+    "sessions": [
+      {
+        "name": "Electromantics",
+        "dateLabel": "Saturday 2 January 2027",
+        "time": "Doors 8pm",
+        "start": "2027-01-02T20:00:00+00:00",
+        "blurb": "Live 1980s music at Layton Institute.",
+        "venue": "Layton Institute",
+        "venueName": "Layton Institute",
+        "locality": "Blackpool",
+        "street": "30 Westcliffe Drive",
+        "postcode": "FY3 7HG"
+      }
+    ],
+    "venue": {
+      "name": "Layton Institute",
+      "street": "30 Westcliffe Drive",
+      "locality": "Blackpool",
+      "postcode": "FY3 7HG"
+    },
+    "cost": "\u00a35 advance, \u00a38 on the door",
+    "offers": {
+      "price": "5"
+    },
+    "facts": [
+      {
+        "label": "Doors",
+        "value": "8pm"
+      },
+      {
+        "label": "Tickets",
+        "value": "\u00a35 in advance, \u00a38 on the door"
+      },
+      {
+        "label": "Book",
+        "value": "Via the link on the Layton Institute Facebook page"
+      },
+      {
+        "label": "Presented by",
+        "value": "Layton Institute"
+      }
+    ],
+    "intro": "When the presents have been opened and you have heard enough Christmas songs to last another year, Electromantics are back at Layton Institute with a night of live 1980s music.",
+    "sections": [
+      {
+        "heading": "The night",
+        "html": "<p>Electromantics bring the sound and energy of the 1980s for a night of live music. If your idea of starting the New Year properly involves synths, electronic anthems and a serious dose of nostalgia, this one is for you.</p>"
+      }
+    ],
+    "links": [
+      {
+        "type": "facebook",
+        "label": "Layton Institute on Facebook",
+        "url": "https://www.facebook.com/LaytonInstitute",
+        "primary": true
+      },
+      {
+        "type": "website",
+        "label": "Layton Institute website",
+        "url": "https://www.laytoninstitute.com"
+      }
+    ],
+    "organiser": {
+      "name": "Layton Institute",
+      "url": "https://www.facebook.com/LaytonInstitute"
+    },
+    "lead": "Saturday 2 January 2027, doors 8pm at Layton Institute, Westcliffe Drive. \u00a35 in advance, \u00a38 on the door."
+  },
+  {
+    "slug": "nye-26-with-elton-and-friends",
+    "title": "NYE 26 with Elton & Friends at Layton Institute",
+    "kicker": "Social",
+    "theme": "yellow",
+    "summary": "A family New Year's Eve party at Layton Institute on Thursday 31 December 2026 with Elton & Friends, an Elton John tribute plus two guest artists, bingo, a raffle and games. Doors 7pm. Adults \u00a315, children \u00a310.",
+    "ogImage": "/images/og/events/nye-26-with-elton-and-friends.jpg",
+    "posters": [
+      {
+        "src": "/images/nye-26-with-elton-and-friends-layton-institute-31-december.webp",
+        "alt": "Poster for the Layton Institute New Year's Eve Party with Elton and Friends, an Elton John tribute plus two guest artists. Thursday 31st December 2026, doors open at 7pm. Bingo, raffle, games. All the family welcome. 15 pounds per adult, 10 pounds per child. Layton Institute, Westcliffe Drive, Blackpool, FY3 7HG."
+      }
+    ],
+    "sessions": [
+      {
+        "name": "New Year's Eve Party",
+        "dateLabel": "Thursday 31 December 2026",
+        "time": "Doors 7pm",
+        "start": "2026-12-31T19:00:00+00:00",
+        "blurb": "Elton & Friends, bingo, raffle, games and a midnight countdown.",
+        "venue": "Layton Institute",
+        "venueName": "Layton Institute",
+        "locality": "Blackpool",
+        "street": "30 Westcliffe Drive",
+        "postcode": "FY3 7HG"
+      }
+    ],
+    "venue": {
+      "name": "Layton Institute",
+      "street": "30 Westcliffe Drive",
+      "locality": "Blackpool",
+      "postcode": "FY3 7HG"
+    },
+    "cost": "Adults \u00a315, children \u00a310",
+    "offers": {
+      "price": "10"
+    },
+    "facts": [
+      {
+        "label": "Doors",
+        "value": "7pm"
+      },
+      {
+        "label": "Tickets",
+        "value": "Adults \u00a315, children \u00a310"
+      },
+      {
+        "label": "Entertainment",
+        "value": "Elton & Friends, an Elton John tribute, plus two guest artists"
+      },
+      {
+        "label": "Also",
+        "value": "Bingo, raffle and games"
+      },
+      {
+        "label": "Presented by",
+        "value": "Layton Institute"
+      }
+    ],
+    "intro": "Layton Institute are seeing in 2027 with a night of live entertainment as Elton & Friends take to the stage, with hits, showmanship and a midnight countdown. Everyone is invited, from the little ones to the grandparents.",
+    "sections": [
+      {
+        "heading": "The night",
+        "html": "<p>Sing along to the classics, try your luck at the bingo and raffle, enjoy a few games and hit the dance floor before the countdown to midnight together.</p>"
+      },
+      {
+        "heading": "Another New Year's Eve option",
+        "html": "<p>There is also a separate community family party at Layton Institute across two rooms, with lower ticket prices: <a href=\"/events/layton-institute-new-years-eve-party/\">New Year's Eve Family Party</a>.</p>"
+      }
+    ],
+    "links": [
+      {
+        "type": "website",
+        "label": "Book tickets",
+        "url": "https://laytoninstitute.com/product/nye-26-with-elton-friends-the-layton-institute/",
+        "primary": true
+      },
+      {
+        "type": "facebook",
+        "label": "Layton Institute on Facebook",
+        "url": "https://www.facebook.com/LaytonInstitute"
+      }
+    ],
+    "organiser": {
+      "name": "Layton Institute",
+      "url": "https://www.facebook.com/LaytonInstitute"
+    },
+    "lead": "Thursday 31 December 2026, doors 7pm at Layton Institute, Westcliffe Drive. Adults \u00a315, children \u00a310."
   }
 ]
