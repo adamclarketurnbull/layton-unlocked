@@ -1,7 +1,7 @@
 [
   {
     "slug": "new-years-eve-in-layton",
-    "title": "New Year's Eve in Layton: three parties compared",
+    "title": "New Year's Eve in Layton: where to see in 2027",
     "kicker": "New Year's Eve",
     "badge": "yellow",
     "theme": "purple",
@@ -10,15 +10,14 @@
     "imageFit": "cover",
     "imageAlt": "New Year's Eve in Layton, Thursday 31 December 2026",
     "ogImage": "/images/og/stories/nye-in-layton.jpg",
-    "summary": "Three New Year's Eve parties in Layton on Thursday 31 December 2026, compared: CASK Micropub at £5, a community family party at Layton Institute from £2.50, and Elton & Friends at Layton Institute at £15 and £10.",
-    "intro": "Three different parties are planned in Layton for New Year's Eve, at very different prices. Here is how they compare, so you can pick the one that suits your night.",
+    "summary": "Three New Year's Eve events in Layton on Thursday 31 December 2026: a party at CASK Micropub, a community family party at Layton Institute and an Elton & Friends night, also at Layton Institute.",
+    "intro": "There are three different ways to see in the New Year in Layton, from a micropub party to a community family night and a live tribute show. Here is what is on and how to find out more.",
     "paragraphs": [
-      "<strong>CASK Micropub Layton, 9 Layton Road, from 7pm until late.</strong> £5 per person includes fun and games, light refreshments, a glass of bubbly at midnight and Chris playing tunes. Places are limited. <a href=\"/events/cask-layton-new-years-eve-party/\">Details</a>.",
-      "<strong>Layton Institute community family party, 7:30pm until 1am.</strong> A community party across two rooms. In the main room tickets are £5 for adults and £2.50 for children. In the second room they are £3.50 for adults and £2 for children. Children under 2 are free. <a href=\"/events/layton-institute-new-years-eve-party/\">Details</a>.",
-      "<strong>NYE 26 with Elton & Friends at Layton Institute, doors 7pm.</strong> An Elton John tribute plus two guest artists, with bingo, a raffle and games. All the family are welcome. Tickets are £15 for adults and £10 for children. <a href=\"/events/nye-26-with-elton-and-friends/\">Details</a>.",
-      "<strong>What it costs a family.</strong> For two adults and two children, the community party works out at £15 in the main room or £11 in the second room, and Elton & Friends at £50. CASK is priced at £5 per person, so check with the venue about bringing children.",
-      "<strong>Two parties, one venue.</strong> Layton Institute is hosting two separate New Year's Eve events, with different tickets, so make sure you book the one you want.",
-      "<strong>The morning after.</strong> If you are not done celebrating, <a href=\"/events/electromantics-layton-institute/\">Electromantics</a> bring live 1980s music to Layton Institute on Saturday 2 January, doors 8pm, £5 in advance and £8 on the door.",
+      "<strong>CASK Micropub Layton, 9 Layton Road, from 7pm until late.</strong> A party with fun and games, light refreshments, a glass of bubbly at midnight and Chris playing tunes. Tickets are £5 per person and places are limited. <a href=\"/events/cask-layton-new-years-eve-party/\">Details</a>.",
+      "<strong>Layton Institute community family party, 7:30pm until 1am.</strong> A community party across two rooms, with a ticket for every budget: the main room is £5 for adults and £2.50 for children, and the second room is £3.50 for adults and £2 for children. Children under 2 are free. <a href=\"/events/layton-institute-new-years-eve-party/\">Details</a>.",
+      "<strong>NYE 26 with Elton & Friends at Layton Institute, doors 7pm.</strong> A live Elton John tribute plus two guest artists, with bingo, a raffle and games. All the family are welcome. Tickets are £15 for adults and £10 for children. <a href=\"/events/nye-26-with-elton-and-friends/\">Details</a>.",
+      "<strong>Something for everyone.</strong> Layton Institute is hosting two different New Year's Eve events this year, a relaxed community family party and a live show night, each with its own tickets, so there is a choice for different groups and budgets. Check with each venue for ticket details and age guidance.",
+      "<strong>Keep the party going.</strong> <a href=\"/events/electromantics-layton-institute/\">Electromantics</a> bring live 1980s music to Layton Institute on Saturday 2 January, doors 8pm, £5 in advance and £8 on the door.",
       "Is there something else happening in and around Layton on New Year's Eve? Let us know and we will add it."
     ],
     "links": [
@@ -43,15 +42,15 @@
     "facts": [
       {
         "label": "CASK Micropub",
-        "value": "7pm until late, £5 per person"
+        "value": "7pm until late. £5 per person"
       },
       {
-        "label": "Community party, Layton Institute",
-        "value": "7:30pm to 1am. Main room adults £5, children £2.50. Second room adults £3.50, children £2. Under 2s free"
+        "label": "Community family party, Layton Institute",
+        "value": "7:30pm to 1am. See the event page for ticket options"
       },
       {
         "label": "Elton & Friends, Layton Institute",
-        "value": "Doors 7pm. Adults £15, children £10"
+        "value": "Doors 7pm. See the event page for ticket options"
       }
     ],
     "source": "event posters and listings shared by the organisers"
