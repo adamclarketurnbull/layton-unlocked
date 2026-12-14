@@ -1,5 +1,58 @@
 [
   {
+    "slug": "streetlife-at-the-base-christmas-week-14-december",
+    "title": "Streetlife at The Base: fish pie, mince pies and gingerbread houses",
+    "kicker": "This week",
+    "badge": "teal",
+    "theme": "purple",
+    "date": "2026-12-14",
+    "image": "/images/streetlife-weekly-plan-the-base-14-december.webp",
+    "imageFit": "contain",
+    "imageAlt": "Streetlife Weekly Plan for The Base, 48 Buchanan Street, week commencing 14th December 2026. Monday: Cook and Eat 10.30 to 12pm, fish pie; Drop in 12.30 to 3.30pm, Christmas winter colouring. Tuesday: Drop in 12.30 to 3.30pm, cottage pie with sweet potato; Drop in 12.30 to 3.30pm, Christmas quiz. Wednesday: Cook and Eat 10.30 to 12pm, home made donor kebabs; Drop in 12.30 to 3.30pm, Sports centre and home made mince pies. Thursday: Drop in 12.30 to 3.30pm, chicken wraps; Drop in 12.30 to 3.30pm, Christmas art. Friday: Youth Advisory Group 11 to 12pm, pizza; Drop in 12.30 to 3.30pm, gingerbread house making.",
+    "ogImage": "/images/og/stories/streetlife-christmas-week-14.jpg",
+    "summary": "Streetlife's week commencing 14 December at The Base brings Christmas food and fun, from fish pie and home made donor kebabs to a Christmas quiz, mince pies and gingerbread house making.",
+    "intro": "It is another festive week at The Base, with two Cook & Eat sessions, drop-ins every afternoon and plenty of Christmas activities.",
+    "paragraphs": [
+      "<a href=\"https://www.facebook.com/share/1BDCYWpxDX/\" target=\"_blank\" rel=\"noopener\">Streetlife</a> have published their weekly plan for The Base, 48 Buchanan Street, for the week commencing 14 December.",
+      "<strong>Monday:</strong> Cook & Eat from 10.30am to 12pm, making fish pie. The drop-in runs from 12.30pm to 3.30pm with Christmas winter colouring.",
+      "<strong>Tuesday:</strong> the drop-in from 12.30pm to 3.30pm has cottage pie with sweet potato, and a Christmas quiz.",
+      "<strong>Wednesday:</strong> Cook & Eat from 10.30am to 12pm, making home made donor kebabs. The drop-in from 12.30pm to 3.30pm is a Sports Centre session, with home made mince pies.",
+      "<strong>Thursday:</strong> the drop-in from 12.30pm to 3.30pm serves chicken wraps, and there is Christmas art.",
+      "<strong>Friday:</strong> the Youth Advisory Group meets from 11 to 12, with pizza. The drop-in from 12.30pm to 3.30pm is gingerbread house making.",
+      "You can see the full week on our <a href=\"/events/streetlife-weekly-plan/\">Streetlife weekly plan page</a>."
+    ],
+    "links": [
+      {
+        "label": "Streetlife on Facebook",
+        "url": "https://www.facebook.com/share/1BDCYWpxDX/",
+        "primary": true
+      },
+      {
+        "label": "This week's plan",
+        "url": "/events/streetlife-weekly-plan/"
+      }
+    ],
+    "facts": [
+      {
+        "label": "Where",
+        "value": "The Base, 48 Buchanan Street, Blackpool"
+      },
+      {
+        "label": "Cook & Eat",
+        "value": "Monday and Wednesday, 10.30am to 12pm"
+      },
+      {
+        "label": "Drop-ins",
+        "value": "Monday to Friday, 12.30pm to 3.30pm"
+      },
+      {
+        "label": "Friday",
+        "value": "Youth Advisory Group 11 to 12 (pizza), then gingerbread house making"
+      }
+    ],
+    "source": "the Streetlife weekly plan"
+  },
+  {
     "slug": "pop-up-christmas-event-layton-youth-skills-hub",
     "title": "Pop-Up Christmas Event raises funds for the new Layton Youth & Skills Hub",
     "kicker": "Fundraising",
