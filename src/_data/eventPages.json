@@ -1409,25 +1409,25 @@
   },
   {
     "slug": "streetlife-weekly-plan",
-    "title": "Streetlife at The Base: this week's plan (w/c 7 December)",
+    "title": "Streetlife at The Base: this week's plan (w/c 14 December)",
     "kicker": "Community",
     "theme": "purple",
-    "summary": "Streetlife's weekly plan at The Base, 48 Buchanan Street, for the week commencing 7 December 2026: Cook & Eat sessions, drop-ins, a Xmas pool tournament, decorations and thank you cards.",
+    "summary": "Streetlife's weekly plan at The Base, 48 Buchanan Street, for the week commencing 14 December 2026: Cook & Eat sessions, drop-ins, a Christmas quiz, mince pies and gingerbread house making.",
     "ogImage": "/images/og/events/streetlife-weekly-plan.jpg",
     "posters": [
       {
-        "src": "/images/streetlife-weekly-plan-the-base-7-december.webp",
-        "alt": "Streetlife Weekly Plan for The Base, 48 Buchanan Street, week commencing 7th December 2026. Monday: Cook and Eat 10.30 to 12pm, chilli con carne; Drop in 12.30 to 3.30pm, decorate the base for Xmas. Tuesday: Drop in 12.30 to 3.30pm, beans on toast with cheese; Xmas pool tournament. Wednesday: Cook and Eat 10.30 to 12pm, home made pizzas; Sports Centre, and making Xmas decorations (snowflakes). Thursday: Drop in 12.30 to 3.30pm, burger and chips; Arts and Crafts, thank you cards. Friday: YAG 11 to 12, games."
+        "src": "/images/streetlife-weekly-plan-the-base-14-december.webp",
+        "alt": "Streetlife Weekly Plan for The Base, 48 Buchanan Street, week commencing 14th December 2026. Monday: Cook and Eat 10.30 to 12pm, fish pie; Drop in 12.30 to 3.30pm, Christmas winter colouring. Tuesday: Drop in 12.30 to 3.30pm, cottage pie with sweet potato; Drop in 12.30 to 3.30pm, Christmas quiz. Wednesday: Cook and Eat 10.30 to 12pm, home made donor kebabs; Drop in 12.30 to 3.30pm, Sports centre and home made mince pies. Thursday: Drop in 12.30 to 3.30pm, chicken wraps; Drop in 12.30 to 3.30pm, Christmas art. Friday: Youth Advisory Group 11 to 12pm, pizza; Drop in 12.30 to 3.30pm, gingerbread house making."
       }
     ],
     "seriesName": "Streetlife at The Base",
     "sessions": [
       {
         "name": "Monday Cook & Eat",
-        "dateLabel": "Monday 7 December 2026",
+        "dateLabel": "Monday 14 December 2026",
         "time": "10.30am to 12pm",
-        "start": "2026-12-07T10:30:00+00:00",
-        "blurb": "Cook & Eat: chilli con carne.",
+        "start": "2026-12-14T10:30:00+00:00",
+        "blurb": "Cook & Eat: fish pie.",
         "venue": "The Base",
         "venueName": "The Base",
         "street": "48 Buchanan Street",
@@ -1435,10 +1435,10 @@
       },
       {
         "name": "Monday Drop-in",
-        "dateLabel": "Monday 7 December 2026",
+        "dateLabel": "Monday 14 December 2026",
         "time": "12.30pm to 3.30pm",
-        "start": "2026-12-07T12:30:00+00:00",
-        "blurb": "Drop-in: decorate The Base for Xmas.",
+        "start": "2026-12-14T12:30:00+00:00",
+        "blurb": "Drop-in: Christmas winter colouring.",
         "venue": "The Base",
         "venueName": "The Base",
         "street": "48 Buchanan Street",
@@ -1446,10 +1446,10 @@
       },
       {
         "name": "Tuesday Drop-in",
-        "dateLabel": "Tuesday 8 December 2026",
+        "dateLabel": "Tuesday 15 December 2026",
         "time": "12.30pm to 3.30pm",
-        "start": "2026-12-08T12:30:00+00:00",
-        "blurb": "Drop-in with beans on toast with cheese and a Xmas pool tournament.",
+        "start": "2026-12-15T12:30:00+00:00",
+        "blurb": "Drop-in with cottage pie with sweet potato, and a Christmas quiz.",
         "venue": "The Base",
         "venueName": "The Base",
         "street": "48 Buchanan Street",
@@ -1457,21 +1457,21 @@
       },
       {
         "name": "Wednesday Cook & Eat",
-        "dateLabel": "Wednesday 9 December 2026",
+        "dateLabel": "Wednesday 16 December 2026",
         "time": "10.30am to 12pm",
-        "start": "2026-12-09T10:30:00+00:00",
-        "blurb": "Cook & Eat: home made pizzas.",
+        "start": "2026-12-16T10:30:00+00:00",
+        "blurb": "Cook & Eat: home made donor kebabs.",
         "venue": "The Base",
         "venueName": "The Base",
         "street": "48 Buchanan Street",
         "locality": "Blackpool"
       },
       {
-        "name": "Wednesday: Sports Centre and Xmas decorations",
-        "dateLabel": "Wednesday 9 December 2026",
-        "time": "See the weekly plan",
-        "start": "2026-12-09T13:00:00+00:00",
-        "blurb": "Sports Centre, and making Xmas decorations (snowflakes).",
+        "name": "Wednesday Drop-in",
+        "dateLabel": "Wednesday 16 December 2026",
+        "time": "12.30pm to 3.30pm",
+        "start": "2026-12-16T12:30:00+00:00",
+        "blurb": "Drop-in: Sports Centre, and home made mince pies.",
         "venue": "The Base",
         "venueName": "The Base",
         "street": "48 Buchanan Street",
@@ -1479,21 +1479,32 @@
       },
       {
         "name": "Thursday Drop-in",
-        "dateLabel": "Thursday 10 December 2026",
+        "dateLabel": "Thursday 17 December 2026",
         "time": "12.30pm to 3.30pm",
-        "start": "2026-12-10T12:30:00+00:00",
-        "blurb": "Drop-in with burger and chips, and arts and crafts (thank you cards).",
+        "start": "2026-12-17T12:30:00+00:00",
+        "blurb": "Drop-in with chicken wraps, and Christmas art.",
         "venue": "The Base",
         "venueName": "The Base",
         "street": "48 Buchanan Street",
         "locality": "Blackpool"
       },
       {
-        "name": "Friday YAG",
-        "dateLabel": "Friday 11 December 2026",
+        "name": "Friday Youth Advisory Group",
+        "dateLabel": "Friday 18 December 2026",
         "time": "11am to 12pm",
-        "start": "2026-12-11T11:00:00+00:00",
-        "blurb": "YAG, followed by games.",
+        "start": "2026-12-18T11:00:00+00:00",
+        "blurb": "Youth Advisory Group, with pizza.",
+        "venue": "The Base",
+        "venueName": "The Base",
+        "street": "48 Buchanan Street",
+        "locality": "Blackpool"
+      },
+      {
+        "name": "Friday Drop-in",
+        "dateLabel": "Friday 18 December 2026",
+        "time": "12.30pm to 3.30pm",
+        "start": "2026-12-18T12:30:00+00:00",
+        "blurb": "Drop-in: gingerbread house making.",
         "venue": "The Base",
         "venueName": "The Base",
         "street": "48 Buchanan Street",
@@ -1515,19 +1526,19 @@
         "value": "The Base, 48 Buchanan Street, Blackpool"
       },
       {
-        "label": "Friday 11 December",
-        "value": "YAG 11 to 12, plus games"
+        "label": "Friday 18 December",
+        "value": "Youth Advisory Group 11 to 12 (pizza), then drop-in 12.30 to 3.30 (gingerbread house making)"
       },
       {
         "label": "Presented by",
         "value": "Streetlife"
       }
     ],
-    "intro": "Streetlife are at The Base for another week of food, crafts and festive fun, from decorating The Base for Christmas and a Xmas pool tournament to home made pizzas, snowflakes and thank you cards.",
+    "intro": "Streetlife are at The Base for another week of food, crafts and festive fun, from fish pie and home made donor kebabs to a Christmas quiz, mince pies and gingerbread house making.",
     "sections": [
       {
         "heading": "This week at The Base",
-        "html": "<ul><li><strong>Monday:</strong> Cook &amp; Eat 10.30am to 12pm (chilli con carne). Drop-in 12.30pm to 3.30pm (decorate The Base for Xmas).</li><li><strong>Tuesday:</strong> Drop-in 12.30pm to 3.30pm (beans on toast with cheese, and a Xmas pool tournament).</li><li><strong>Wednesday:</strong> Cook &amp; Eat 10.30am to 12pm (home made pizzas). Sports Centre, and making Xmas decorations (snowflakes).</li><li><strong>Thursday:</strong> Drop-in 12.30pm to 3.30pm (burger and chips, and arts and crafts: thank you cards).</li><li><strong>Friday:</strong> YAG 11 to 12, plus games.</li></ul>"
+        "html": "<ul><li><strong>Monday:</strong> Cook &amp; Eat 10.30am to 12pm (fish pie). Drop-in 12.30pm to 3.30pm (Christmas winter colouring).</li><li><strong>Tuesday:</strong> Drop-in 12.30pm to 3.30pm (cottage pie with sweet potato, and a Christmas quiz).</li><li><strong>Wednesday:</strong> Cook &amp; Eat 10.30am to 12pm (home made donor kebabs). Drop-in 12.30pm to 3.30pm (Sports Centre, and home made mince pies).</li><li><strong>Thursday:</strong> Drop-in 12.30pm to 3.30pm (chicken wraps, and Christmas art).</li><li><strong>Friday:</strong> Youth Advisory Group 11 to 12 (pizza). Drop-in 12.30pm to 3.30pm (gingerbread house making).</li></ul>"
       }
     ],
     "links": [
@@ -1542,7 +1553,7 @@
       "name": "Streetlife",
       "url": "https://www.facebook.com/share/1BDCYWpxDX/"
     },
-    "lead": "Week commencing 7 December 2026 at The Base, 48 Buchanan Street."
+    "lead": "Week commencing 14 December 2026 at The Base, 48 Buchanan Street."
   },
   {
     "slug": "st-marks-christmas-services",
