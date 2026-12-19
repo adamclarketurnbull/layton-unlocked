@@ -53,19 +53,6 @@
     "page": "/events/music-and-memory-social/"
   },
   {
-    "slug": "walking-nativity-the-grange-15-december",
-    "title": "Walking Nativity at The Grange",
-    "date": "2026-12-15",
-    "time": "3pm",
-    "location": "The Grange, 2a Bathurst Avenue, Blackpool",
-    "category": "Family & Kids",
-    "image": "/images/christmas-at-the-grange-christmas-calendar-2026.webp",
-    "link": "https://www.facebook.com/profile.php?id=100064311027215",
-    "description": "The Walking Nativity with the local schools arrives at The Grange at 3pm. Tuesday 15 December, The Grange, 2a Bathurst Avenue, Blackpool.",
-    "pinned": false,
-    "page": "/events/christmas-at-the-grange/"
-  },
-  {
     "slug": "christmas-community-meal-the-grange-22-december",
     "title": "Christmas Community Meal at The Grange",
     "date": "2026-12-22",
@@ -122,21 +109,6 @@
     "pinned": false,
     "image": "/images/nye-26-with-elton-and-friends-layton-institute-31-december.webp",
     "page": "/events/nye-26-with-elton-and-friends/"
-  },
-  {
-    "slug": "streetlife-weekly-plan-the-base-14-december",
-    "title": "Streetlife at The Base: this week's plan (w/c 14 December)",
-    "date": "2026-12-14",
-    "endDate": "2026-12-18",
-    "time": "Mon-Fri, see the weekly plan",
-    "location": "The Base, 48 Buchanan Street, Blackpool",
-    "category": "Community",
-    "cost": "free",
-    "image": "/images/streetlife-weekly-plan-the-base-14-december.webp",
-    "link": "https://www.facebook.com/share/1BDCYWpxDX/",
-    "description": "Streetlife's week at The Base is full of Christmas food and crafts, from fish pie and home made donor kebabs to mince pies, a Christmas quiz and gingerbread house making. Mon: Cook & Eat 10.30am-12pm (fish pie), drop-in 12.30-3.30pm (Christmas winter colouring). Tue: drop-in 12.30-3.30pm (cottage pie with sweet potato, Christmas quiz). Wed: Cook & Eat 10.30am-12pm (home made donor kebabs), drop-in 12.30-3.30pm (Sports Centre, home made mince pies). Thu: drop-in 12.30-3.30pm (chicken wraps, Christmas art). Fri: Youth Advisory Group 11-12 (pizza), drop-in 12.30-3.30pm (gingerbread house making).",
-    "pinned": false,
-    "page": "/events/streetlife-weekly-plan/"
   },
   {
     "slug": "candlelight-carol-service-st-marks-church-20-december",
@@ -212,18 +184,6 @@
     "link": "https://www.facebook.com/LaytonInstitute",
     "description": "A Christmas Party for adults and children from Little Rays of Kindness at Layton Institute. Sunday 20 December 2026, 2pm to 5pm. Tickets £2.50 per person. Tombola, a visit from Santa at 4pm and an appearance from The Grinch, with photo opportunities. All proceeds go to Little Rays of Kindness.",
     "page": "/events/little-rays-of-kindness-christmas-party/",
-    "pinned": false
-  },
-  {
-    "slug": "craftmas-blackpool-cricket-club-19-december",
-    "title": "Craftmas: Christmas craft event",
-    "date": "2026-12-19",
-    "time": "1pm-3pm",
-    "location": "Blackpool Cricket Club",
-    "category": "Family & Kids",
-    "image": "/images/craftmas-blackpool-cricket-club-19-december.webp",
-    "description": "Craftmas, a Christmas craft event from Little Rays of Kindness. Children can make their own Christmas wreath, followed by festive games including pass the parcel and musical Christmas statues. Saturday 19 December 2026, 1pm to 3pm, at Blackpool Cricket Club. A fun, festive afternoon of crafts, games and Christmas fun for children and families.",
-    "page": "/events/craftmas/",
     "pinned": false
   },
   {
@@ -304,6 +264,64 @@
     "link": "https://laytonmethodist.org.uk/services-and-faith-events",
     "description": "Christmas Day Worship at New Central Methodist, led by Rev Barrie Lees, as part of Layton Methodist's Christmas programme. Friday 25 December 2026, 10:30am.",
     "page": "/events/christmas-at-layton-methodist/",
+    "pinned": false
+  },
+  {
+    "slug": "elf-jr-the-musical-20-december-4pm",
+    "title": "Elf Jr. The Musical",
+    "date": "2026-12-20",
+    "time": "4:00pm",
+    "location": "Layton Institute",
+    "category": "Arts",
+    "cost": "paid",
+    "image": "/images/elf-jr-sunday-20-december.webp",
+    "description": "AVR present Elf Jr. The Musical, a festive family show full of songs, dance and Christmas magic. Sunday 20 December, 4pm at Layton Institute. Standard £12, concession (over 60 and under 16) £10.",
+    "pinned": false,
+    "page": "/events/elf-jr-the-musical/"
+  },
+  {
+    "slug": "avr-christmas-showcase-layton-institute-22-december-2pm",
+    "title": "AVR Christmas Showcase (2pm show)",
+    "date": "2026-12-22",
+    "time": "2:00pm",
+    "location": "Layton Institute, Westcliffe Drive, Blackpool",
+    "category": "Arts",
+    "cost": "paid",
+    "costLabel": "From £4",
+    "image": "/images/avr-christmas-showcase.webp",
+    "link": "https://laytoninstitute.com/product/avr-christmas-showcase-22nd-december-2026-2pm-show/",
+    "description": "A festive show where the AVR dancers perform dance, music and choreography for family and friends, celebrating the students' hard work and achievements. Tuesday 22 December 2026, 2pm show at Layton Institute. Tickets £4 to £6, with concessions for over 60s and under 16s.",
+    "page": "/events/avr-christmas-showcase/",
+    "pinned": false
+  },
+  {
+    "slug": "avr-christmas-showcase-layton-institute-22-december-6pm",
+    "title": "AVR Christmas Showcase (6pm show)",
+    "date": "2026-12-22",
+    "time": "6:00pm",
+    "location": "Layton Institute, Westcliffe Drive, Blackpool",
+    "category": "Arts",
+    "cost": "paid",
+    "costLabel": "From £4",
+    "image": "/images/avr-christmas-showcase.webp",
+    "link": "https://laytoninstitute.com/product/avr-christmas-showcase-22nd-december-2026-6pm-show/",
+    "description": "A festive show where the AVR dancers perform dance, music and choreography for family and friends, celebrating the students' hard work and achievements. Tuesday 22 December 2026, 6pm show at Layton Institute. Tickets £4 to £6, with concessions for over 60s and under 16s.",
+    "page": "/events/avr-christmas-showcase/",
+    "pinned": false
+  },
+  {
+    "slug": "skaface-live-layton-institute-16-january",
+    "title": "SkaFace Live at Layton Institute",
+    "date": "2027-01-16",
+    "time": "8:00pm to 11:45pm",
+    "location": "Layton Institute, Westcliffe Drive, Blackpool",
+    "category": "Arts",
+    "cost": "paid",
+    "costLabel": "£5",
+    "image": "/images/skaface-live.webp",
+    "link": "https://laytoninstitute.com/product/skaface-live-saturday-16th-january/",
+    "description": "SkaFace, a UK ska and two-tone tribute band, play a live night of classic ska songs by Madness, The Specials, Bad Manners, The Beat, The Selecter and The Bodysnatchers. Saturday 16 January 2027, 8pm to 11:45pm at Layton Institute. Tickets £5.",
+    "page": "/events/skaface-live-layton-institute/",
     "pinned": false
   }
 ]

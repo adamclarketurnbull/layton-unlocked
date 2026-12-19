@@ -48,7 +48,7 @@
     "title": "Elf Jr. The Musical",
     "kicker": "Theatre",
     "theme": "green",
-    "summary": "AVR present Elf Jr. The Musical at Layton Institute on Sunday 20 and Monday 21 December 2026, 7pm. A festive family show full of songs, dance and Christmas magic.",
+    "summary": "AVR present Elf Jr. The Musical at Layton Institute on Sunday 20 December (4pm and 7pm) and Monday 21 December 2026 (7pm). A festive family show full of songs, dance and Christmas magic.",
     "ogImage": "/images/og/events/elf-jr-the-musical.jpg",
     "posters": [
       {
@@ -61,6 +61,12 @@
       }
     ],
     "sessions": [
+      {
+        "dateLabel": "Sunday 20 December 2026",
+        "time": "4:00pm",
+        "start": "2026-12-20T16:00:00+00:00",
+        "bookingUrl": "https://laytoninstitute.com/product/elf-jr-the-musical-sunday-20th-december-4pm/"
+      },
       {
         "dateLabel": "Sunday 20 December 2026",
         "time": "7:00pm to 9:00pm",
@@ -108,13 +114,19 @@
       },
       {
         "heading": "Tickets",
-        "html": "<p>There are two performances, on Sunday 20 and Monday 21 December, both at 7pm. Standard tickets are \u00a312 and concession tickets (over 60 and under 16) are \u00a310. Book early, as tickets are likely to go quickly.</p>"
+        "html": "<p>There are three performances: Sunday 20 December at 4pm and 7pm, and Monday 21 December at 7pm. Standard tickets are \u00a312 and concession tickets (over 60 and under 16) are \u00a310. Book early, as tickets are likely to go quickly.</p>"
       }
     ],
     "links": [
       {
         "type": "booking",
-        "label": "Book Sunday 20 Dec",
+        "label": "Book Sunday 20 Dec, 4pm",
+        "url": "https://laytoninstitute.com/product/elf-jr-the-musical-sunday-20th-december-4pm/",
+        "primary": true
+      },
+      {
+        "type": "booking",
+        "label": "Book Sunday 20 Dec, 7pm",
         "url": "https://laytoninstitute.com/product/elf-jr-the-musical-sunday-20th-december-7pm/",
         "primary": true
       },
@@ -2329,5 +2341,192 @@
       "url": "https://www.facebook.com/LaytonInstitute"
     },
     "lead": "Thursday 31 December 2026, doors 7pm at Layton Institute, Westcliffe Drive. Adults \u00a315, children \u00a310."
+  },
+  {
+    "slug": "avr-christmas-showcase",
+    "title": "AVR Christmas Showcase at Layton Institute",
+    "kicker": "Arts",
+    "theme": "pink",
+    "summary": "The AVR Christmas Showcase at Layton Institute on Tuesday 22 December 2026, with two shows at 2pm and 6pm. The AVR dancers perform dance, music and choreography for family and friends. Tickets \u00a34 to \u00a36.",
+    "ogImage": "/images/og/events/avr-christmas-showcase.jpg",
+    "posters": [
+      {
+        "src": "/images/avr-christmas-showcase.webp",
+        "alt": "AVR Christmas Showcase, Tuesday 22 December, 2pm and 6pm shows, Layton Institute"
+      }
+    ],
+    "sessions": [
+      {
+        "name": "2pm show",
+        "dateLabel": "Tuesday 22 December 2026",
+        "time": "2:00pm",
+        "start": "2026-12-22T14:00:00+00:00",
+        "blurb": "The AVR Christmas Showcase, 2pm show.",
+        "venue": "Layton Institute",
+        "venueName": "Layton Institute",
+        "street": "30 Westcliffe Drive",
+        "locality": "Blackpool",
+        "postcode": "FY3 7HG",
+        "bookingUrl": "https://laytoninstitute.com/product/avr-christmas-showcase-22nd-december-2026-2pm-show/"
+      },
+      {
+        "name": "6pm show",
+        "dateLabel": "Tuesday 22 December 2026",
+        "time": "6:00pm",
+        "start": "2026-12-22T18:00:00+00:00",
+        "blurb": "The AVR Christmas Showcase, 6pm show.",
+        "venue": "Layton Institute",
+        "venueName": "Layton Institute",
+        "street": "30 Westcliffe Drive",
+        "locality": "Blackpool",
+        "postcode": "FY3 7HG",
+        "bookingUrl": "https://laytoninstitute.com/product/avr-christmas-showcase-22nd-december-2026-6pm-show/"
+      }
+    ],
+    "venue": {
+      "name": "Layton Institute",
+      "street": "30 Westcliffe Drive",
+      "locality": "Blackpool",
+      "postcode": "FY3 7HG"
+    },
+    "cost": "\u00a34 to \u00a36, with standard and concession (over 60 and under 16) tickets",
+    "offers": {
+      "price": "4"
+    },
+    "facts": [
+      {
+        "label": "Shows",
+        "value": "2pm and 6pm"
+      },
+      {
+        "label": "Tickets",
+        "value": "\u00a34 to \u00a36, standard and concession (over 60 and under 16)"
+      },
+      {
+        "label": "Booking",
+        "value": "Choose the correct performance before checkout. Tickets cannot be exchanged or refunded"
+      },
+      {
+        "label": "Performed by",
+        "value": "AVR"
+      }
+    ],
+    "intro": "The AVR dancers take to the stage at Layton Institute for a festive showcase of dance, music and choreography, a celebration of the students' hard work and achievements. Family and friends are welcome.",
+    "sections": [
+      {
+        "heading": "Two shows",
+        "html": "<p>There are two performances on Tuesday 22 December, at 2pm and 6pm. Seats are chosen when you book, and each show is a separate ticket, so make sure you select the right one.</p>"
+      },
+      {
+        "heading": "Also at Layton Institute",
+        "html": "<p>AVR are also performing <a href=\"/events/elf-jr-the-musical/\">Elf Jr. The Musical</a> on 20 and 21 December.</p>"
+      }
+    ],
+    "links": [
+      {
+        "type": "booking",
+        "label": "Book 2pm show",
+        "url": "https://laytoninstitute.com/product/avr-christmas-showcase-22nd-december-2026-2pm-show/",
+        "primary": true
+      },
+      {
+        "type": "booking",
+        "label": "Book 6pm show",
+        "url": "https://laytoninstitute.com/product/avr-christmas-showcase-22nd-december-2026-6pm-show/",
+        "primary": true
+      },
+      {
+        "type": "facebook",
+        "label": "AVR on Facebook",
+        "url": "https://www.facebook.com/avrdanceblackpool"
+      },
+      {
+        "type": "website",
+        "label": "AVR website",
+        "url": "https://avrdance.co.uk"
+      }
+    ],
+    "organiser": {
+      "name": "AVR",
+      "url": "https://www.facebook.com/avrdanceblackpool"
+    },
+    "lead": "Tuesday 22 December 2026, 2pm and 6pm at Layton Institute. Tickets \u00a34 to \u00a36."
+  },
+  {
+    "slug": "skaface-live-layton-institute",
+    "title": "SkaFace Live at Layton Institute",
+    "kicker": "Live music",
+    "theme": "purple",
+    "summary": "SkaFace, a UK ska and two-tone tribute band, play live at Layton Institute on Saturday 16 January 2027, 8pm to 11:45pm. Tickets \u00a35.",
+    "ogImage": "/images/og/events/skaface-live.jpg",
+    "posters": [
+      {
+        "src": "/images/skaface-live.webp",
+        "alt": "SkaFace Live, Saturday 16 January 2027, Layton Institute"
+      }
+    ],
+    "sessions": [
+      {
+        "name": "SkaFace Live",
+        "dateLabel": "Saturday 16 January 2027",
+        "time": "8:00pm to 11:45pm",
+        "start": "2027-01-16T20:00:00+00:00",
+        "end": "2027-01-16T23:45:00+00:00",
+        "blurb": "A live night of ska and two-tone classics.",
+        "venue": "Layton Institute",
+        "venueName": "Layton Institute",
+        "street": "30 Westcliffe Drive",
+        "locality": "Blackpool",
+        "postcode": "FY3 7HG"
+      }
+    ],
+    "venue": {
+      "name": "Layton Institute",
+      "street": "30 Westcliffe Drive",
+      "locality": "Blackpool",
+      "postcode": "FY3 7HG"
+    },
+    "cost": "\u00a35",
+    "offers": {
+      "price": "5"
+    },
+    "facts": [
+      {
+        "label": "Time",
+        "value": "8pm to 11:45pm"
+      },
+      {
+        "label": "Tickets",
+        "value": "\u00a35"
+      },
+      {
+        "label": "Music",
+        "value": "Classic ska and two-tone songs from Madness, The Specials, Bad Manners, The Beat, The Selecter, The Bodysnatchers and more"
+      },
+      {
+        "label": "Presented by",
+        "value": "Layton Institute"
+      }
+    ],
+    "intro": "Layton Institute welcomes SkaFace, a UK ska and two-tone tribute band, for a live night of ska classics, dancing and singalongs, for long time fans and newcomers alike.",
+    "sections": [
+      {
+        "heading": "The night",
+        "html": "<p>Expect a live band, a dance floor and plenty of singalongs, with songs from Madness, The Specials, Bad Manners, The Beat, The Selecter, The Bodysnatchers and others. Tickets are expected to sell quickly.</p>"
+      }
+    ],
+    "links": [
+      {
+        "type": "booking",
+        "label": "Book tickets",
+        "url": "https://laytoninstitute.com/product/skaface-live-saturday-16th-january/",
+        "primary": true
+      }
+    ],
+    "organiser": {
+      "name": "Layton Institute",
+      "url": "https://www.laytoninstitute.com"
+    },
+    "lead": "Saturday 16 January 2027, 8pm to 11:45pm at Layton Institute. Tickets \u00a35."
   }
 ]
