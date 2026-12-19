@@ -323,5 +323,17 @@
     "description": "SkaFace, a UK ska and two-tone tribute band, play a live night of classic ska songs by Madness, The Specials, Bad Manners, The Beat, The Selecter and The Bodysnatchers. Saturday 16 January 2027, 8pm to 11:45pm at Layton Institute. Tickets £5.",
     "page": "/events/skaface-live-layton-institute/",
     "pinned": false
+  },
+  {
+    "slug": "cask-layton-full-circle-20-december",
+    "title": "Full Circle live at CASK Micropub Layton",
+    "date": "2026-12-20",
+    "time": "4pm-7pm",
+    "location": "CASK Micropub Layton, 9 Layton Road, Blackpool",
+    "category": "Arts",
+    "image": "/images/cask-layton-full-circle-20-december.webp",
+    "description": "Live band Full Circle play all your favourite songs from across the decades at CASK Micropub Layton for a pre Christmas knees up. Sunday 20 December 2026, 4pm to 7pm. Great atmosphere and superb drinks.",
+    "pinned": false,
+    "page": "/events/cask-layton-full-circle/"
   }
 ]

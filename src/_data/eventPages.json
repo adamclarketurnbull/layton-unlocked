@@ -2528,5 +2528,69 @@
       "url": "https://www.laytoninstitute.com"
     },
     "lead": "Saturday 16 January 2027, 8pm to 11:45pm at Layton Institute. Tickets \u00a35."
+  },
+  {
+    "slug": "cask-layton-full-circle",
+    "title": "Full Circle live at CASK Micropub Layton",
+    "kicker": "Live music",
+    "theme": "orange",
+    "summary": "Live band Full Circle play favourite songs from across the decades at CASK Micropub Layton on Sunday 20 December 2026, 4pm to 7pm, for a pre Christmas knees up.",
+    "ogImage": "/images/og/events/cask-layton-full-circle.jpg",
+    "posters": [
+      {
+        "src": "/images/cask-layton-full-circle-20-december.webp",
+        "alt": "Poster for Full Circle at CASK Layton, Sunday 20 December 2026, 4pm to 7pm, showing two band members in Santa hats, one singing and one playing guitar, with a pint of beer"
+      }
+    ],
+    "sessions": [
+      {
+        "name": "Full Circle live",
+        "dateLabel": "Sunday 20 December 2026",
+        "time": "4pm to 7pm",
+        "start": "2026-12-20T16:00:00+00:00",
+        "end": "2026-12-20T19:00:00+00:00",
+        "blurb": "Live music from Full Circle.",
+        "venue": "CASK Micropub Layton",
+        "venueName": "CASK Micropub Layton",
+        "street": "9 Layton Road",
+        "locality": "Blackpool",
+        "postcode": "FY3 8EA"
+      }
+    ],
+    "venue": {
+      "name": "CASK Micropub Layton",
+      "street": "9 Layton Road",
+      "locality": "Blackpool",
+      "postcode": "FY3 8EA"
+    },
+    "facts": [
+      {
+        "label": "Time",
+        "value": "4pm to 7pm"
+      },
+      {
+        "label": "Music",
+        "value": "Full Circle, playing favourite songs from across the decades"
+      },
+      {
+        "label": "Presented by",
+        "value": "CASK Micropub Layton"
+      }
+    ],
+    "intro": "Full Circle are back at CASK Micropub Layton for a live pre Christmas knees up, playing all your favourite songs from across the decades.",
+    "sections": [
+      {
+        "heading": "The afternoon",
+        "html": "<p>Join CASK on Sunday 20 December from 4pm to 7pm for live music, great atmosphere, superb drinks and amazing people.</p>"
+      },
+      {
+        "heading": "New Year's Eve at CASK",
+        "html": "<p>CASK are also holding a party on 31 December: <a href=\"/events/cask-layton-new-years-eve-party/\">New Year's Eve Party at CASK Micropub Layton</a>.</p>"
+      }
+    ],
+    "organiser": {
+      "name": "CASK Micropub Layton"
+    },
+    "lead": "Sunday 20 December 2026, 4pm to 7pm at CASK Micropub Layton, 9 Layton Road."
   }
 ]
