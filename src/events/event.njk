@@ -24,6 +24,15 @@ eleventyComputed:
     </div>
   </header>
 
+  {% set lastDate = ev | lastSessionDate %}
+  {% if lastDate %}
+  <div class="container">
+    <p class="ev-finished" role="status" data-last="{{ lastDate }}"{% if not (lastDate | isPastDate) %} hidden{% endif %}>
+      <strong>This event is finished.</strong> See what is coming up on <a href="/whats-on/">What's On</a>.
+    </p>
+  </div>
+  {% endif %}
+
   <div class="container ev-body{{ ' ev-body--single' if not ev.posters.length }}">
 
     {% if ev.posters.length %}

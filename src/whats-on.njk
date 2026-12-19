@@ -25,7 +25,7 @@ pinnedEvent2: layton-institute-new-years-eve-party-31-december
 <section class="pinned-service section" style="padding-bottom:0;">
   <div class="container">
     <div class="wo-featured-grid{{ ' wo-featured-grid--single' if not featured2 }}">
-      <article class="story-card wo-featured {{ f1cls }} zc-rotate-1" id="{{ featured.slug }}">
+      <article class="story-card wo-featured {{ f1cls }} zc-rotate-1" id="{{ featured.slug }}" data-end="{{ featured.endDate or featured.date }}">
         {% if featured.image %}
           <img class="wo-featured__img" src="{{ featured.image }}" alt="{{ featured.title }}">
         {% endif %}
@@ -37,7 +37,7 @@ pinnedEvent2: layton-institute-new-years-eve-party-31-december
         </div>
       </article>
       {% if featured2 %}
-      <article class="story-card wo-featured {{ f2cls }} zc-rotate-2" id="{{ featured2.slug }}">
+      <article class="story-card wo-featured {{ f2cls }} zc-rotate-2" id="{{ featured2.slug }}" data-end="{{ featured2.endDate or featured2.date }}">
         {% if featured2.image %}
           <img class="wo-featured__img" src="{{ featured2.image }}" alt="{{ featured2.title }}">
         {% endif %}
@@ -116,7 +116,7 @@ pinnedEvent2: layton-institute-new-years-eve-party-31-december
 
     <div id="wo-events-strip" class="wo-grid">
       {% for e in events | upcoming %}
-      <div class="wo-card">
+      <div class="wo-card" data-end="{{ e.endDate or e.date }}">
         <a class="wo-card__link" href="{{ e.page or e.link or ('#' + e.slug) }}"{% if not e.page %} target="_blank" rel="noopener"{% endif %}>
           <div class="story-card__placeholder wo-card__ph {{ 'wo-card__ph--' + (e.category | slugify) if not e.image }}"
                {% if e.image %}style="background-image:url('{{ e.image }}');"{% endif %}>

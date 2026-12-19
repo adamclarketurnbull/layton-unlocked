@@ -1,5 +1,20 @@
 // Eleventy filters used by the event pages (src/events/event.njk).
 module.exports = function (eleventyConfig) {
+  // Last dated session of an event page as YYYY-MM-DD ("" if the page has no dated sessions)
+  eleventyConfig.addFilter("lastSessionDate", (ev) => {
+    let last = "";
+    ((ev && ev.sessions) || []).forEach((s) => {
+      const d = String(s.end || s.start || "").slice(0, 10);
+      if (d > last) last = d;
+    });
+    return last;
+  });
+  eleventyConfig.addFilter("isPastDate", (iso) => {
+    if (!iso) return false;
+    const t = new Date(); t.setHours(0, 0, 0, 0);
+    return new Date(iso + "T00:00:00") < t;
+  });
+
   // ---- Event page helpers (used by src/events/event.njk) ----
 
   // Google Maps search link from a venue object {name, street, locality, postcode}

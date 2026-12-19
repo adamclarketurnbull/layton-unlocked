@@ -52,7 +52,7 @@ featuredEvent: elf-jr-the-musical-20-december
 
 {% set homeFeatured = events | upcoming | findBy("slug", featuredEvent) %}
 {% if homeFeatured %}
-<section class="featured-event section" id="whats-on">
+<section class="featured-event section" id="whats-on" data-home-end="{{ homeFeatured.endDate or homeFeatured.date }}">
   <div class="container featured-event__inner">
     <div class="featured-event__content">
       <span class="zc-badge zc-badge--dark">{{ homeFeatured | dateRange }} &middot; {{ homeFeatured.time }}</span>
@@ -67,8 +67,8 @@ featuredEvent: elf-jr-the-musical-20-december
     {% endif %}
   </div>
 </section>
-{% else %}
-<section class="featured-event section" id="whats-on">
+{% endif %}
+<section class="featured-event section" id="{{ 'whats-on-fallback' if homeFeatured else 'whats-on' }}" data-home-fallback{% if homeFeatured %} hidden{% endif %}>
   <div class="container featured-event__inner">
     <div class="featured-event__content">
       <span class="zc-badge zc-badge--dark">Every Monday, 9.30am-12.30pm</span>
@@ -81,7 +81,6 @@ featuredEvent: elf-jr-the-musical-20-december
     </div>
   </div>
 </section>
-{% endif %}
 
 
 <section class="mission section mission--short" id="newsletter-cta">
