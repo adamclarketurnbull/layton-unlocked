@@ -1,5 +1,52 @@
 [
   {
+    "slug": "welcome-kmb-talbot-road-layton",
+    "title": "Welcome to KMB, the new shop on Talbot Road in Layton",
+    "kicker": "New in Layton",
+    "badge": "orange",
+    "theme": "orange",
+    "date": "2026-12-20",
+    "image": "/images/story-kmb-talbot-road.webp",
+    "imageFit": "contain",
+    "imageAlt": "The KMB shop front on Talbot Road, Layton, with household goods in the windows and tables of items outside",
+    "ogImage": "/images/og/stories/kmb-talbot-road.jpg",
+    "summary": "KMB, a shop at 646 Talbot Road in Layton, Blackpool, has joined the local high street. Find out where it is and what is on the shelves.",
+    "intro": "Layton has a new shop to explore. KMB is at 646 Talbot Road, and Layton Unlocked would like to say a warm welcome to the team.",
+    "paragraphs": [
+      "<strong>Welcome to Layton, KMB.</strong> The shop is at 646 Talbot Road, Blackpool FY3 7BD, and it is a welcome addition to the area. Local businesses are a big part of what makes Layton a good place to live, and it is great to see another one open its doors.",
+      "<strong>What you will find.</strong> From the shop window, the shelves are packed with household goods and everyday essentials, including toilet rolls, pet supplies, toys and gift wrap, with more items set out on tables in front of the shop. It looks like a place worth a browse, whether you are after something specific or just fancy a look.",
+      "<strong>How to find them.</strong> KMB is on Talbot Road in Layton. You can follow the shop on Facebook for news and updates. Opening hours have not been confirmed yet, so it is worth checking their page before you head down.",
+      "<strong>Shop local.</strong> Supporting local shops keeps money in the community and helps Layton thrive. If you pop in to say hello, tell them Layton Unlocked sent you.",
+      "This story will be updated soon with more photos and details about the shop."
+    ],
+    "links": [
+      {
+        "label": "KMB on Facebook",
+        "url": "https://www.facebook.com/profile.php?id=100064732146942",
+        "primary": true
+      },
+      {
+        "label": "What's on in Layton",
+        "url": "/whats-on/"
+      }
+    ],
+    "facts": [
+      {
+        "label": "Where",
+        "value": "646 Talbot Road, Blackpool FY3 7BD"
+      },
+      {
+        "label": "Opening hours",
+        "value": "Not yet confirmed. Check the KMB Facebook page"
+      },
+      {
+        "label": "Find them",
+        "value": "KMB on Facebook"
+      }
+    ],
+    "source": "the KMB Facebook page and photos of the shop"
+  },
+  {
     "slug": "new-years-eve-in-layton",
     "title": "New Year's Eve in Layton: where to see in 2027",
     "kicker": "New Year's Eve",
