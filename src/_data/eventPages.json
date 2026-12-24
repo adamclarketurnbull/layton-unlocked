@@ -2592,5 +2592,95 @@
       "name": "CASK Micropub Layton"
     },
     "lead": "Sunday 20 December 2026, 4pm to 7pm at CASK Micropub Layton, 9 Layton Road."
+  },
+  {
+    "slug": "big-boxing-day-bash",
+    "title": "Layton's Big Boxing Day Bash",
+    "kicker": "Family & Kids",
+    "theme": "orange",
+    "summary": "A free Boxing Day family party at Layton Institute on Saturday 26 December 2026, 1pm to 5pm, supported by Ameelia Unfiltered. Kids disco, karaoke, party games and a DJ. Free entry.",
+    "ogImage": "/images/og/events/big-boxing-day-bash.jpg",
+    "posters": [
+      {
+        "src": "/images/big-boxing-day-bash-layton-institute-26-december.webp",
+        "alt": "Poster for the Boxing Day Family Fun Day at Layton Institute, supported by Ameelia Unfiltered. A fun-filled day for the whole family with a kids disco, karaoke and games, 1pm to 5pm. Free entry on Boxing Day. Layton Institute, 30 Westcliffe Drive, Blackpool, FY3 7HG."
+      }
+    ],
+    "sessions": [
+      {
+        "name": "Boxing Day Bash",
+        "dateLabel": "Saturday 26 December 2026",
+        "time": "1pm to 5pm",
+        "start": "2026-12-26T13:00:00+00:00",
+        "end": "2026-12-26T17:00:00+00:00",
+        "blurb": "A free family party with a kids disco, karaoke, party games and a DJ.",
+        "venue": "Layton Institute",
+        "venueName": "Layton Institute",
+        "street": "30 Westcliffe Drive",
+        "locality": "Blackpool",
+        "postcode": "FY3 7HG"
+      }
+    ],
+    "venue": {
+      "name": "Layton Institute",
+      "street": "30 Westcliffe Drive",
+      "locality": "Blackpool",
+      "postcode": "FY3 7HG"
+    },
+    "cost": "Free entry",
+    "offers": {
+      "price": "0"
+    },
+    "facts": [
+      {
+        "label": "When",
+        "value": "Saturday 26 December, 1pm to 5pm"
+      },
+      {
+        "label": "Cost",
+        "value": "Free entry"
+      },
+      {
+        "label": "What's on",
+        "value": "Kids disco, karaoke, party games and a DJ"
+      },
+      {
+        "label": "Supported by",
+        "value": "Ameelia Unfiltered"
+      },
+      {
+        "label": "Presented by",
+        "value": "Layton Institute"
+      }
+    ],
+    "intro": "Keep the Christmas festivities going with a free afternoon of family fun at Layton Institute on Boxing Day, supported by Ameelia Unfiltered. Bring the kids, invite your friends and family and get your dancing shoes on.",
+    "sections": [
+      {
+        "heading": "What's on",
+        "html": "<ul><li>Kids disco</li><li>Karaoke</li><li>Party games</li><li>DJ</li></ul><p>Entry is free, with no ticket needed.</p>"
+      },
+      {
+        "heading": "Why come along",
+        "html": "<p>Christmas is expensive enough, so this is a chance to get the whole family together for an afternoon of entertainment without paying an entrance fee.</p>"
+      }
+    ],
+    "links": [
+      {
+        "type": "facebook",
+        "label": "Layton Institute on Facebook",
+        "url": "https://www.facebook.com/LaytonInstitute",
+        "primary": true
+      },
+      {
+        "type": "website",
+        "label": "Layton Institute website",
+        "url": "https://www.laytoninstitute.com"
+      }
+    ],
+    "organiser": {
+      "name": "Layton Institute",
+      "url": "https://www.facebook.com/LaytonInstitute"
+    },
+    "lead": "Saturday 26 December 2026, 1pm to 5pm at Layton Institute, Westcliffe Drive. Free entry."
   }
 ]

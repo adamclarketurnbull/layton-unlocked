@@ -335,5 +335,19 @@
     "description": "Live band Full Circle play all your favourite songs from across the decades at CASK Micropub Layton for a pre Christmas knees up. Sunday 20 December 2026, 4pm to 7pm. Great atmosphere and superb drinks.",
     "pinned": false,
     "page": "/events/cask-layton-full-circle/"
+  },
+  {
+    "slug": "big-boxing-day-bash-layton-institute-26-december",
+    "title": "Layton's Big Boxing Day Bash",
+    "date": "2026-12-26",
+    "time": "1pm-5pm",
+    "location": "Layton Institute, 30 Westcliffe Drive, Blackpool",
+    "category": "Family & Kids",
+    "cost": "free",
+    "image": "/images/big-boxing-day-bash-layton-institute-26-december.webp",
+    "link": "https://www.facebook.com/LaytonInstitute",
+    "description": "A free Boxing Day family party at Layton Institute, supported by Ameelia Unfiltered. Saturday 26 December 2026, 1pm to 5pm, with a kids disco, karaoke, party games and a DJ. Free entry, no ticket needed.",
+    "pinned": false,
+    "page": "/events/big-boxing-day-bash/"
   }
 ]
