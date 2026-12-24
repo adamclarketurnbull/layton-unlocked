@@ -1065,3 +1065,7 @@ a.wo-card:hover, .help-tile:hover, .story-card:hover { transform: translate(-2px
 .story-gallery{display:grid;grid-template-columns:repeat(2,1fr);gap:.75rem;margin:1.5rem 0}
 .story-gallery img{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;border-radius:12px}
 @media(max-width:520px){.story-gallery{gap:.5rem}}
+
+.site-banner{display:block;background:#FFC247;color:#2B1400;text-align:center;padding:.6rem 1rem;font-size:.95rem;font-weight:600;line-height:1.35;text-decoration:none;border-bottom:2px solid #2B1400}
+.site-banner strong{text-decoration:underline}
+.site-banner:hover,.site-banner:focus{background:#FFD166}

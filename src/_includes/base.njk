@@ -31,6 +31,7 @@
   <script src="/js/consent.js" data-ga-id="{{ site.gaMeasurementId }}" defer></script>
 </head>
 <body>
+{% if not ("2026-12-31" | isPastDate) %}<a class="site-banner" data-until="2026-12-31" href="/stories/food-over-christmas-blackpool/">&#127876; Food over Christmas? See where to get a hot meal or food parcel. <strong>Click here &rarr;</strong></a>{% endif %}
 
 <nav class="nav" id="nav">
   <div class="nav__inner">

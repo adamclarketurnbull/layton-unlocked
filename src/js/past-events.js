@@ -9,6 +9,10 @@
     if (isPast(el.getAttribute('data-last'))) el.hidden = false;
   });
 
+  document.querySelectorAll('[data-until]').forEach(function (el) {
+    if (isPast(el.getAttribute('data-until'))) el.remove();
+  });
+
   var removed = 0;
   document.querySelectorAll('[data-end]').forEach(function (el) {
     if (isPast(el.getAttribute('data-end'))) {

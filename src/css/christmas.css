@@ -1067,6 +1067,10 @@ a.wo-card:hover, .help-tile:hover, .story-card:hover { transform: translate(-2px
 .story-gallery img{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;border-radius:12px}
 @media(max-width:520px){.story-gallery{gap:.5rem}}
 
+.site-banner{display:block;background:#F2C14E;color:#12392B;text-align:center;padding:.6rem 1rem;font-size:.95rem;font-weight:600;line-height:1.35;text-decoration:none;border-bottom:2px solid #12392B}
+.site-banner strong{text-decoration:underline}
+.site-banner:hover,.site-banner:focus{background:#F2C14E}
+
 /* Christmas extras */
 .hero::before{background:linear-gradient(180deg,rgba(11,42,32,.55),rgba(11,42,32,.28) 45%,rgba(60,15,15,.6))!important}
 .ev-hero{padding-top:96px!important}

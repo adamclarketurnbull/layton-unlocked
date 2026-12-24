@@ -1,5 +1,58 @@
 [
   {
+    "slug": "food-over-christmas-blackpool",
+    "title": "Food over Christmas: where to get a hot meal or food parcel in Blackpool",
+    "kicker": "Food help",
+    "badge": "orange",
+    "theme": "orange",
+    "date": "2026-12-24",
+    "image": "/images/story-food-over-christmas.webp",
+    "imageFit": "cover",
+    "imageAlt": "Food over Christmas in Blackpool, where to get a hot meal or food parcel from 24 December to 1 January",
+    "ogImage": "/images/og/stories/food-over-christmas.jpg",
+    "summary": "Venues confirmed open over Christmas and New Year for hot meals, food parcels and a warm welcome in Blackpool, from Christmas Eve to 1 January, with times, places and who each one is for.",
+    "intro": "If you need help with food over the holidays, these Blackpool venues are confirmed open. The list comes from The Big Food Project's Christmas 2026 emergency food list, and is arranged day by day below.",
+    "paragraphs": [
+      "<strong>Thursday 24 December, Christmas Eve</strong><ul><li><strong>Salvation Army Bridge Project:</strong> open as usual. Homeless Hub with breakfast and hot showers 9am to 11am, and a hot meal 12pm to 2pm.</li><li><strong>Sacred Heart:</strong> emergency food parcels, 9:30am to 11am.</li><li><strong>Helping Hearts:</strong> hot meal, baby bank and food parcels, 12pm to 2pm.</li><li><strong>Streetlife:</strong> drop in for 16 to 25 year olds, 12:30pm to 3:30pm.</li></ul>",
+      "<strong>Friday 25 December, Christmas Day</strong><ul><li><strong>Salvation Army Bridge Project:</strong> bookings only.</li><li><strong>Streetlife:</strong> closed.</li></ul>",
+      "<strong>Saturday 26 December, Boxing Day</strong><ul><li><strong>Holy Cross Church:</strong> open as usual, with a hot meal and take away food, 4:30pm to 6pm on Boxing Day.</li></ul>",
+      "<strong>Monday 28 December</strong><ul><li><strong>Salvation Army Bridge Project:</strong> closed.</li><li><strong>Streetlife:</strong> drop in, 12:30pm to 3:30pm (Monday to Thursday this week).</li></ul>",
+      "<strong>Tuesday 29 December</strong><ul><li><strong>Salvation Army Bridge Project:</strong> open as usual.</li><li><strong>Comfort C.A.F.E:</strong> hot meals only (no take away food), 11am to 12:30pm. Over 18s only.</li></ul>",
+      "<strong>Wednesday 30 December</strong><ul><li><strong>Sacred Heart:</strong> emergency food parcels, 9:30am to 11am.</li></ul>",
+      "<strong>Thursday 31 December, New Year's Eve</strong><ul><li><strong>Salvation Army Bridge Project:</strong> open as usual.</li><li><strong>Helping Hearts:</strong> hot meal, baby bank and food parcels, 12pm to 2pm.</li></ul>",
+      "<strong>Friday 1 January, New Year's Day</strong><ul><li><strong>Salvation Army Bridge Project:</strong> closed.</li><li><strong>Streetlife:</strong> closed.</li></ul>",
+      "<strong>Where to find them</strong><ul><li><strong>Salvation Army Bridge Project:</strong> Salvation Army, Raikes Parade, FY1 4EL. For people aged 26 and over.</li><li><strong>Streetlife:</strong> The Base, 48 Buchanan Street, FY1 3LQ. For young people aged 16 to 25, with a meal, support and a warm, welcoming space.</li><li><strong>Comfort C.A.F.E:</strong> St Thomas' Church, 135 Caunce Street, FY1 3NJ.</li><li><strong>Sacred Heart:</strong> green doors at Church House, 17 Talbot Road, FY1 1LB.</li><li><strong>Helping Hearts:</strong> Kingston House, 57 Boothley Road, FY1 3RR.</li><li><strong>Holy Cross Church:</strong> Central Drive, Blackpool FY1 6LA.</li></ul>",
+      "<strong>In an emergency or out of hours,</strong> contact the Social Services Emergency Duty Team on 01253 477600 or 01253 477678.",
+      "Plans can change at short notice, so where you can, check with the venue before you travel. For help with food all year round in and around Layton, see our <a href=\"/food-essentials/\">food and essentials directory</a>."
+    ],
+    "links": [
+      {
+        "label": "Food and essentials in Layton",
+        "url": "/food-essentials/",
+        "primary": true
+      },
+      {
+        "label": "The Big Food Project",
+        "url": "https://thebigfoodproject.co.uk"
+      }
+    ],
+    "facts": [
+      {
+        "label": "Today, Christmas Eve",
+        "value": "Salvation Army Bridge Project, Sacred Heart parcels, Helping Hearts and Streetlife are open"
+      },
+      {
+        "label": "Christmas Day",
+        "value": "Salvation Army Bridge Project by booking only. Streetlife closed"
+      },
+      {
+        "label": "Emergency out of hours",
+        "value": "Social Services Emergency Duty Team, 01253 477600 or 01253 477678"
+      }
+    ],
+    "source": "The Big Food Project's Emergency Food List for Christmas 2026"
+  },
+  {
     "slug": "welcome-kmb-talbot-road-layton",
     "title": "Welcome to KMB, the new shop on Talbot Road in Layton",
     "kicker": "New in Layton",
