@@ -1079,6 +1079,11 @@ a.wo-card:hover, .help-tile:hover, .story-card:hover { transform: translate(-2px
 .site-banner strong{text-decoration:underline}
 .site-banner:hover,.site-banner:focus{background:#F2C14E}
 
+.fe-christmas-card{display:flex;flex-direction:column;gap:.35rem;padding:1.1rem 1.4rem;background:#F2C14E;color:#12392B;border:3px solid #12392B;border-radius:16px;box-shadow:6px 6px 0 #12392B;text-decoration:none;font-size:1.05rem}
+.fe-christmas-card strong{font-family:'Fredoka',sans-serif;font-size:1.35rem}
+.fe-christmas-card__cta{font-weight:800;text-decoration:underline}
+.fe-christmas-card:hover,.fe-christmas-card:focus{background:#F2C14E}
+
 /* Christmas extras */
 .hero::before{background:linear-gradient(180deg,rgba(11,42,32,.55),rgba(11,42,32,.28) 45%,rgba(60,15,15,.6))!important}
 .ev-hero{padding-top:96px!important}
