@@ -6,33 +6,35 @@
     "badge": "orange",
     "theme": "pink",
     "date": "2026-12-24",
-    "image": "/images/story-nappy-nook.webp",
+    "image": "/images/story-kindness-cabin.webp",
     "imageFit": "contain",
-    "imageAlt": "Poster reading: Welcome to my Nappy Nook, a little place with a big heart. Little Rays of Kindness. The Nappy Nook is here to help families in our community. It's a safe, friendly space where you can take what you need, when you need it. Take what you need. Take enough. But if you can, leave something for the next family who needs us too. No judgement, no referral, no need to explain, just support. Together we can support more families.",
-    "ogImage": "/images/og/stories/nappy-nook.jpg",
+    "imageAlt": "Poster from Little Rays of Kindness announcing a new name: Our Nappy Nook is now The Kindness Cabin. A community cabinet providing free, everyday essentials for families in Grange Park. You can find nappies, baby essentials (for example wipes, cream and milk), sanitary products, toiletries and other family essentials. Same support, same community, a new name. A little help, a lot of kindness.",
+    "ogImage": "/images/og/stories/kindness-cabin.jpg",
     "summary": "Little Rays of Kindness' Kindness Cabin, first announced as The Nappy Nook, is being used every day, and this morning it was almost completely emptied. Johanna Whitehead talks about the demand and how the community can help.",
     "intro": "The Nappy Nook has a new name. Little Rays of Kindness' free baby essentials pick-up point in Grange Park and Layton is now the Kindness Cabin, and in the run-up to Christmas it has been busier than ever. This morning it was almost completely emptied.",
     "paragraphs": [
-      "The Kindness Cabin is a free pick-up point for nappies, baby essentials and toiletries, run by Johanna Whitehead of Little Rays of Kindness. The idea is simple: take what you need, take enough, and if you can, leave something for the next family. There is no judgement, no referral and no need to explain.",
+      "The Kindness Cabin is a community cabinet providing free, everyday essentials for families in Grange Park, run by Johanna Whitehead of Little Rays of Kindness. You can find nappies, baby essentials such as wipes, cream and milk, sanitary products, toiletries and other family essentials. The idea is simple: take what you need, take enough, and if you can, leave something for the next family. There is no judgement, no referral and no need to explain.",
       "We caught up with Johanna just before Christmas.",
-      "<strong>How has the run-up to Christmas been?</strong>",
-      "<span class=\"pullquote\">“The run-up to Christmas has been exhausting but incredibly rewarding.”<span class=\"pullquote__by\">Johanna Whitehead</span></span>",
-      "<strong>How busy has the Kindness Cabin been?</strong>",
-      "<span class=\"pullquote\">“The Kindness Cabin is being used daily, and this morning it was almost completely emptied, showing just how much need there is in our community.”<span class=\"pullquote__by\">Johanna Whitehead</span></span>",
-      "<strong>Is the cabin the only thing you have been doing?</strong>",
-      "<span class=\"pullquote\">“Alongside the cabin, I’ve supported families with food, toys, Christmas presents and emergency baby supplies.”<span class=\"pullquote__by\">Johanna Whitehead</span></span>",
-      "<strong>How are you feeling?</strong>",
-      "<span class=\"pullquote\">“I’m tired, but my heart is full knowing we’re making a difference.”<span class=\"pullquote__by\">Johanna Whitehead</span></span>",
-      "<strong>How can people help?</strong>",
+      "<strong>How has the run-up to Christmas been, and how busy is the Kindness Cabin?</strong>",
+      "<span class=\"pullquote\">“The run-up to Christmas has been exhausting but incredibly rewarding. The Kindness Cabin is being used daily, and this morning it was almost completely emptied, showing just how much need there is in our community. Alongside the cabin, I’ve supported families with food, toys, Christmas presents and emergency baby supplies. I’m tired, but my heart is full knowing we’re making a difference.”<span class=\"pullquote__by\">Johanna Whitehead</span></span>",
+      "<strong>How can the community help?</strong>",
       "<span class=\"pullquote\">“The cabin relies on public donations, and we welcome every contribution, big or small. If we are to keep helping our community, we need our community to help us too.”<span class=\"pullquote__by\">Johanna Whitehead</span></span>",
-      "<strong>Where it started:</strong> in November the project was announced as The Nappy Nook, planned to be open seven days a week, with Christmas decorations on sale to pay for the shed. It is now known as the Kindness Cabin. The poster above still shows the original name.",
+      "<strong>Where it started:</strong> in November the project was announced as The Nappy Nook, planned to be open seven days a week, with Christmas decorations on sale to pay for the shed. Little Rays of Kindness has now announced the new name, with the message: same support, same community, a new name. The original Nappy Nook poster is shown below.",
       "To find out how to donate or to follow what the cabin needs, see Little Rays of Kindness on Facebook. If you need support, you do not have to ask or explain."
     ],
     "links": [
       {
-        "label": "See Johanna's post on Facebook",
-        "url": "https://www.facebook.com/share/r/1A2nx4paVw/",
+        "label": "Little Rays of Kindness on Facebook",
+        "url": "https://www.facebook.com/profile.php?id=61596684193700",
         "primary": true
+      },
+      {
+        "label": "Kindness Cabin announcement",
+        "url": "https://share.google/wltYuXf6bx18g6Chr"
+      },
+      {
+        "label": "See Johanna's earlier post on Facebook",
+        "url": "https://www.facebook.com/share/r/1A2nx4paVw/"
       },
       {
         "label": "Food and essentials in Layton",
@@ -45,8 +47,12 @@
         "value": "The Nappy Nook"
       },
       {
-        "label": "What it offers",
-        "value": "Free nappies, baby essentials and toiletries"
+        "label": "What you can find",
+        "value": "Nappies, baby essentials (such as wipes, cream and milk), sanitary products, toiletries and other family essentials"
+      },
+      {
+        "label": "Where",
+        "value": "Grange Park"
       },
       {
         "label": "How it works",
@@ -61,7 +67,13 @@
         "value": "Johanna Whitehead, Little Rays of Kindness"
       }
     ],
-    "source": "Johanna Whitehead of Little Rays of Kindness"
+    "source": "Johanna Whitehead of Little Rays of Kindness",
+    "gallery": [
+      {
+        "src": "/images/story-nappy-nook.webp",
+        "alt": "The original poster for The Nappy Nook, branded Little Rays of Kindness: take what you need, take enough, and leave something for the next family if you can. No judgement, no referral, no need to explain."
+      }
+    ]
   },
   {
     "slug": "helping-hearts-christmas-eve-service",
