@@ -1,5 +1,52 @@
 [
   {
+    "slug": "helping-hearts-christmas-eve-service",
+    "title": "Christmas Eve at Helping Hearts: a hot meal, Santa and live music today",
+    "kicker": "Christmas Eve",
+    "badge": "pink",
+    "theme": "pink",
+    "date": "2026-12-24",
+    "image": "/images/story-helping-hearts-christmas-eve.webp",
+    "imageFit": "cover",
+    "imageAlt": "Helping Hearts Fylde Christmas Eve service, Thursday 24 December, 12pm to 2:30pm, Kingston House, Blackpool",
+    "ogImage": "/images/og/stories/helping-hearts-christmas-eve.jpg",
+    "summary": "Helping Hearts Fylde is open today, Christmas Eve, 12pm to 2:30pm at Kingston House, Blackpool, with a hot meal, food and baby bank support, Santa and live music. Free, no referral needed.",
+    "intro": "Helping Hearts Fylde is opening its doors today, Christmas Eve, to welcome individuals and families from across Blackpool, Fylde and Wyre. There is extra Christmas cheer at the hub, with a visit from Santa and live music from local singer Emily Houldsworth.",
+    "paragraphs": [
+      "Whether you are joining the festivities, coming for support or simply hoping for a friendly face and a cup of tea, the volunteers would love to see you. They will be offering:",
+      "<ul><li>A warm, freshly prepared hot meal</li><li>Food and baby bank support</li><li>Pet food, subject to availability</li><li>Clothing, toiletries and essentials</li><li>Supplies for people sleeping rough</li><li>Hot and cold drinks, a conversation and a warm welcome</li></ul>",
+      "<strong>When and where:</strong> Thursday 24 December, 12pm to 2:30pm, at Kingston House, 57 Boothley Road, Blackpool, FY1 3RR. Today's service is 12pm to 2:30pm only, and the usual afternoon and evening session times do not apply on Christmas Eve.",
+      "No referral is needed. All services are free and everyone is welcome.",
+      "Looking for more help over the holidays? See our <a href=\"/stories/food-over-christmas-blackpool/\">Food over Christmas guide</a> for hot meals and food parcels in Blackpool from Christmas Eve to 1 January."
+    ],
+    "links": [
+      {
+        "label": "Event page",
+        "url": "/events/helping-hearts-christmas-eve/",
+        "primary": true
+      },
+      {
+        "label": "Food over Christmas",
+        "url": "/stories/food-over-christmas-blackpool/"
+      }
+    ],
+    "facts": [
+      {
+        "label": "When",
+        "value": "Thursday 24 December, 12pm to 2:30pm"
+      },
+      {
+        "label": "Where",
+        "value": "Kingston House, 57 Boothley Road, Blackpool, FY1 3RR"
+      },
+      {
+        "label": "Cost",
+        "value": "Free, no referral needed"
+      }
+    ],
+    "source": "Helping Hearts Fylde on Facebook"
+  },
+  {
     "slug": "food-over-christmas-blackpool",
     "title": "Food over Christmas: where to get a hot meal or food parcel in Blackpool",
     "kicker": "Food help",

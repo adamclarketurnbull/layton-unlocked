@@ -349,5 +349,18 @@
     "description": "A free Boxing Day family party at Layton Institute, supported by Ameelia Unfiltered. Saturday 26 December 2026, 1pm to 5pm, with a kids disco, karaoke, party games and a DJ. Free entry, no ticket needed.",
     "pinned": false,
     "page": "/events/big-boxing-day-bash/"
+  },
+  {
+    "slug": "helping-hearts-christmas-eve-service-24-december",
+    "title": "Helping Hearts Christmas Eve Service",
+    "date": "2026-12-24",
+    "time": "12pm-2:30pm",
+    "location": "Kingston House, 57 Boothley Road, Blackpool",
+    "category": "Community",
+    "cost": "free",
+    "image": "/images/helping-hearts-christmas-eve-service-24-december.webp",
+    "description": "A Christmas Eve service from Helping Hearts Fylde at Kingston House, Thursday 24 December 2026, 12pm to 2:30pm. A hot meal, food and baby bank support, Santa and live music with Emily Houldsworth. Everyone welcome, free, no referral needed.",
+    "pinned": false,
+    "page": "/events/helping-hearts-christmas-eve/"
   }
 ]

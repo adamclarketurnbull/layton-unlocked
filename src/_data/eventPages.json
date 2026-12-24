@@ -2686,5 +2686,89 @@
       "url": "https://www.facebook.com/LaytonInstitute"
     },
     "lead": "Saturday 26 December 2026, 1pm to 5pm at Layton Institute, Westcliffe Drive. Free entry."
+  },
+  {
+    "slug": "helping-hearts-christmas-eve",
+    "title": "Helping Hearts Christmas Eve Service",
+    "kicker": "Community",
+    "theme": "pink",
+    "summary": "Helping Hearts Fylde opens its doors on Christmas Eve, Thursday 24 December 2026, 12pm to 2:30pm at Kingston House, Blackpool. A hot meal, food and baby bank support, Santa and live music. Free, no referral needed.",
+    "ogImage": "/images/og/events/helping-hearts-christmas-eve.jpg",
+    "posters": [
+      {
+        "src": "/images/helping-hearts-christmas-eve-service-24-december.webp",
+        "alt": "Poster for the Helping Hearts Fylde Christmas Eve Service. Thursday 24 December, 12pm to 2:30pm, with Santa and live music with Emily Houldsworth. Kingston House, 57 Boothley Road, Blackpool, FY1 3RR. Everyone welcome, all services free, no referral needed."
+      }
+    ],
+    "sessions": [
+      {
+        "name": "Christmas Eve Service",
+        "dateLabel": "Thursday 24 December 2026",
+        "time": "12pm to 2:30pm",
+        "start": "2026-12-24T12:00:00+00:00",
+        "end": "2026-12-24T14:30:00+00:00",
+        "blurb": "A hot meal, support and festive cheer, with a visit from Santa and live music.",
+        "venue": "Kingston House",
+        "venueName": "Kingston House",
+        "street": "57 Boothley Road",
+        "locality": "Blackpool",
+        "postcode": "FY1 3RR"
+      }
+    ],
+    "venue": {
+      "name": "Kingston House",
+      "street": "57 Boothley Road",
+      "locality": "Blackpool",
+      "postcode": "FY1 3RR"
+    },
+    "cost": "Free",
+    "offers": {
+      "price": "0"
+    },
+    "facts": [
+      {
+        "label": "When",
+        "value": "Thursday 24 December, 12pm to 2:30pm"
+      },
+      {
+        "label": "Cost",
+        "value": "Free, all services free"
+      },
+      {
+        "label": "Referral",
+        "value": "None needed, everyone welcome"
+      },
+      {
+        "label": "Music",
+        "value": "Santa and live music with Emily Houldsworth"
+      },
+      {
+        "label": "Run by",
+        "value": "Helping Hearts Fylde"
+      }
+    ],
+    "intro": "Helping Hearts Fylde is opening its doors on Christmas Eve to welcome individuals and families from across Blackpool, Fylde and Wyre, with a visit from Santa and live music from local singer Emily Houldsworth.",
+    "sections": [
+      {
+        "heading": "What's on offer",
+        "html": "<ul><li>A warm, freshly prepared hot meal</li><li>Food and baby bank support</li><li>Pet food, subject to availability</li><li>Clothing, toiletries and essentials</li><li>Supplies for people sleeping rough</li><li>Hot and cold drinks, a conversation and a warm welcome</li></ul>"
+      },
+      {
+        "heading": "Good to know",
+        "html": "<p>Today's service is 12pm to 2:30pm only. The usual afternoon and evening session times do not apply on Christmas Eve. No referral is needed, all services are free and everyone is welcome.</p>"
+      }
+    ],
+    "links": [
+      {
+        "type": "website",
+        "label": "Food over Christmas in Blackpool",
+        "url": "/stories/food-over-christmas-blackpool/",
+        "primary": true
+      }
+    ],
+    "organiser": {
+      "name": "Helping Hearts Fylde"
+    },
+    "lead": "Thursday 24 December 2026, 12pm to 2:30pm at Kingston House, Boothley Road. Free, no referral needed."
   }
 ]
