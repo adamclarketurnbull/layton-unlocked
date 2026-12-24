@@ -1740,6 +1740,10 @@
     "ogImage": "/images/og/events/christmas-at-layton-methodist.jpg",
     "posters": [
       {
+        "src": "/images/christingle-service-layton-methodist-24-december.webp",
+        "alt": "Poster for the Layton Methodist Christingle Service. Come to our Christingle Service, Thursday 24 December at 4:00pm. Refreshments from 3:00pm. Layton Methodist Church."
+      },
+      {
         "src": "/images/christmas-at-layton-methodist.webp",
         "alt": "Christmas at Layton Methodist. 20th December, Carol Service at 10:30am, led by Rev Will Hunter. 20th December, Alternative Worship (Christmas) with Communion at 6:30pm, refreshments served from 6pm, led by Rev D. McAloon. 24th December, Christingle Service at 4pm, refreshments served from 3pm, led by Rev D. McAloon. 24th December, Midnight Communion at 11:30pm, refreshments served from 11pm, led by Rev D. McAloon. 25th December, Christmas Day Worship at 10:30am, held at New Central Methodist, led by Rev Barrie Lees. Layton Methodist Church, Westcliffe Drive, Layton, Blackpool FY3 7DZ."
       }
