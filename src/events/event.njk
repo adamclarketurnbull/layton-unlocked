@@ -40,7 +40,7 @@ eleventyComputed:
       {% for p in ev.posters %}
       <figure class="ev-poster">
         <a href="{{ p.src }}" target="_blank" rel="noopener" aria-label="Open the poster full size (opens in a new tab)">
-          <img src="{{ p.src }}" alt="{{ p.alt }}" loading="{{ 'eager' if loop.first else 'lazy' }}">
+          <img src="{{ p.src }}" {{ p.src | imgAttrs | safe }} alt="{{ p.alt }}" loading="{{ 'eager' if loop.first else 'lazy' }}">
         </a>
       </figure>
       {% endfor %}

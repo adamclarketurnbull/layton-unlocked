@@ -1,5 +1,40 @@
 // Eleventy filters used by the event pages (src/events/event.njk).
+const fs = require("fs");
+const path = require("path");
+const sizeCache = {};
+function readSize(src) {
+  if (!src || /^https?:/.test(src)) return null;
+  if (sizeCache[src] !== undefined) return sizeCache[src];
+  let out = null;
+  try {
+    const buf = fs.readFileSync(path.join(__dirname, "src", src.replace(/^\//, "")));
+    if (buf.slice(0, 4).toString() === "RIFF" && buf.slice(8, 12).toString() === "WEBP") {
+      const t = buf.slice(12, 16).toString();
+      if (t === "VP8X") out = { w: 1 + buf.readUIntLE(24, 3), h: 1 + buf.readUIntLE(27, 3) };
+      else if (t === "VP8 ") out = { w: buf.readUInt16LE(26) & 0x3fff, h: buf.readUInt16LE(28) & 0x3fff };
+      else if (t === "VP8L") { const b = buf.readUInt32LE(21); out = { w: (b & 0x3fff) + 1, h: ((b >> 14) & 0x3fff) + 1 }; }
+    } else if (buf.slice(1, 4).toString() === "PNG") {
+      out = { w: buf.readUInt32BE(16), h: buf.readUInt32BE(20) };
+    } else if (buf[0] === 0xff && buf[1] === 0xd8) {
+      let p = 2;
+      while (p < buf.length) {
+        if (buf[p] !== 0xff) { p++; continue; }
+        const m = buf[p + 1];
+        if (m >= 0xc0 && m <= 0xcf && m !== 0xc4 && m !== 0xc8 && m !== 0xcc) { out = { h: buf.readUInt16BE(p + 5), w: buf.readUInt16BE(p + 7) }; break; }
+        p += 2 + buf.readUInt16BE(p + 2);
+      }
+    }
+  } catch (e) { out = null; }
+  sizeCache[src] = out;
+  return out;
+}
+
 module.exports = function (eleventyConfig) {
+  // width/height attributes for an image path, e.g. {{ e.image | imgAttrs | safe }}
+  eleventyConfig.addFilter("imgAttrs", (src) => {
+    const s = readSize(src);
+    return s ? `width="${s.w}" height="${s.h}"` : "";
+  });
   // Last dated session of an event page as YYYY-MM-DD ("" if the page has no dated sessions)
   eleventyConfig.addFilter("lastSessionDate", (ev) => {
     let last = "";

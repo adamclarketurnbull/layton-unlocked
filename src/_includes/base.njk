@@ -25,8 +25,12 @@
   <link rel="icon" type="image/png" sizes="16x16" href="/images/favicon-16x16.png">
   <link rel="apple-touch-icon" href="/images/apple-touch-icon.png">
   <link rel="icon" type="image/png" sizes="192x192" href="/images/icon-192.png">
+  <link rel="preload" href="/fonts/fredoka-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/fonts/nunito-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+  {% if heroPreload %}<link rel="preload" href="{{ heroPreload }}" as="image" fetchpriority="high">{% endif %}
   <link rel="stylesheet" href="/css/{{ 'christmas' if site.christmas else 'style' }}.css">
-  <link rel="stylesheet" href="/css/consent.css">
+  <link rel="stylesheet" href="/css/consent.css" media="print" onload="this.media='all'">
+  <noscript><link rel="stylesheet" href="/css/consent.css"></noscript>
   {% if pageCss %}<link rel="stylesheet" href="{{ pageCss }}">{% endif %}
   <script src="/js/consent.js" data-ga-id="{{ site.gaMeasurementId }}" defer></script>
 </head>

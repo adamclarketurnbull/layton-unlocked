@@ -27,7 +27,7 @@ pinnedEvent2: layton-institute-new-years-eve-party-31-december
     <div class="wo-featured-grid{{ ' wo-featured-grid--single' if not featured2 }}">
       <article class="story-card wo-featured {{ f1cls }} zc-rotate-1" id="{{ featured.slug }}" data-end="{{ featured.endDate or featured.date }}">
         {% if featured.image %}
-          <img class="wo-featured__img" src="{{ featured.image }}" alt="{{ featured.title }}">
+          <img class="wo-featured__img" src="{{ featured.image }}" {{ featured.image | imgAttrs | safe }} alt="{{ featured.title }}">
         {% endif %}
         <div class="wo-featured__body">
           <p class="wo-featured__label">{{ featured | sessionDates(upcomingEvents) }} &middot; {{ featured.category }}</p>
@@ -39,7 +39,7 @@ pinnedEvent2: layton-institute-new-years-eve-party-31-december
       {% if featured2 %}
       <article class="story-card wo-featured {{ f2cls }} zc-rotate-2" id="{{ featured2.slug }}" data-end="{{ featured2.endDate or featured2.date }}">
         {% if featured2.image %}
-          <img class="wo-featured__img" src="{{ featured2.image }}" alt="{{ featured2.title }}">
+          <img class="wo-featured__img" src="{{ featured2.image }}" {{ featured2.image | imgAttrs | safe }} alt="{{ featured2.title }}">
         {% endif %}
         <div class="wo-featured__body">
           <p class="wo-featured__label">{{ featured2 | sessionDates(upcomingEvents) }} &middot; {{ featured2.category }}</p>

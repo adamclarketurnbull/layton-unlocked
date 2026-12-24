@@ -28,7 +28,7 @@ eleventyComputed:
     <div class="ev-posters">
       <figure class="ev-poster">
         <a href="{{ st.image }}" target="_blank" rel="noopener" aria-label="Open the image full size (opens in a new tab)">
-          <img src="{{ st.image }}" alt="{{ st.imageAlt }}" loading="eager">
+          <img src="{{ st.image }}" {{ st.image | imgAttrs | safe }} alt="{{ st.imageAlt }}" loading="eager">
         </a>
       </figure>
     </div>
